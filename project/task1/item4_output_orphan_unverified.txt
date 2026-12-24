@@ -1,0 +1,21 @@
+==== Item 4 check: partial fractions in D3 and model reconstruction ====
+--- J = 0 (time 7 s): 40 Dirac strings after reduction ---
+  max number of lslash in a string: 1
+  (a) pole numerators R, P free of D3 for every string: True
+      remainder after removing both poles is a polynomial in D3 for every string: True   (max degree 1)
+      symbols in R, P, c_i, g_k: {k1, kc, m, M, s, s2, s3, u0, xa, xds, xdt, yb, ycs, yct, ycu}
+--- J = 1 (time 57 s): 44 Dirac strings after reduction ---
+  max number of lslash in a string: 1
+  (a) pole numerators R, P free of D3 for every string: True
+      remainder after removing both poles is a polynomial in D3 for every string: True   (max degree 1)
+      symbols in R, P, c_i, g_k: {k1, kc, m, M, s, s2, s3, u1, xa, xds, xdt, yb, ycs, yct, ycu}
+--- J = 0, explicit pole numerators (ch[x] = x[L] PL + x[R] PR; lslash stands on the LEFT of R', P') ---
+  R  = InputForm[-(m*GS[p1] . GS[p2] . GA[7]*xa[L]*xdt[L]*yb[R]*yct[L]) - GS[p1] . GS[p2] . GS[p4] . GA[7]*xa[L]*xdt[R]*yb[R]*yct[L] - m*GS[p2] . GS[p4] . GA[6]*xa[R]*xdt[R]*yb[R]*yct[L] - m*GS[p1] . GS[p4] . GA[6]*xa[R]*xdt[R]*(yb[L] + yb[R])*yct[L] + GS[p4] . GA[7]*xa[L]*xdt[R]*(m^2*yb[L] + (m^2 - s2)*yb[R])*yct[L] - m*GS[p2] . GS[p4] . GA[7]*xa[L]*xdt[L]*yb[L]*yct[R] - GS[p1] . GS[p2] . GS[p4] . GA[6]*xa[R]*xdt[L]*yb[L]*yct[R] - m*GS[p1] . GS[p2] . GA[6]*xa[R]*xdt[R]*yb[L]*yct[R] - m*GS[p1] . GS[p4] . GA[7]*xa[L]*xdt[L]*(yb[L] + yb[R])*yct[R] + GS[p4] . GA[6]*xa[R]*xdt[L]*((m^2 - s2)*yb[L] + m^2*yb[R])*yct[R] + m^2*GS[p2] . GA[6]*xa[R]*xdt[L]*(yb[R]*yct[L] - 2*yb[L]*yct[R]) + m^2*GS[p2] . GA[7]*xa[L]*xdt[R]*(-2*yb[R]*yct[L] + yb[L]*yct[R]) + GS[p1] . GA[7]*xa[L]*xdt[R]*(m^2*yb[L]*yct[R] + yb[R]*(-((m^2 - s + s3)*yct[L]) + m^2*yct[R])) + m*GA[6]*xa[R]*xdt[R]*(yb[R]*((m^2 + s - s3)*yct[L] + m^2*yct[R]) + yb[L]*(2*m^2*yct[L] + (m^2 - s2)*yct[R])) + m*GA[7]*xa[L]*xdt[L]*(yb[R]*((m^2 - s2)*yct[L] + 2*m^2*yct[R]) + yb[L]*(m^2*yct[L] + (m^2 + s - s3)*yct[R])) + GS[p1] . GA[6]*xa[R]*xdt[L]*(m^2*yb[R]*yct[L] + yb[L]*(m^2*yct[L] - (m^2 - s + s3)*yct[R]))]
+  R' = InputForm[-(GS[p1] . GS[p2] . GA[7]*xa[L]*xdt[R]*yb[R]*yct[L]) - GS[p2] . GS[p4] . GA[7]*xa[L]*xdt[R]*yb[R]*yct[L] + m*GS[p1] . GA[6]*xa[R]*xdt[R]*(yb[L] + yb[R])*yct[L] - m*GS[p4] . GA[6]*xa[R]*xdt[R]*(yb[L] + yb[R])*yct[L] - GS[p1] . GS[p2] . GA[6]*xa[R]*xdt[L]*yb[L]*yct[R] - GS[p2] . GS[p4] . GA[6]*xa[R]*xdt[L]*yb[L]*yct[R] + m*GS[p1] . GA[7]*xa[L]*xdt[L]*(yb[L] + yb[R])*yct[R] - m*GS[p4] . GA[7]*xa[L]*xdt[L]*(yb[L] + yb[R])*yct[R] + m*GS[p2] . GA[6]*xa[R]*xdt[R]*(yb[R]*yct[L] - yb[L]*yct[R]) + m*GS[p2] . GA[7]*xa[L]*xdt[L]*(-(yb[R]*yct[L]) + yb[L]*yct[R]) + GA[7]*xa[L]*xdt[R]*(m^2*yb[L]*(yct[L] + yct[R]) + yb[R]*((s - s2 - s3)*yct[L] + m^2*yct[R])) + GA[6]*xa[R]*xdt[L]*(m^2*yb[R]*(yct[L] + yct[R]) + yb[L]*(m^2*yct[L] + (s - s2 - s3)*yct[R]))]
+  P  = InputForm[-(M*u0*GS[p1] . GS[p2] . GA[7]*xa[L]*yb[R]*ycu[L]) + m*M*u0*GS[p2] . GA[6]*xa[R]*yb[R]*ycu[L] + m*M*u0*GS[p1] . GA[6]*xa[R]*(yb[L] + yb[R])*ycu[L] + M*u0*GA[7]*xa[L]*(m^2*yb[L] + (m^2 - s2)*yb[R])*ycu[L] + m*M*u0*GS[p2] . GA[7]*xa[L]*yb[L]*ycu[R] - M*u0*GS[p1] . GS[p2] . GA[6]*xa[R]*yb[L]*ycu[R] + m*M*u0*GS[p1] . GA[7]*xa[L]*(yb[L] + yb[R])*ycu[R] + M*u0*GA[6]*xa[R]*((m^2 - s2)*yb[L] + m^2*yb[R])*ycu[R]]
+  P' = InputForm[-(M*u0*GS[p2] . GA[7]*xa[L]*yb[R]*ycu[L]) + m*M*u0*GA[6]*xa[R]*(yb[L] + yb[R])*ycu[L] - M*u0*GS[p2] . GA[6]*xa[R]*yb[L]*ycu[R] + m*M*u0*GA[7]*xa[L]*(yb[L] + yb[R])*ycu[R]]
+--- (b) J = 0: reconstructed (R + R' lslash)/D3 + (P + P' lslash)/D_U + sum c_i D3^i + sum g_k lslash D3^k vs direct product of trees
+      M = 10, 100; 3 random complex z each; random complex couplings:  max relative residual <1e-33   (max |entry| 1.52e3)
+--- (b) J = 1: reconstructed (R + R' lslash)/D3 + (P + P' lslash)/D_U + sum c_i D3^i + sum g_k lslash D3^k vs direct product of trees
+      M = 10, 100; 3 random complex z each; random complex couplings:  max relative residual <1e-32   (max |entry| 1.46e4)
+==== done ====

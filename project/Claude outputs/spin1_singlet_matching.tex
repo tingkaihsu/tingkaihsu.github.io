@@ -1,0 +1,588 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,slashed,booktabs}
+\usepackage{tikz}
+\usepackage[compat=1.1.0]{tikz-feynhand}
+\usepackage{subcaption}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black]{hyperref}
+
+\tikzfeynhandset{every vertex/.style={dot}}
+\newcommand{\opbar}[2]{\draw[line width=2.2pt, gray!70] (#1) -- (#2);}
+\newcommand{\sA}{\mathsf A}
+\newcommand{\se}{\mathsf e}
+\newcommand{\sS}{\mathsf S}
+\newcommand{\sF}{\mathsf F}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\dk}{\int\!\frac{d^dk}{(2\pi)^d}}
+\newcommand{\tS}{\tilde S}
+\theoremstyle{definition}
+\newtheorem{step}{Step}
+
+\title{Integrating out the spin-1 singlet:\\ tree-level SMEFT matching and one EFT loop in forward $qH\to qH$}
+\author{Companion to the ``SMEFT Applications'' section of \texttt{anomalous\_thresholds.md}}
+\date{30 November 2026}
+
+\begin{document}
+\maketitle
+
+\noindent Metric $(+,-,-,-)$. The heavy vector is $\sA$, with mass $M\equiv M_1$ and coupling $\se$. Light fields are the SM fields. Part~\ref{part:tree} derives the effective Lagrangian at tree level and maps it onto the Warsaw basis. Part~\ref{part:loop} shows how the resulting operator is inserted into a one-loop EFT diagram for forward quark--Higgs scattering, and what it implies for the $s^2$ coefficient that enters the dispersion relation.
+
+\tableofcontents
+
+%======================================================================
+\part{Tree-level matching}\label{part:tree}
+%======================================================================
+
+\section{The UV Lagrangian}
+
+From the note,
+\begin{equation}
+\mathcal L=\mathcal L_{\rm SM}-\tfrac14\sF_{\mu\nu}\sF^{\mu\nu}+\frac{M^2}{2}\Big(\sA_\mu-\frac1M\partial_\mu\sS\Big)^2-\frac1{2\alpha}\big(\partial\cdot\sA+\alpha M\sS\big)^2+\se\,\sA_\mu J^\mu ,
+\label{eq:LUV}
+\end{equation}
+with the current
+\begin{equation}
+J^\mu=\sum_{p}\Big(\bar q_p\gamma^\mu q_p+\bar u_p\gamma^\mu u_p+\bar d_p\gamma^\mu d_p\Big).
+\label{eq:J}
+\end{equation}
+Here $p$ is the generation index. Colour and $SU(2)_L$ indices are contracted inside each bilinear, so every bilinear is a colour singlet. The Higgs doublet and the leptons are neutral. Every quark has the same charge, so $J^\mu$ is three times the baryon-number current. The SM Yukawas $\bar qHd$ and $\bar q\tilde Hu$ are invariant, because the charges of $\bar q$ and $d$ (or $u$) cancel.
+
+\section{Derivation step by step}
+
+\begin{step}[The Stueckelberg field decouples]
+Expand the two squares in Eq.~\eqref{eq:LUV}:
+\begin{align}
+\frac{M^2}{2}\Big(\sA-\frac{\partial\sS}{M}\Big)^2&=\frac{M^2}{2}\sA^2-M\,\sA\cdot\partial\sS+\frac12(\partial\sS)^2,\\
+-\frac1{2\alpha}\big(\partial\cdot\sA+\alpha M\sS\big)^2&=-\frac1{2\alpha}(\partial\cdot\sA)^2-M\,\sS\,\partial\cdot\sA-\frac{\alpha M^2}{2}\sS^2 .
+\end{align}
+The two mixed terms add to a total derivative,
+\begin{equation}
+-M\,\sA^\mu\partial_\mu\sS-M\,\sS\,\partial_\mu\sA^\mu=-M\,\partial_\mu(\sA^\mu\sS).
+\end{equation}
+What remains for $\sS$ is $\tfrac12(\partial\sS)^2-\tfrac{\alpha M^2}{2}\sS^2$, a free field of mass $\sqrt\alpha M$ with no coupling to $J$. It does not contribute to tree-level matching. In unitary gauge ($\alpha\to\infty$) it is absent from the start.
+\end{step}
+
+\begin{step}[The quadratic form for $\sA$]
+Integrate by parts in $-\tfrac14\sF^2$:
+\begin{equation}
+-\tfrac14\sF_{\mu\nu}\sF^{\mu\nu}=-\tfrac12\big(\partial_\mu\sA_\nu\partial^\mu\sA^\nu-\partial_\mu\sA_\nu\partial^\nu\sA^\mu\big)\simeq\tfrac12\sA_\mu\big(\Box g^{\mu\nu}-\partial^\mu\partial^\nu\big)\sA_\nu .
+\end{equation}
+Likewise $-\tfrac1{2\alpha}(\partial\cdot\sA)^2\simeq\tfrac1{2\alpha}\sA_\mu\partial^\mu\partial^\nu\sA_\nu$. So
+\begin{equation}
+\mathcal L_{\sA}=\tfrac12\sA_\mu K^{\mu\nu}\sA_\nu+\se\,\sA_\mu J^\mu,\qquad
+K^{\mu\nu}=(\Box+M^2)g^{\mu\nu}-\Big(1-\frac1\alpha\Big)\partial^\mu\partial^\nu .
+\label{eq:K}
+\end{equation}
+\end{step}
+
+\begin{step}[Equation of motion and current conservation]
+Varying Eq.~\eqref{eq:K} gives $K^{\mu\nu}\sA_\nu=-\se J^\mu$. Its divergence is
+\begin{equation}
+\Big(\frac{\Box}{\alpha}+M^2\Big)(\partial\cdot\sA)=-\se\,\partial\cdot J .
+\end{equation}
+The current is conserved on the light-field equations of motion, since $U(1)_B$ is a symmetry of the SM Lagrangian. The anomaly (Section~\ref{sec:caveats}) is a loop effect and plays no role here. Off shell, terms proportional to $\partial\cdot J$ produce only operators that vanish by the light equations of motion, and a field redefinition removes them. So we may set $\partial\cdot\sA=0$, and the equation of motion becomes
+\begin{equation}
+(\Box+M^2)\,\sA_c^\mu=-\se\,J^\mu,\qquad \sA_c^\mu=-\se\,\frac{1}{\Box+M^2}J^\mu .
+\label{eq:Ac}
+\end{equation}
+\end{step}
+
+\begin{step}[The effective Lagrangian]
+On the classical solution $K\sA_c=-\se J$, so
+\begin{equation}
+\mathcal L_{\sA}\big|_{\sA_c}=\tfrac12\sA_c\cdot(-\se J)+\se\,\sA_c\cdot J=\tfrac{\se}{2}\,\sA_c\cdot J .
+\end{equation}
+Inserting Eq.~\eqref{eq:Ac} and expanding in $\Box/M^2$,
+\begin{equation}
+\boxed{\;\mathcal L_{\rm EFT}=-\frac{\se^2}{2}\,J_\mu\frac{1}{\Box+M^2}J^\mu=-\frac{\se^2}{2M^2}J_\mu J^\mu+\frac{\se^2}{2M^4}J_\mu\Box J^\mu+\mathcal O(M^{-6})\;}
+\label{eq:LEFT}
+\end{equation}
+The gauge parameter $\alpha$ has dropped out, as it must.
+\end{step}
+
+\begin{step}[Check against the exchange diagram]
+In momentum space $\Box\to-k^2$, where $k$ is the momentum carried by either current, so
+\begin{equation}
+-\frac{\se^2}{2}\,J\cdot\frac{1}{M^2-k^2}\,J=\frac{\se^2}{2}\,\frac{J\cdot J}{k^2-M^2}.
+\end{equation}
+This is the single-$\sA$ exchange of Figure~\ref{fig:matching}, with $(i\se)^2\times(-ig_{\mu\nu})/(k^2-M^2)$ between the two currents. The $k_\mu k_\nu$ part of the propagator drops out against the conserved currents. The factor $\tfrac12$ compensates the two ways of assigning the two identical currents to the two vertices.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[baseline=(c)]
+\begin{feynhand}
+\vertex [particle] (i1) at (-1.6,1.1) {};
+\vertex [particle] (o1) at (1.6,1.1) {};
+\vertex [particle] (i2) at (-1.6,-1.1) {};
+\vertex [particle] (o2) at (1.6,-1.1) {};
+\vertex (v1) at (0,1.1); \vertex (v2) at (0,-1.1);
+\vertex [particle] (c) at (0,0) {};
+\propag [fer] (i1) to (v1); \propag [fer] (v1) to (o1);
+\propag [fer] (i2) to (v2); \propag [fer] (v2) to (o2);
+\propag [bos] (v1) to [edge label=$\sA$] (v2);
+\node at (0.55,0) {\small $k$};
+\end{feynhand}
+\end{tikzpicture}
+\quad$\xrightarrow{\;k^2\ll M^2\;}$\quad
+\begin{tikzpicture}[baseline=(c)]
+\begin{feynhand}
+\vertex [particle] (i1) at (-1.4,1.1) {};
+\vertex [particle] (o1) at (1.4,1.1) {};
+\vertex [particle] (i2) at (-1.4,-1.1) {};
+\vertex [particle] (o2) at (1.4,-1.1) {};
+\vertex (v1) at (0,0.3); \vertex (v2) at (0,-0.3);
+\vertex [particle] (c) at (0,0) {};
+\propag [fer] (i1) to (v1); \propag [fer] (v1) to (o1);
+\propag [fer] (i2) to (v2); \propag [fer] (v2) to (o2);
+\opbar{v1}{v2}
+\end{feynhand}
+\end{tikzpicture}
+\quad$=\;-\dfrac{i\se^2}{M^2}\Big(1+\dfrac{k^2}{M^2}+\dots\Big)\gamma_\mu\otimes\gamma^\mu$
+\caption{Tree-level matching. The heavy propagator shrinks to a point. We draw the operator as two dots, one per current, joined by a thick grey bar (the shrunk $\sA$ line), so that it is always clear which fermion lines share a bilinear.}
+\label{fig:matching}
+\end{figure}
+\end{step}
+
+\begin{step}[Dimension 6 in the Warsaw basis]
+Use the convention $\mathcal L=\sum_i\sum_{prst}C_{i,prst}\,O_{i,prst}$, summed over all flavour indices with no symmetrisation. Squaring Eq.~\eqref{eq:J},
+\begin{multline}
+J\cdot J=\sum_{p,r}\Big[(\bar q_p\gamma_\mu q_p)(\bar q_r\gamma^\mu q_r)+(\bar u_p\gamma_\mu u_p)(\bar u_r\gamma^\mu u_r)+(\bar d_p\gamma_\mu d_p)(\bar d_r\gamma^\mu d_r)\\
++2(\bar q_p\gamma_\mu q_p)(\bar u_r\gamma^\mu u_r)+2(\bar q_p\gamma_\mu q_p)(\bar d_r\gamma^\mu d_r)+2(\bar u_p\gamma_\mu u_p)(\bar d_r\gamma^\mu d_r)\Big].
+\end{multline}
+Each bracket is a Warsaw operator with indices $prst=pprr$: $O_{qq}^{(1)}$, $O_{uu}$, $O_{dd}$, $O_{qu}^{(1)}$, $O_{qd}^{(1)}$, $O_{ud}^{(1)}$. Multiplying by $-\se^2/(2M^2)$ gives Table~\ref{tab:warsaw}.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lc}
+\toprule
+Operator & $C_{pprr}$\\
+\midrule
+$O_{qq}^{(1)}=(\bar q_p\gamma_\mu q_r)(\bar q_s\gamma^\mu q_t)$,\ \ $O_{uu}$,\ \ $O_{dd}$ & $-\dfrac{\se^2}{2M^2}$\\[2mm]
+$O_{qu}^{(1)}=(\bar q_p\gamma_\mu q_r)(\bar u_s\gamma^\mu u_t)$,\ \ $O_{qd}^{(1)}$,\ \ $O_{ud}^{(1)}$ & $-\dfrac{\se^2}{M^2}$\\
+\bottomrule
+\end{tabular}
+\caption{Nonzero dimension-6 coefficients. All other entries vanish, including $C_{prrp}$, the colour octets $O^{(8)}$ and $O_{qq}^{(3)}$.}
+\label{tab:warsaw}
+\end{table}
+
+Three remarks. The currents are colour singlets, so no Fierz rearrangement is needed and no octet appears. The coupling is flavour universal, so no CKM factors appear in any basis. For $p\neq r$ both $pprr$ and $rrpp$ occur in the unsymmetrised sum, which is where the factor 2 of the cross terms in a symmetrised basis comes from. Translating to a non-redundant basis (such as WCxf) needs the usual symmetry-factor map for $O_{qq}$, $O_{uu}$, $O_{dd}$.
+\end{step}
+
+\begin{step}[Dimension 8]
+Integrating by parts,
+\begin{equation}
+\frac{\se^2}{2M^4}J_\mu\Box J^\mu\simeq-\frac{\se^2}{2M^4}\,\partial_\nu J_\mu\,\partial^\nu J^\mu ,
+\end{equation}
+an operator of class $\psi^4D^2$. It already has the current--current form $D^\nu(\bar\psi\gamma^\mu\psi)D_\nu(\bar\psi\gamma_\mu\psi)$, so no equation-of-motion reduction is needed. The flavour and chirality decomposition is the same as in Step~6. Written as $J\Box J$-type structures, the coefficients are $+\se^2/(2M^4)$ for the $qq$, $uu$, $dd$ terms and $+\se^2/M^4$ for the $qu$, $qd$, $ud$ terms. Check the labels against the basis tables you cite before quoting individual coefficients.
+\end{step}
+
+\begin{step}[What is absent]
+The tree-level $\mathcal L_{\rm EFT}$ is exactly $J\,f(\Box)\,J$ to all orders in $1/M$, and equation-of-motion reductions conserve fermion number. So at tree level there is no operator with two fermions and Higgs fields at any order: no $\psi^2H^2D^n$, no $H^4D^n$, no $O_{H\Box}$ or $O_{HD}$. This statement is basis dependent in one respect. It holds in a basis that keeps $D^\nu J^\mu D_\nu J_\mu$ as it stands. If instead the derivatives are moved onto single fermion fields and removed with the equations of motion, Yukawa-weighted four-fermion operators with Higgs fields ($\psi^4H$, $\psi^4H^2$) appear. They still have four fermions and do not enter $qH\to qH$ at tree level. This rests on two features of the model: $H$ is neutral, and there is no kinetic mixing $\epsilon\,\sF_{\mu\nu}B^{\mu\nu}$ in Eq.~\eqref{eq:LUV}.
+
+For the process in the paper, quark--Higgs scattering, this has a direct consequence. The heavy vector reaches $qH\to qH$ only at one loop, either as the line $X=\sA$ in the full-theory triangle $\triangleright_1$, or, in the EFT, through a loop with one insertion of Eq.~\eqref{eq:LEFT}. Part~\ref{part:loop} computes the second.
+\end{step}
+
+\section{Caveats on the UV model}\label{sec:caveats}
+
+The gauged $U(1)_B$ has $[SU(2)_L]^2U(1)_B$ and $[U(1)_Y]^2U(1)_B$ anomalies, since the leptons are uncharged. The Stueckelberg theory then needs Wess--Zumino terms such as $(\sS/M)\,W\tilde W$ and $(\sS/M)\,B\tilde B$, or extra heavy fermions. With such terms $\sS$ no longer strictly decouples, but they do not enter $qH\to qH$ at $\mathcal O(\se^2)$ and one loop.
+
+Setting $\epsilon=0$ is not stable under running: quark loops generate $\epsilon\,\sF B$, because $\sum Y\neq0$ over the quarks of one generation. That would produce $\psi^2H^2D$-type operators in one-loop matching. It is absent from Part~\ref{part:tree} by construction, and should be mentioned when the model is introduced in the paper.
+
+%======================================================================
+\part{Inserting the operator into the forward $qH\to qH$ amplitude}\label{part:loop}
+%======================================================================
+
+\section{A simplified light sector}
+
+To match the set-up of the note (a stable fermion of mass $m$ and a scalar), we work in the broken phase with
+\begin{itemize}
+\item a Dirac quark $d$ of mass $m$;
+\item a real scalar $h$ of mass $m_h$, with Yukawa $-\lambda\,h\,\bar dd$ (vertex $-i\lambda$, $\lambda=m/v$);
+\item the cubic $-\tfrac{\lambda_3}{3!}h^3$ (vertex $-i\lambda_3$, $\lambda_3=3m_h^2/v$).
+\end{itemize}
+Both chiralities of $d$ carry the same charge, so $J^\mu\supset\bar d\gamma^\mu d$, and the part of Eq.~\eqref{eq:LEFT} we need is
+\begin{equation}
+\mathcal L_{\rm EFT}\supset-\frac G2\,(\bar d\gamma^\mu d)\Big(1+\frac{Q^2}{M^2}+\dots\Big)(\bar d\gamma_\mu d),\qquad G\equiv\frac{\se^2}{M^2},
+\label{eq:Ld}
+\end{equation}
+where $Q$ is the momentum flowing through either current ($\Box\to-Q^2$). External states: $d(p_1)+h(p_2)\to h(p_3)+d(p_4)$, with $s=(p_1+p_2)^2$, $t=(p_2-p_3)^2$, $q\equiv p_2-p_3=p_4-p_1$. Conventions:
+\begin{equation}
+\tS(k)=\frac{\slashed k+m}{k^2-m^2},\qquad \dk\frac{1}{D_1D_2}=\frac{i}{16\pi^2}B_0,\qquad d=4-2\eps .
+\end{equation}
+
+\section{The Feynman rule: open and closed contractions}
+
+Contract Eq.~\eqref{eq:Ld} with an incoming $d(p_1)$ and an outgoing $d(p_4)$. There are two inequivalent ways (Figure~\ref{fig:contractions}).
+
+\paragraph{Open.} $u(p_1)$ is annihilated by $d$ in one bilinear and $\bar u(p_4)$ is created by $\bar d$ in the other. There are 2 choices of which bilinear absorbs $p_1$, which cancels the $\tfrac12$. The remaining $\bar d$ of the first bilinear and $d$ of the second are joined by the internal chain. The vertex acts as
+\begin{equation}
+-iG\Big(1+\frac{Q^2}{M^2}\Big)\;\bar u(p_4)\,\gamma_\mu\,[\text{internal chain}]\,\gamma^\mu\,u(p_1),
+\label{eq:open}
+\end{equation}
+with one Dirac string, no trace, no colour factor and no fermion-loop sign. $Q$ is the momentum leaving the first current, $Q=p_1-k_1$, where $k_1$ is the first internal momentum on the chain.
+
+\paragraph{Closed.} $p_1$ and $p_4$ sit in the same bilinear, which gives $\bar u(p_4)\gamma_\mu u(p_1)$. The other bilinear closes on itself into a quark loop, with a factor $(-1)N_c\,\mathrm{tr}[\gamma^\mu\cdots]$.
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}{0.45\textwidth}\centering
+\begin{tikzpicture}
+\begin{feynhand}
+\vertex [particle] (p1) at (-2.2,0) {$p_1$};
+\vertex [particle] (p4) at (2.2,0) {$p_4$};
+\vertex (b1) at (-0.45,0); \vertex (b2) at (0.45,0);
+\vertex [particle] (top) at (0,1.6) {};
+\propag [fer] (p1) to (b1);
+\propag [fer] (b2) to (p4);
+\propag [fer] (b1) to [out=100,in=180,edge label=$k_1$] (top);
+\propag [fer] (top) to [out=0,in=80] (b2);
+\node[draw,fill=white,ellipse,minimum width=1.3cm] at (0,1.6) {\small chain};
+\opbar{b1}{b2}
+\end{feynhand}
+\end{tikzpicture}
+\caption{Open: $\bar u(p_4)\gamma_\mu[\cdots]\gamma^\mu u(p_1)$.}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.45\textwidth}\centering
+\begin{tikzpicture}
+\begin{feynhand}
+\vertex [particle] (p1) at (-1.8,-1.0) {$p_1$};
+\vertex [particle] (p4) at (1.8,-1.0) {$p_4$};
+\vertex (b1) at (0,-0.6); \vertex (b2) at (0,0.25);
+\propag [fer] (p1) to (b1);
+\propag [fer] (b1) to (p4);
+\opbar{b1}{b2}
+\propag [fer] (b2) to [out=180,in=180,looseness=1.6] (0,1.8);
+\propag [fer] (0,1.8) to [out=0,in=0,looseness=1.6] (b2);
+\node[draw,fill=white,ellipse,minimum width=1.3cm] at (0,1.8) {\small $h$'s};
+\end{feynhand}
+\end{tikzpicture}
+\caption{Closed: $\bar u(p_4)\gamma_\mu u(p_1)\times(-N_c)\,\mathrm{tr}[\gamma^\mu\cdots]$.}
+\end{subfigure}
+\caption{The two contractions of the four-quark operator with the external quark line.}
+\label{fig:contractions}
+\end{figure}
+
+\section{Listing the one-loop diagrams}
+
+At $\mathcal O(G)$ and one loop, with external $d\bar d hh$, count legs. Let $n_Y$ be the number of Yukawa vertices and $n_3$ the number of $h^3$ vertices. Fermion legs: $4+2n_Y=2+2I_f$, so $I_f=1+n_Y$ internal fermion lines. Scalar legs: $n_Y+3n_3=2+2I_h$. With $V=1+n_Y+n_3$ and $L=I_f+I_h-V+1=1$ we get two solutions:
+\begin{enumerate}
+\item $\{O,Y,Y\}$: $I_f=3$, $I_h=0$;
+\item $\{O,Y,h^3\}$: $I_f=2$, $I_h=1$.
+\end{enumerate}
+Adding gauge vertices costs a second loop: $h$ couples to gauge bosons only through $hVV$ and $hhVV$, and every attempt gives $L=2$. The tadpole topologies with both Yukawas on the external line belong to set~1 as well.
+
+\section{The closed contractions vanish}
+
+A closed quark loop with one vector-current insertion and any number of scalar insertions vanishes once both orientations of the loop are summed. This is Furry's theorem: $\bar dd$ is C-even and $\bar d\gamma^\mu d$ is C-odd. The one-$h$ closed bubble also vanishes directly. It is proportional to $m\,q^\mu(B_0+2B_1)=0$ for equal masses, and it is contracted with a conserved current anyway. The closed tadpole $\mathrm{tr}[\gamma^\mu\tS(k)]$ integrates to zero. From now on only open contractions remain.
+
+\section{The open-line diagrams}
+
+Every diagram in set~1 carries
+\begin{equation}
+(-iG)\,(-i\lambda)^2\,(i)^3=G\lambda^2 ,
+\end{equation}
+from the operator, two Yukawas and three propagators. Every diagram in set~2 carries $(-iG)(-i\lambda)(-i\lambda_3)(i)^3=G\lambda\lambda_3$, where the third $i$ is the $h$ propagator.
+
+\subsection{The bubble subloop}
+
+Diagrams B and E contain the same subloop: the internal chain is a single $h$ insertion with momentum $p$ flowing in,
+\begin{equation}
+\Gamma_O(p)\equiv\dk\frac{\gamma_\mu(\slashed k+\slashed p+m)(\slashed k+m)\gamma^\mu}{D(k)\,D(k+p)} .
+\end{equation}
+We work it out once. In $d$ dimensions,
+\begin{equation}
+\gamma_\mu\slashed a\slashed b\gamma^\mu=4a\!\cdot\!b-2\eps\,\slashed a\slashed b,\qquad
+\gamma_\mu\slashed a\gamma^\mu=-(2-2\eps)\slashed a,\qquad \gamma_\mu\gamma^\mu=d .
+\end{equation}
+So the numerator becomes
+\begin{equation}
+4(k+p)\!\cdot\!k-2\eps\,(\slashed k+\slashed p)\slashed k-(2-2\eps)\,m\,(2\slashed k+\slashed p)+d\,m^2 .
+\end{equation}
+Use $\dk\, k^\nu/(D D)=\tfrac{i}{16\pi^2}p^\nu B_1$ and $\dk\, k^\nu k^\rho/(DD)=\tfrac{i}{16\pi^2}(g^{\nu\rho}B_{00}+p^\nu p^\rho B_{11})$. For equal masses $B_1=-B_0/2$, so the term linear in $m$ is proportional to $p^\nu(2B_1+B_0)=0$. The two remaining $k^2$-type terms combine with the common factor $4-2\eps=d$, and the result is proportional to the unit matrix:
+\begin{equation}
+\Gamma_O(p)=\frac{i}{16\pi^2}\,\Sigma_O(p^2)\,\mathbf 1,\qquad
+\Sigma_O(p^2)=d\Big[d\,B_{00}+p^2(B_1+B_{11})+m^2B_0\Big](p^2;m,m).
+\label{eq:SigmaO}
+\end{equation}
+With the UV poles $B_{00}\to(m^2/2-p^2/12)/\eps$, $B_{11}\to1/(3\eps)$, $B_1\to-1/(2\eps)$, $B_0\to1/\eps$,
+\begin{equation}
+\Sigma_O(p^2)\Big|_{\rm pole}=\frac{4}{\eps}\Big(3m^2-\frac{p^2}{2}\Big).
+\label{eq:SigmaOpole}
+\end{equation}
+Equation~\eqref{eq:SigmaOpole} was also used to test the numerical pole extraction of Appendix~\ref{app:numerics}, which reproduces it to $10^{-12}$.
+
+\subsection{Diagram A: the triangle}
+
+The internal chain carries both Yukawas (Figure~\ref{fig:A}). For the direct ordering $k_1=k$, $k_2=k+p_2$, $k_3=k+p_2-p_3$, and
+\begin{equation}
+i\mathcal M_A=G\lambda^2\dk\Big(1+\frac{(p_1-k_1)^2}{M^2}\Big)\frac{\bar u(p_4)\gamma_\mu(\slashed k_3+m)(\slashed k_2+m)(\slashed k_1+m)\gamma^\mu u(p_1)}{D_1D_2D_3}+(\text{crossed}),
+\label{eq:MA}
+\end{equation}
+where the crossed ordering has $k_1=k$, $k_2=k-p_3$, $k_3=k-p_3+p_2$. The loop momenta involve only $p_2$ and $p_3$, so the scalar integrals are $C_{\dots}(s_2,t,s_3;m,m,m)$. The numerator reduces with
+\begin{equation}
+\gamma_\mu\slashed a\slashed b\slashed c\gamma^\mu=-2\slashed c\slashed b\slashed a+2\eps\,\slashed a\slashed b\slashed c,
+\end{equation}
+followed by Passarino--Veltman reduction.
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}{0.45\textwidth}\centering
+\begin{tikzpicture}
+\begin{feynhand}
+\vertex [particle] (p1) at (-2.2,0) {$p_1$};
+\vertex [particle] (p4) at (2.2,0) {$p_4$};
+\vertex [particle] (p2) at (-2.2,2.4) {$p_2$};
+\vertex [particle] (p3) at (2.2,2.4) {$p_3$};
+\vertex (b1) at (-0.45,0); \vertex (b2) at (0.45,0);
+\vertex (y2) at (-0.9,1.6); \vertex (y3) at (0.9,1.6);
+\propag [fer] (p1) to (b1);
+\propag [fer] (b2) to (p4);
+\propag [fer] (b1) to [edge label=$k_1$] (y2);
+\propag [fer] (y2) to [edge label=$k_2$] (y3);
+\propag [fer] (y3) to [edge label=$k_3$] (b2);
+\propag [sca] (p2) to (y2);
+\propag [sca] (y3) to (p3);
+\opbar{b1}{b2}
+\end{feynhand}
+\end{tikzpicture}
+\caption{$A$, direct}
+\end{subfigure}
+\begin{subfigure}{0.45\textwidth}\centering
+\begin{tikzpicture}
+\begin{feynhand}
+\vertex [particle] (p1) at (-2.2,0) {$p_1$};
+\vertex [particle] (p4) at (2.2,0) {$p_4$};
+\vertex [particle] (p3) at (-2.2,2.4) {$p_3$};
+\vertex [particle] (p2) at (2.2,2.4) {$p_2$};
+\vertex (b1) at (-0.45,0); \vertex (b2) at (0.45,0);
+\vertex (y2) at (-0.9,1.6); \vertex (y3) at (0.9,1.6);
+\propag [fer] (p1) to (b1);
+\propag [fer] (b2) to (p4);
+\propag [fer] (b1) to [edge label=$k_1$] (y2);
+\propag [fer] (y2) to [edge label=$k_2$] (y3);
+\propag [fer] (y3) to [edge label=$k_3$] (b2);
+\propag [sca] (y2) to (p3);
+\propag [sca] (p2) to (y3);
+\opbar{b1}{b2}
+\end{feynhand}
+\end{tikzpicture}
+\caption{$A$, crossed: $p_3$ leaves first}
+\end{subfigure}
+\caption{The triangle. The grey bar is the four-quark operator. The loop is $\{k_1,k_2,k_3\}$, and only $p_2$, $p_3$ flow into it.}
+\label{fig:A}
+\end{figure}
+
+\subsection{Diagrams B: tree pole times bubble}
+
+One Yukawa sits on the internal chain and the other on the external line, giving four diagrams: the bubble on $p_2$ or on $p_3$, combined with an $s$-channel ($P=p_1+p_2$) or $u$-channel ($p_1-p_3$) propagator (Figure~\ref{fig:BDE}a). For example,
+\begin{equation}
+i\mathcal M_{B_1}=G\lambda^2\,\bar u(p_4)\,\tS(P)\,\Big[\dk\Big(1+\frac{(p_1-k)^2}{M^2}\Big)\frac{\gamma_\mu(\slashed k+\slashed p_2+m)(\slashed k+m)\gamma^\mu}{D(k)D(k+p_2)}\Big]u(p_1).
+\end{equation}
+At dimension 6 the bracket is Eq.~\eqref{eq:SigmaO}, so
+\begin{equation}
+\mathcal M_{B_1}\big|_{\rm dim\,6}=\frac{G\lambda^2}{16\pi^2}\,\Sigma_O(s_2)\,\frac{\bar u(p_4)(\slashed P+m)u(p_1)}{s-m^2}.
+\end{equation}
+This is the tree $s$-channel diagram with the $h\bar dd$ coupling shifted by $\delta\lambda/\lambda=-\tfrac{G}{16\pi^2}\Sigma_O(s_2)$. Its UV pole, Eq.~\eqref{eq:SigmaOpole}, is the one-loop mixing of the four-quark operators into $O_{dH}$, which goes through the redundant structure $\bar q\,d\,D^2H$ and the equation of motion. For $s_2>4m^2$, $B_0(s_2)$ has the $h\to d\bar d$ cut in $s_2$, not in $s$.
+
+\subsection{Diagram D: tadpole mass insertion}
+
+The open tadpole $\gamma_\mu\tS(k)\gamma^\mu$ integrates to a constant proportional to $m\,A_0(m)$ (Figure~\ref{fig:BDE}b). It sits on the $s$- and $u$-channel tree propagators and on the external legs, and the on-shell mass counterterm absorbs it ($\delta Z=0$ at dimension 6). It renormalises $m$ but not $\lambda=m/v$. Together with B and E, the $\mathcal O(G)$ shift of the $h\bar dd$ coupling relative to $m/v$ is physical: it is the $O_{dH}$ effect. This describes the dimension-6 part. With the $Q^2/M^2$ part the tadpole becomes a full self-energy, $\Sigma(P)=a\slashed P+b\,mP^2+c\,m$, which also renormalises the wave function at $\mathcal O(G/M^2)$. Between the tree poles it is $\mathcal O(s^0)$, so it never produces an $s^2$ term.
+
+\subsection{Diagram E: vertex bubble with $h^3$}
+
+The internal chain carries one Yukawa, whose $h$ line ends on the cubic vertex (Figure~\ref{fig:BDE}c). With $q=p_2-p_3$,
+\begin{equation}
+\mathcal M_E\big|_{\rm dim\,6}=\frac{G\lambda\lambda_3}{16\pi^2}\,\Sigma_O(t)\,\frac{\bar u(p_4)u(p_1)}{t-m_h^2}\ \xrightarrow{\;t\to0\;}\ -\frac{G\lambda\lambda_3}{16\pi^2m_h^2}\,\Sigma_O(0)\,\bar u u .
+\end{equation}
+It depends on $t$ alone. With the $Q^2/M^2$ part of the vertex the bubble is no longer proportional to the unit matrix, but since $Q=p_1-k$ and $\slashed p_1u(p_1)=mu(p_1)$, $E$ still depends only on $t$.
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}{0.32\textwidth}\centering
+\begin{tikzpicture}
+\begin{feynhand}
+\vertex [particle] (p1) at (-1.9,0) {$p_1$};
+\vertex [particle] (p4) at (2.4,0) {$p_4$};
+\vertex [particle] (p2) at (-1.2,2.2) {$p_2$};
+\vertex [particle] (p3) at (2.0,1.4) {$p_3$};
+\vertex (b1) at (-0.7,0); \vertex (b2) at (0.1,0);
+\vertex (y2) at (-0.3,1.1); \vertex (y3) at (1.3,0);
+\propag [fer] (p1) to (b1);
+\propag [fer] (b1) to [out=90,in=180] (y2);
+\propag [fer] (y2) to [out=0,in=90] (b2);
+\propag [fer] (b2) to [edge label'=$P$] (y3);
+\propag [fer] (y3) to (p4);
+\propag [sca] (p2) to (y2);
+\propag [sca] (y3) to (p3);
+\opbar{b1}{b2}
+\end{feynhand}
+\end{tikzpicture}
+\caption{$B_1$}
+\end{subfigure}
+\begin{subfigure}{0.32\textwidth}\centering
+\begin{tikzpicture}
+\begin{feynhand}
+\vertex [particle] (p1) at (-2.1,0) {$p_1$};
+\vertex [particle] (p4) at (2.1,0) {$p_4$};
+\vertex [particle] (p2) at (-1.7,1.4) {$p_2$};
+\vertex [particle] (p3) at (1.7,1.4) {$p_3$};
+\vertex (y2) at (-1.2,0); \vertex (y3) at (1.2,0);
+\vertex (b1) at (-0.4,0); \vertex (b2) at (0.4,0);
+\propag [fer] (p1) to (y2);
+\propag [fer] (y2) to (b1);
+\propag [fer] (b1) to [out=90,in=90,looseness=2.2] (b2);
+\propag [fer] (b2) to (y3);
+\propag [fer] (y3) to (p4);
+\propag [sca] (p2) to (y2);
+\propag [sca] (y3) to (p3);
+\opbar{b1}{b2}
+\end{feynhand}
+\end{tikzpicture}
+\caption{$D$ (on the $s$-channel line)}
+\end{subfigure}
+\begin{subfigure}{0.32\textwidth}\centering
+\begin{tikzpicture}
+\begin{feynhand}
+\vertex [particle] (p1) at (-1.9,0) {$p_1$};
+\vertex [particle] (p4) at (1.9,0) {$p_4$};
+\vertex [particle] (p2) at (-1.5,2.7) {$p_2$};
+\vertex [particle] (p3) at (1.5,2.7) {$p_3$};
+\vertex (b1) at (-0.4,0); \vertex (b2) at (0.4,0);
+\vertex (y) at (0,1.1); \vertex (w) at (0,2.0);
+\propag [fer] (p1) to (b1);
+\propag [fer] (b1) to [out=90,in=180] (y);
+\propag [fer] (y) to [out=0,in=90] (b2);
+\propag [fer] (b2) to (p4);
+\propag [sca] (y) to [edge label'=$q$] (w);
+\propag [sca] (p2) to (w);
+\propag [sca] (w) to (p3);
+\opbar{b1}{b2}
+\end{feynhand}
+\end{tikzpicture}
+\caption{$E$}
+\end{subfigure}
+\caption{The remaining open-line diagrams: (a) one of the four pole-times-bubble diagrams; (b) a tadpole mass insertion; (c) the vertex bubble with the cubic $h$ coupling.}
+\label{fig:BDE}
+\end{figure}
+
+\section{Cut structure in $s$}\label{sec:cut}
+
+An $s$-channel cut needs at least two internal lines separating $\{p_1,p_2\}$ from $\{p_3,p_4\}$. The operator has no $h$ leg, and each Yukawa vertex has only two fermion legs. So in every diagram above, the only line that can carry $P=p_1+p_2$ (or $p_1-p_3$) is a single tree propagator. The loop denominators depend only on $p_2$ and $p_3$ (the invariants $s_2$, $s_3$, $t$). The numerators do contain $p_1$, through the spinors and, at dimension 8, through $Q^2=(p_1-k)^2$, but numerators are polynomial in $s$ and cannot produce a cut. Therefore:
+
+\begin{quote}
+At one loop and $\mathcal O(G)$, the forward $dh\to dh$ amplitude in the EFT has no discontinuity in $s$ at fixed $t$.
+\end{quote}
+
+$s$ enters only through the poles $1/(s-m^2)$ and $1/(u-m^2)$, through spinor structures such as $\bar u(p_1)\slashed p_2u(p_1)=2p_1\!\cdot\!p_2=s-m^2-s_2$, and, at dimension 8, through $Q^2$. This matters for the dispersion relation: on the EFT side, at this order, the low-energy amplitude is poles plus a polynomial in $s$.
+
+\section{Power counting in $s$ and the dimension-8 insertion}
+
+\paragraph{Dimension 6.} Only $p_2$ and $p_3$ enter the loops. The Dirac structures reduce to $\{1,\slashed p_2,\slashed p_3,\slashed p_2\slashed p_3\}$, with coefficients depending on $s_2,s_3,t,m$. Between the spinors each grows at most linearly in $s$. Away from the poles, the dimension-6 amplitude is a polynomial of degree at most one in $s$, so it gives no $s^2$ term.
+
+\paragraph{Dimension 8: where $Q$ goes.} The vertex in Eq.~\eqref{eq:open} carries $(1+Q^2/M^2)$, with the same sign as the dimension-6 term. In each diagram:
+\begin{itemize}
+\item In $A$, $Q=p_1-k_1$, so $Q^2=m^2-2p_1\!\cdot\!k+k^2$. After tensor reduction $p_1\!\cdot\!k$ becomes $C_i\,p_1\!\cdot\!p_{2,3}$, which is $\mathcal O(s)$. Multiplied by $\bar u\slashed p_2u=\mathcal O(s)$, this gives an $s^2$ term.
+\item In $B$, $p_1\!\cdot\!k\to B_1\,p_1\!\cdot\!p_2$, and the result is $s^2/(s-m^2)$: linear in $s$ plus a pole, so no $s^2$ term.
+\item In $E$, $p_1\!\cdot\!k\to B_1\,p_1\!\cdot\!q=-B_1t/2$, and $\slashed p_1u(p_1)=mu(p_1)$, so $E$ has no $s$-dependence at all.
+\item In $D$, the tadpole gives $k^2$ and $p_1\!\cdot\!k\to0$ terms: no $s^2$.
+\end{itemize}
+
+\paragraph{The $s^2$ term is UV divergent.} Write the forward, spin-averaged amplitude as $\mathcal M(s)=\tfrac12\mathrm{tr}[(\slashed p_1+m)\,\Gamma]$ at $p_4=p_1$, $p_3=p_2$. Extracting the $1/\eps$ pole of Eq.~\eqref{eq:MA} numerically (Appendix~\ref{app:numerics}) gives
+\begin{equation}
+\mathcal M_A\Big|_{1/\eps}=\frac{G\lambda^2}{16\pi^2}\,\frac1\eps\Big[c_0+\frac{1}{M^2}\big(2s^2+c_1s+c_0'\big)\Big],
+\label{eq:pole}
+\end{equation}
+where $c_0$, $c_1$, $c_0'$ depend on $m$ and $m_h$. The direct and crossed orderings each contribute exactly $1\cdot s^2$, so they add rather than cancel. The coefficient $2$ is independent of $m$ and $m_h$; we checked four mass choices. At dimension 6, the sum of the two orderings has an $s$-independent pole.
+
+\paragraph{What the pole means.} The tree-level EFT has no $\psi^2H^2D^3$ operator, so nothing at tree level absorbs this pole. It is the one-loop mixing of the $\psi^4D^2$ operator into a $\psi^2H^2D^3$ operator, of order $\se^2\lambda^2/(16\pi^2M^4)$. In the EFT the $s^2$ coefficient therefore runs. By the method of regions, the full one-loop amplitude is the soft region (exactly these EFT diagrams, with $1/\eps_{\rm UV}+\ln\mu^2/m_{\rm IR}^2$) plus the hard region (local, with $-1/\eps_{\rm IR}+\ln M^2/\mu^2$). The $\mu$-dependence cancels in the sum, which leaves a leading logarithm in the full theory:
+\begin{equation}
+\boxed{\;\mathcal M_{\rm forward}\supset\frac{\se^2\lambda^2}{8\pi^2M^4}\,s^2\,\ln\frac{M^2}{m_{\rm IR}^2}\;}
+\label{eq:LL}
+\end{equation}
+where $m_{\rm IR}$ stands for the light scales ($m$, $m_h$, $s_2$). Only the coefficient of the logarithm is fixed at this order; which light scale sits inside it is a non-logarithmic effect. Its sign is positive. That agrees with an independent expectation: the full theory's $s$-channel cut through the $d+\sA$ state is the square of the $\mathcal O(\se\lambda)$ amplitude $dh\to d\sA$, so it is positive, and in a forward dispersion relation it feeds a positive $s^2$ coefficient. The non-logarithmic part of the $s^2$ coefficient needs the hard-region (one-loop matching) calculation, and is scheme dependent separately in each region. Any statement about $B_2$ must use the sum. Relate Eq.~\eqref{eq:LL} to your normalisation of $B_2$ before quoting it.
+
+\section{Map to the full-theory topologies}
+
+The soft region is obtained by shrinking the heavy line $X=\sA$ in each full-theory diagram. We use Feynman--'t Hooft gauge, $\alpha=1$. The $\ell^\mu\ell^\nu$ part of the propagator for general $\alpha$ is of the same order in $1/M$ as the $Q^2/M^4$ term diagram by diagram, so dropping it is legitimate only because the $S$-matrix does not depend on $\alpha$. Figure~\ref{fig:shrink} shows the case that matters most. The table lists the rest.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[baseline=(c)]
+\begin{feynhand}
+\vertex [particle] (p1) at (-2.2,0) {$p_1$};
+\vertex [particle] (p4) at (2.2,0) {$p_4$};
+\vertex [particle] (p2) at (-2.2,2.4) {$p_2$};
+\vertex [particle] (p3) at (2.2,2.4) {$p_3$};
+\vertex (a) at (-0.9,0); \vertex (c) at (0.9,0);
+\vertex (y2) at (-0.9,1.6); \vertex (y3) at (0.9,1.6);
+\propag [fer] (p1) to (a);
+\propag [fer] (c) to (p4);
+\propag [fer] (a) to [edge label=$\ell_1$] (y2);
+\propag [fer] (y2) to [edge label=$\ell_2$] (y3);
+\propag [fer] (y3) to [edge label=$\ell_3$] (c);
+\propag [sca] (p2) to (y2);
+\propag [sca] (y3) to (p3);
+\propag [bos] (c) to [edge label=$\ell$] (a);
+\end{feynhand}
+\end{tikzpicture}
+\quad$\xrightarrow{\;\text{soft region, }|\ell|\ll M\;}$\quad
+\begin{tikzpicture}[baseline=(c)]
+\begin{feynhand}
+\vertex [particle] (p1) at (-2.2,0) {$p_1$};
+\vertex [particle] (p4) at (2.2,0) {$p_4$};
+\vertex [particle] (p2) at (-2.2,2.4) {$p_2$};
+\vertex [particle] (p3) at (2.2,2.4) {$p_3$};
+\vertex (b1) at (-0.45,0); \vertex (c) at (0.45,0);
+\vertex (y2) at (-0.9,1.6); \vertex (y3) at (0.9,1.6);
+\propag [fer] (p1) to (b1);
+\propag [fer] (c) to (p4);
+\propag [fer] (b1) to [edge label=$k_1$] (y2);
+\propag [fer] (y2) to [edge label=$k_2$] (y3);
+\propag [fer] (y3) to [edge label=$k_3$] (c);
+\propag [sca] (p2) to (y2);
+\propag [sca] (y3) to (p3);
+\opbar{b1}{c}
+\end{feynhand}
+\end{tikzpicture}
+\caption{The full-theory box $\Box_1=\{\ell,\ell+p_1,\ell+p_1+p_2,\ell+p_4\}$ (left) and its soft region, the EFT triangle $A$ (right). In the soft region the light loop momenta are small and the $\sA$ propagator is expanded, $1/(\ell^2-M^2)\to-(1/M^2)(1+\ell^2/M^2+\dots)$, with $\ell=k_1-p_1=-Q$, so $\ell^2=Q^2$.}
+\label{fig:shrink}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{ll}
+\toprule
+Full theory (heavy line shrunk) & EFT diagram\\
+\midrule
+$\Box_1=\{\ell,\ell+p_1,\ell+p_1+p_2,\ell+p_4\}$ & $A$ (direct)\\
+crossed box $\{\ell,\ell+p_1,\ell+p_1-p_3,\ell+p_4\}$ & $A$ (crossed)\\
+$\triangleright_1$ with the $s$-channel part of $A_4(cd)$ & $B_1$, bubble on $p_2$\\
+$\triangleleft_1$ ($p_1\to p_4$, $p_2\to p_3$) & bubble on $p_3$\\
+$u$-channel triangles & $u$-channel bubbles\\
+$\sA$-exchange quark self-energy & $D$\\
+$\sA$-exchange vertex triangle $\{\ell,\ell+p_1,\ell+p_4\}$ with $h^3$ & $E$\\
+\bottomrule
+\end{tabular}
+\caption{Soft regions of the full-theory diagrams.}
+\end{table}
+
+For $\alpha\neq1$ the $\ell^\mu\ell^\nu$ terms of the $\sA$ propagator move between diagrams through Ward identities, and only the sum matches. Their EFT counterpart is an operator proportional to $(\partial\cdot J)^2/M^4$, which vanishes by the equations of motion.
+
+In this model the full-theory $A_4(cd)$ has no contact term and no $u$-channel heavy-scalar pole ($c_4=d_u=0$). The full-theory $s$-cut of $\triangleright_1$ starts at $s=(M+m)^2$, outside the EFT. On the EFT side of the forward dispersion relation there is no cut at this order (Section~\ref{sec:cut}). So the UV integral, including $B_{2,\rm UV\,anom}$, has to reproduce the $s^2$ coefficient of the full amplitude, whose $\ln M^2$-enhanced part is Eq.~\eqref{eq:LL}. That is a concrete check of the anomalous-threshold formula: the dispersive integral of the triple-cut representation over $s\gtrsim M^2$ must produce $\ln(M^2/m_{\rm IR}^2)$ with coefficient $\se^2\lambda^2/(8\pi^2M^4)$, in whatever normalisation $B_2$ is defined.
+
+\appendix
+\section{Numerical extraction of the UV poles}\label{app:numerics}
+
+For an integrand $F(k)$ with large-$k$ expansion $\sum_n f_{-n}(k)$, homogeneous of degree $-n$, the $1/\eps$ pole of $\dk F$ is
+\begin{equation}
+\dk F\Big|_{1/\eps}=\frac{i}{16\pi^2}\,\frac1\eps\,\big\langle (k^2)^2f_{-4}(k)\big\rangle_{S^3},
+\end{equation}
+where the average is over the Euclidean unit sphere after the Wick rotation $k^0=ik_4$. Two steps implement this.
+\begin{enumerate}
+\item $f_{-4}(\hat k)$ is the coefficient of $\lambda^{-4}$ in $F(\lambda\hat k)$, computed as $\oint\frac{d\lambda}{2\pi i}\lambda^3F(\lambda\hat k)$ on a circle $|\lambda|=60$ that encloses all propagator zeros (96-point trapezoid rule, exponentially convergent).
+\item The $S^3$ average uses $x=(\sqrt{1-u}\cos a,\sqrt{1-u}\sin a,\sqrt u\cos b,\sqrt u\sin b)$, with flat measure $du\,da\,db$: 10-point Gauss--Legendre in $u$ and 24-point trapezoid in $a$, $b$. This is exact for the polynomials that occur.
+\end{enumerate}
+Dirac algebra is done with explicit $4\times4$ matrices in four dimensions, which is enough for the coefficient of $1/\eps$. The method reproduces Eq.~\eqref{eq:SigmaOpole} to $10^{-12}$. The forward amplitude is evaluated at seven values of $s$ and fitted to a polynomial; the $s^2$ coefficient comes out as $2.000$ (sum) and $1.000$ (each ordering) for $(m,m_h)=(1,0.7),(1,0.3),(0.5,0.7),(2,1)$. The script is \texttt{uvpole.py}.
+
+\end{document}

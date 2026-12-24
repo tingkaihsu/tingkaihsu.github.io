@@ -1,0 +1,504 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,slashed,booktabs,bm}
+\usepackage[colorlinks=true,linkcolor=blue!60!black]{hyperref}
+\usepackage{xcolor}
+
+\newcommand{\Amp}{\mathcal{A}}
+\newcommand{\Cut}{\mathrm{Cut}}
+\newcommand{\Disc}{\mathrm{Disc}}
+\newcommand{\res}{\mathop{\mathrm{Res}}}
+\newcommand{\B}{\mathcal{B}_2}
+\newcommand{\K}{\mathcal{K}}
+\newcommand{\avg}[1]{\big\langle #1\big\rangle}
+\newcommand{\shat}{\hat s}
+\newcommand{\draft}[1]{\texttt{#1}}
+\newcommand{\why}[1]{\par\smallskip\noindent\textit{Why this step.} #1\par\smallskip}
+\theoremstyle{plain}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{remark}{Remark}
+\newtheorem{example}{Example}
+
+\title{Proposal for Section 3.3 (v2):\\ the IR observable of the auxiliary scattering and the\\ IR-calculable leading UV anomalous threshold}
+\author{Companion note to \texttt{main\_v4.tex}}
+\date{3 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent This note proposes a replacement for Section~3.3 of the draft. It starts by defining the infrared observable of an auxiliary scattering of stable fermions, $\psi\bar\psi\to\bar\psi\psi$, and ends by showing that the resulting on-shell formula reproduces the leading large-mass results of the draft: Eq.~\draft{eq:UV\_anom\_large\_M\_exp} of Section~3.2, and Eqs.~\draft{eq:B2\_spin0} and \draft{eq:B2\_spin1} of Section~4. Every step is stated as a lemma with its assumptions. Each lemma is checked numerically at exact complex kinematics (script \texttt{sec33\_check.py}, re-run for this version). Two features carry the argument. In the forward limit the light propagator of the box is almost constant along the cut, so the residue sum collapses to a circle average with the prefactor $\shat/(s_3-s_2)$. At leading order in $1/M$ the numerator can then be evaluated at strictly forward kinematics, where every line is on shell and the numerator factorizes into the auxiliary residue times a product of decay amplitudes.
+\end{abstract}
+
+\tableofcontents
+
+%=======================================================================
+\section{How to read this note}
+%=======================================================================
+
+The logic has seven steps. The table lists each step, the ingredient it uses, and where it is checked.
+
+\begin{center}\small
+\begin{tabular}{clll}
+\toprule
+& Statement & Ingredient & Check\\
+\midrule
+1 & Define $\B^{\,h}$ from the auxiliary amplitude (Def.~\ref{def:B2}) & low-energy EFT & Eq.~\eqref{eq:Bvalues}\\
+2 & $\B^{\,h}=\sum_X\rho_XR_{X,h}(M_X^2)/M_X^6$ (L.~\ref{lem:disp}) & dispersion relation & toy example\\
+3 & Only the box diagram survives (L.~\ref{lem:box}) & A1--A3, power counting & draft Sec.~3.3.1\\
+4 & Residue sum $=$ circle average (L.~\ref{lem:circle}) & residue theorem & roots\\
+5 & $D_t\simeq D_0=(s_3-s_2)/\shat$ on the circle (L.~\ref{lem:D0}) & forward kinematics & $10^{-4}$\\
+6 & Numerator at strictly forward kinematics (L.~\ref{lem:forward}) & $q\propto s_2-s_3$ & $\propto M^{-2}$\\
+7 & Numerator $=$ residue $\times$ decay kernel (P.~\ref{prop:fact}, L.~\ref{lem:recon}) & completeness, Lorentz orbit & $10^{-14}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Steps 1--2 contain all the UV physics. Steps 3--7 only rearrange the cut integrand. Theorem~\ref{thm:main} assembles them, and Section~\ref{sec:match} compares the result with the method-of-regions calculation.
+
+%=======================================================================
+\section{Setting from Sections 3.1--3.2}
+\label{sec:setting}
+%=======================================================================
+
+\paragraph{Process and conventions.} Metric $(+,-,-,-)$. The main process is $\psi(p_1)\,h(p_2)\to h(p_3)\,\psi(p_4)$ with $p_1^2=p_4^2=m^2$, $p_2^2=s_2$, $p_3^2=s_3=s_2^*$, at forward kinematics $t=(p_2-p_3)^2=0$. For complex momenta $\bar u$ denotes the analytic Dirac conjugate. It is defined by $\bar u(\slashed p-m)=0$, $\bar u_Iu_J=2m\,\delta_{IJ}$ and $\sum_Iu_I\bar u_I=\slashed p+m$, and similarly $\bar v_Iv_J=-2m\,\delta_{IJ}$ and $\sum_Iv_I\bar v_I=\slashed p-m$. Vertex factors are written without factors of $i$.
+
+\paragraph{Triple cut.} On the $\triangleright$ cut, $\ell^2=M^2$, $\ell_1=\ell+p_1$ and $\ell_2=\ell+p_1+p_2$ are on shell, and
+\begin{equation}
+\ell(z)=\alpha p_1+\beta p_2+r\Big(\frac{Q}{z}+\bar Q z\Big),\qquad Q^2=\bar Q^2=0,\quad 2Q\cdot\bar Q=1,\quad Q,\bar Q\perp p_1,p_2,
+\end{equation}
+with $\alpha,\beta,r$ from Eqs.~\draft{eq:alpha}--\draft{eq:r2}. At large $M$, with $s=M^2\shat$,
+\begin{equation}
+\beta=-\frac1{\shat}+\mathcal O(M^{-2}),\qquad r^2=m^2+\frac{s_2(1-\shat)}{\shat^2}+\mathcal O(M^{-2}).
+\label{eq:betar}
+\end{equation}
+
+\paragraph{The starting formula.} Eq.~\draft{eq:UV\_anom\_full\_main} reads
+$B^{I_1I_4}_{2,\rm UV\,anom}=\mathcal N\sum_X\rho_X\int_{s^+_\triangleright}^{s^-_\triangleright}\frac{ds}{\pi i\,(s-s_0)^3}\,\Disc_s^2\mathcal I_\triangleright\;S_X+(\triangleright\leftrightarrow\triangleleft)$,
+where
+\begin{equation}
+S_X^{I_1I_4}(\shat)\equiv\sum_{z_i\in\{0,\,z^1_{\Box_1},\,z^1_{\Box_2}\}}\res_{z=z_i}\frac{\Cut^{I_1I_4}_{\triangleright,X}(z)}{z}.
+\label{eq:Sdef}
+\end{equation}
+I have inserted a constant $\mathcal N$ for the normalization of the loop measure. Section~\ref{sec:match} shows that $\mathcal N=1/(16\pi^2)$, the loop factor that is absent when the scalar integrals are normalized with $d^4\ell/(i\pi^2)$. Nothing before Section~\ref{sec:match} depends on its value. At large $M$, $\Disc_s^2\mathcal I_\triangleright=(2\pi i)^2/\sqrt\lambda$ with $\sqrt{\lambda(s,m^2,s_2)}=M^2\shat\,[1+\mathcal O(M^{-2})]$, and $ds/(s-s_0)^3=d\shat/(M^4\shat^3)\,[1+\mathcal O(M^{-2})]$. Since $(2\pi i)^2/(\pi i)=4\pi i$,
+\begin{equation}
+\boxed{\;B^{I_1I_4}_{2,\rm UV\,anom}=\mathcal N\,4\pi i\int_{\shat^+_\triangleright}^{\shat^-_\triangleright}\frac{d\shat}{\shat^4}\sum_X\frac{\rho_X}{M_X^6}\,S_X^{I_1I_4}(\shat)+(\triangleright\leftrightarrow\triangleleft)+\mathcal O(M^{-5})\;}
+\label{eq:start}
+\end{equation}
+This is Eq.~\draft{eq:UV\_anom\_large\_M\_exp}, with $\widehat\Cut=\Cut/M^2$ written out. With several heavy masses, $\shat=s/M_X^2$ is defined state by state. This is harmless because at leading order the $\shat$ integrand is the same function for every $X$.
+
+\paragraph{Goal.} Show that Eq.~\eqref{eq:start} equals
+\begin{equation}
+\boxed{\;B^{I_1I_4}_{2,\rm UV\,anom}=\mathcal N\,\frac{4\pi i}{s_3-s_2}\sum_{h\in H}\B^{\,h}\int_{\shat^+_\triangleright}^{\shat^-_\triangleright}\frac{d\shat}{\shat^3}\,\K^{I_1I_4}_h(\shat;s_2)\;+\;(\triangleright\leftrightarrow\triangleleft)\;}
+\label{eq:goal}
+\end{equation}
+where $\B^{\,h}$ (Definition~\ref{def:B2}) is a low-energy observable of stable-particle scattering, $H$ is a set of six helicity configurations, and $\K_h$ (Definition~\ref{def:K}) is built from IR decay amplitudes and kinematics only.
+
+%=======================================================================
+\section{The auxiliary scattering and its IR observable}
+\label{sec:obs}
+%=======================================================================
+
+\subsection{Which process, and why}
+
+Look at what the heavy state does in the box diagram. It is emitted at vertex $a$, where $\psi(p_1)$ meets the cut fermion $\ell_1$, and absorbed at vertex $d$, where the fermion $\ell_3=\ell+p_4$ meets $\psi(p_4)$. Read the cut fermion lines as external antifermions, $p_{1'}=-\ell_1$ and $p_{4'}=-\ell_3$. Then the two UV vertices and the $X$ line form the $s$-channel exchange diagram of
+\begin{equation}
+\psi(p_1)\,\bar\psi(p_{1'})\;\to\;\bar\psi(p_{4'})\,\psi(p_4),\qquad s_X=(p_1+p_{1'})^2=\ell^2 .
+\end{equation}
+The cut condition $\ell^2=M_X^2$ puts this exchange on its pole. By factorization, the residue at the pole is the polarization-summed product of the two on-shell three-point amplitudes,
+\begin{equation}
+R_X^{I_4\,I\,J\,I_1}\equiv\Pi_{(\mu)(\nu)}(\ell)\,\big[\bar u^{I_4}(p_4)\,V_3^{(\mu)}(d)\,v^{I}(p_{4'})\big]\big[\bar v^{J}(p_{1'})\,V_3^{(\nu)}(a)\,u^{I_1}(p_1)\big],
+\label{eq:R}
+\end{equation}
+where $\Pi$ is the physical polarization sum (Remark~\ref{rem:Pisign}). This is the only place the UV couplings enter the cut. So the auxiliary process is the natural carrier of the UV data. The task is to turn $R_X$ into something measurable at low energy.
+
+\begin{remark}[Sign of the spin-1 polarization sum]\label{rem:Pisign}
+With metric $(+,-,-,-)$, the physical polarization sum of a massive vector is $\sum\varepsilon_\mu\varepsilon^*_\nu=-\eta_{\mu\nu}+\ell_\mu\ell_\nu/M^2=-\mathcal P_{\mu\nu}$. The draft sets $\Pi^1=\mathcal P=\eta-\ell\ell/M^2$, which has the opposite sign. For $J=2$ the sum is quadratic in $\mathcal P$, so the sign does not matter there. For odd $J$ it flips the sign of the vector-model result. Either define $\mathcal P\equiv-\eta+\ell\ell/M^2$, or write $\Pi^1=-\mathcal P$.
+\end{remark}
+
+\subsection{Helicity configurations in the forward limit}
+
+Choose the collision axis along $\vec p_1$. In strictly forward elastic kinematics ($p_4=p_1$, $p_{4'}=p_{1'}$), rotations about this axis leave the momenta invariant, so $J_z$ is conserved:
+\begin{equation}
+h_1-h_{1'}=h_4-h_{4'}.
+\end{equation}
+With $h_i=\pm\tfrac12$, the difference takes the values $-1$ (one way), $0$ (two ways) and $+1$ (one way). The number of allowed configurations is therefore $1^2+2^2+1^2=6$. Call this set $H$. It contains the four configurations with $(h_4,h_{4'})=(h_1,h_{1'})$, plus two double flips, $(+,+)\to(-,-)$ and $(-,-)\to(+,+)$. The rank test in \texttt{basis\_rank.py} confirms that the little-group tensors span exactly six directions at real forward kinematics.
+
+\subsection{Definition of the observable}
+
+\begin{definition}[Auxiliary observable]\label{def:B2}
+Let $\Amp^{\rm aux}_{h,\rm low}(s)$ be the forward helicity amplitude of $\psi(p_1)\bar\psi(p_{1'})\to\bar\psi(p_{1'})\psi(p_1)$ computed in the low-energy EFT, for $h\in H$. Define
+\begin{equation}
+\B^{\,h}\equiv\frac12\,\partial_s^2\Big[\Amp^{\rm aux}_{h,\rm low}(s)-(\text{IR poles})\Big]_{s=s_0},\qquad h\in H .
+\end{equation}
+For the matching below we also use the antifermion-unpolarized combination
+\begin{equation}
+\mathcal B^{h_1}_{2,\rm unpol}\equiv\sum_{h'}\B^{\,(h_1,h';\,h_1,h')}.
+\end{equation}
+\end{definition}
+
+\paragraph{Why this is an IR observable.} $\Amp^{\rm aux}_{\rm low}$ is an amplitude of stable particles, computable in the EFT. Its $s^2$ term comes, at tree level, from the dimension-eight four-fermion operators (class $\psi^4D^2$). Dimension-six contact terms give spinor structures that grow at most like $s$, and dimension-ten terms are suppressed by $m^2/M^2$ or $s_0/M^2$. For the vector singlet, \texttt{spin1\_singlet\_matching.tex} gives $\mathcal L_{\rm EFT}\supset\frac{\mathsf e^2}{2M^4}J_\mu\Box J^\mu$, and the $s^2$ coefficient of its forward amplitude is the $\mathcal B_{2,\rm unpol}$ of Eq.~\eqref{eq:Bvalues}.
+
+\subsection{The dispersion relation: UV meaning of $\B^{\,h}$}
+
+\begin{lemma}[Dispersion relation]\label{lem:disp}
+Assume $\Amp^{\rm aux}_h(s)/s^2\to0$ as $|s|\to\infty$ at $t=0$, and let the heavy states contribute $\Amp^{\rm aux}_h\supset\sum_X\rho_X\,R_{X,h}(s)/(M_X^2-s)$, where $R_{X,h}$ is the helicity component of Eq.~\eqref{eq:R} at forward kinematics. Then
+\begin{equation}
+\B^{\,h}=\sum_X\frac{\rho_X}{M_X^6}\,R_{X,h}(M_X^2)\,\Big[1+\mathcal O\big(\tfrac{s_0}{M^2}\big)\Big].
+\label{eq:disp}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Apply Cauchy's theorem to $\Amp^{\rm aux}_h(s')/(s'-s_0)^3$ on a large circle. The arcs vanish by assumption, and the IR poles are subtracted by definition. The pole at $s'=M_X^2$ contributes $\rho_XR_{X,h}(M_X^2)/(M_X^2-s_0)^3$. This holds however $R_{X,h}(s)$ depends on $s$, because a residue only needs the numerator at the pole.
+
+The other channels need checking. The $u$ channel, $u=(p_1-p_{4'})^2$, would need a heavy state coupling to $\psi\psi$. This is absent when $X$ carries no fermion number, which is true for both models of Section~4. So there is no factor 2 from crossing (Remark~\ref{rem:factor2}). The $t$-channel exchange sits at $t=M_X^2$, while $t=0$ here, so it is an entire function of $s$. The boundedness assumption then makes it at most linear in $s$, and it drops out of $\partial_s^2$.
+\end{proof}
+
+\begin{example}[Toy model: why the residue is taken on the pole]
+Take $\Amp(s)=g^2(s-4m^2)/(M^2-s)$, so $R(s)=g^2(s-4m^2)$. Expanding at small $s$,
+\[
+\Amp=\frac{g^2(s-4m^2)}{M^2}\Big(1+\frac{s}{M^2}+\frac{s^2}{M^4}+\dots\Big),\qquad [s^2]\,\Amp=\frac{g^2}{M^4}-\frac{4m^2g^2}{M^6}=\frac{g^2(M^2-4m^2)}{M^6}=\frac{R(M^2)}{M^6}.
+\]
+Write $R(s)=R(M^2)+R'\,(s-M^2)$. The second term cancels the pole, leaves a constant, and does not contribute to $\partial_s^2$.
+\end{example}
+
+\begin{remark}[The factor 2 of the draft]\label{rem:factor2}
+The draft's Eq.~\draft{eq:dimension8\_coeff} includes a factor 2, attributed to $u$-channel crossing. By Lemma~\ref{lem:disp} the auxiliary amplitude has no heavy $u$-channel pole for a neutral $X$, so the 2 should be absent. The factor 2 in the vector model of Section~4 has a different origin: it is the value of $\mathcal B_{2,\rm unpol}$ (Eq.~\eqref{eq:Bvalues}). Crossing at complex momenta, the concern raised earlier, is never used. The dispersion relation is applied only at real forward kinematics, where the appendix's crossing relation holds as it stands.
+\end{remark}
+
+\subsection{Values for the two models}
+
+At forward kinematics with $p_{4'}=p_{1'}$, the unpolarized sum over the antifermion is $\sum_Iv^I\bar v^I(p_{1'})=\slashed p_{1'}-m$.
+
+\emph{Scalar doublet ($d$ quark).} The coupling $-y(\psi^0\bar dP_Rd+\psi^{0*}\bar dP_Ld)$ gives, for neutral $\psi^0$ exchange,
+\begin{equation}
+\sum_IR^{I_4IIJ_1}=y^2\,\bar u(p_1)\big[P_L(\slashed p_{1'}-m)P_R+P_R(\slashed p_{1'}-m)P_L\big]u(p_1)=y^2\,\bar u(p_1)\slashed p_{1'}u(p_1)=y^2(s-2m^2)\,\delta,
+\end{equation}
+using $P_L\slashed pP_R=\slashed pP_R$, $P_LP_R=0$ and $\bar u_I\gamma^\mu u_J=2p^\mu\delta_{IJ}$ at equal momenta.
+
+\emph{Vector singlet.} With $\Pi=-\eta+\ell\ell/M^2$ and $\ell=-(p_1+p_{1'})$,
+\begin{equation}
+\sum_IR^{I_4IIJ_1}=-\mathsf e^2\,\bar u(p_1)\gamma^\mu(\slashed p_{1'}-m)\gamma_\mu u(p_1)=\mathsf e^2\,\bar u(p_1)(2\slashed p_{1'}+4m)u(p_1)=\mathsf e^2(2s+4m^2)\,\delta .
+\end{equation}
+The $\ell\ell$ term vanishes, since $\bar u(p_1)(\slashed p_1+\slashed p_{1'})(\slashed p_{1'}-m)=m\bar u(\slashed p_{1'}-m)-m\bar u(\slashed p_{1'}-m)=0$. Evaluating at $s=M^2$ and using Eq.~\eqref{eq:disp} gives, per helicity of $\psi$,
+\begin{equation}
+\text{scalar doublet: }\ \mathcal B_{2,\rm unpol}=\frac{y^2}{M_0^4},\qquad\text{vector singlet: }\ \mathcal B_{2,\rm unpol}=\frac{2\,\mathsf e^2}{M_1^4},
+\label{eq:Bvalues}
+\end{equation}
+up to relative $\mathcal O(m^2/M^2)$. Both are positive, as a forward elastic coefficient should be. They agree with the numerical evaluation of $R$ ($-\sum_IR^{II}/M^2=1$ and $2$ in the $u$-spinor convention of the script).
+
+%=======================================================================
+\section{From the triple cut to an on-shell product}
+\label{sec:steps}
+%=======================================================================
+
+\subsection{Step 3: only the box diagram survives}
+
+\begin{lemma}\label{lem:box}
+Under A1--A3, at leading order in $1/M$,
+\begin{equation}
+\Cut_{\triangleright,X}(z)=\frac{N_X(z)}{D_t(z)}\Big[1+\mathcal O(M^{-2})\Big],\qquad
+N_X\equiv\Pi\;\bar u(p_4)V_3(d)(\slashed\ell_3+m)V_3(c)(\slashed\ell_2+m)V_3(b)(\slashed\ell_1+m)V_3(a)u(p_1),
+\label{eq:N}
+\end{equation}
+with $\ell_3=\ell+p_4$ and $D_t=\ell_3^2-m^2$. The sum in Eq.~\eqref{eq:Sdef} runs over $\{0,z^1\}$ with $z^1\equiv z^1_{\Box_1}$.
+\end{lemma}
+\begin{proof}
+Eq.~\draft{eq:4\_pt\_3\_pts} writes $\Amp_4(cd)$ as a $t$-channel fermion pole plus an $s$-channel fermion pole. The $s$-channel term carries $1/(s-m^2)=\mathcal O(M^{-2})$, as argued after Eq.~\draft{eq:new\_tri\_coeff}. A $u$-channel scalar exchange is excluded by A3. Even without A3 it would enter with $1/\kappa_{\Box_2}=\mathcal O(M^{-2})$ from Section~3.2.
+\end{proof}
+
+\why{After this step the only UV objects left are the two vertices $a$ and $d$ and $\Pi$. Everything else in $N_X$ is light-particle data.}
+
+\subsection{Step 4: the residue sum is a circle average}
+
+Use $2\ell\cdot p_1=-M^2$ (from $\ell^2=M^2$ and $\ell_1^2=m^2$) and $p_4=p_1+q$ with $q\equiv p_2-p_3$. Then
+\begin{equation}
+D_t=(\ell+p_1+q)^2-m^2=\ell^2+2\ell\cdot p_1+2\ell\cdot q=2\ell\cdot q .
+\end{equation}
+Insert the cut parametrization:
+\begin{equation}
+D_t(z)=\frac{\rho_-}{z}+D_0+\rho_+z,\qquad D_0=\beta(s_2-s_3),\quad\rho_-=2r\,q\cdot Q,\quad\rho_+=2r\,q\cdot\bar Q,
+\label{eq:Dt}
+\end{equation}
+where I used $q\cdot p_1=0$ and $q\cdot p_2=\tfrac12(s_2-s_3)$ (derived in Step~5). Since $q_\perp=2(q\cdot\bar Q)Q+2(q\cdot Q)\bar Q$, we have $\rho_+\rho_-=r^2q_\perp^2$. The box roots solve $\rho_+z^2+D_0z+\rho_-=0$.
+
+\begin{lemma}[Circle average]\label{lem:circle}
+If $|z^1|<1<|z^2|$, then
+\begin{equation}
+S_X=\res_{z=0}\frac{\Cut}{z}+\res_{z=z^1}\frac{\Cut}{z}=\oint_{|z|=1}\frac{dz}{2\pi i\,z}\Cut(z)=\int_0^{2\pi}\frac{d\varphi}{2\pi}\,\Cut(e^{i\varphi})\equiv\avg{\Cut}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{lem:box}, $\Cut/z$ is rational in $z$, and its only poles inside $|z|=1$ are $0$ and $z^1$. Apply the residue theorem.
+\end{proof}
+
+The root condition holds because $z^1z^2=\rho_-/\rho_+$ and $|z^1|\simeq|\rho_-/D_0|\ll1$ (Step~5). Choosing the scattering plane so that $\rho_+=-\rho_-$ gives $z^1z^2=-1$ exactly. The inner root is the draft's $z^1$: $\kappa(z)\equiv z\partial_zD_t=\rho_+z-\rho_-/z$, and $\kappa(z^1)=D_0+\mathcal O(\rho_+\rho_-/D_0)$ is the plus branch.
+
+\why{A circle average needs no knowledge of where the box roots are. This removes the $M$-dependent roots from the calculation altogether.}
+
+\subsection{Step 5: in the forward limit $D_t$ is constant on the circle}
+
+\paragraph{Evaluating $q$.} The vector $q$ satisfies three conditions: $q^2=t=0$; $p_4^2=(p_1+q)^2=m^2$, so $p_1\cdot q=0$; and $p_3^2=(p_2-q)^2=s_3$, so $p_2\cdot q=\tfrac12(s_2-s_3)$. In the centre-of-mass frame, $p_1=(E_1,0,0,k)$ and $p_2=(E_2,0,0,-k)$, with $E_{1,2}=(s\pm m^2\mp s_2)/(2\sqrt s)$ and $k=\sqrt\lambda/(2\sqrt s)$. Adding the two linear conditions gives $\sqrt s\,q^0=\tfrac12(s_2-s_3)$. Then $p_1\cdot q=0$ gives $q^z$, and $q^2=0$ gives the transverse part, using $E_1^2-k^2=m^2$:
+\begin{equation}
+q^0=\frac{s_2-s_3}{2\sqrt s},\qquad q^z=\frac{E_1}{k}q^0,\qquad q_\perp^2=(q^0)^2-(q^z)^2=\frac{m^2(s_2-s_3)^2}{\lambda(s,m^2,s_2)}.
+\label{eq:q}
+\end{equation}
+Here $q_\perp^2$ is the Lorentz square, so it equals the draft's $p_{3\perp}^2$. Every component of $q$ is proportional to $s_2-s_3=-2iM_R\Gamma$. The components along the $p_1$--$p_2$ plane are $\mathcal O(M_R\Gamma/M)$, and the transverse ones are $\mathcal O(mM_R\Gamma/M^2)$.
+
+\begin{lemma}[Constant denominator]\label{lem:D0}
+On $|z|=1$, $|D_t(z)-D_0|\le|\rho_-|+|\rho_+|$, and
+\begin{equation}
+\frac{|\rho_\pm|}{|D_0|}=\frac{|r|\,m\,|\shat|}{|\sqrt\lambda|}=\frac{|r|\,m}{M^2}\big[1+\mathcal O(M^{-2})\big],\qquad D_0=\frac{s_3-s_2}{\shat}\big[1+\mathcal O(M^{-2})\big].
+\label{eq:D0}
+\end{equation}
+Hence, uniformly on the circle, $1/D_t=(1/D_0)[1+\mathcal O(rm/M^2)]$, and
+\begin{equation}
+S_X=\frac{\avg{N_X}}{D_0}\Big[1+\mathcal O(M^{-2})\Big].
+\label{eq:collapse}
+\end{equation}
+\end{lemma}
+\begin{proof}
+$|\rho_\pm|^2=|r|^2|q_\perp^2|$ when $\rho_+=-\rho_-$. Use Eq.~\eqref{eq:q}, Eq.~\eqref{eq:betar} for $\beta$ and $r$, and $\sqrt\lambda=M^2\shat[1+\mathcal O(M^{-2})]$. Then apply Lemma~\ref{lem:circle}.
+\end{proof}
+
+\why{This is the step where the forward limit does its work. At fixed $t\neq0$, $q_\perp^2\simeq t$ is $\mathcal O(1)$, $D_t$ varies at order one around the circle, and nothing collapses. At $t=0$ the only transverse momentum comes from the width, and it is suppressed by $m/M^2$. The forward limit is a property of the main process, where $B_2$ is defined. It must not be imposed separately on the auxiliary process; Step~6 shows that the auxiliary kinematics becomes forward automatically.}
+
+\begin{remark}[Box and triangle pieces separately versus their sum]\label{rem:cancel}
+Write $N=\beta_-/z+\beta_0+\beta_+z$, with $D_t$ as in Eq.~\eqref{eq:Dt}. The separate coefficients are
+\begin{equation}
+d_\triangleright=\tfrac12\Big(\tfrac{\beta_-}{\rho_-}+\tfrac{\beta_+}{\rho_+}\Big),\qquad
+d_{\Box}=\beta_0-\tfrac{D_0}{2}\Big(\tfrac{\beta_-}{\rho_-}+\tfrac{\beta_+}{\rho_+}\Big),\qquad\kappa=\sqrt{D_0^2-4\rho_+\rho_-},
+\end{equation}
+so
+\begin{equation}
+d_\triangleright+\frac{d_\Box}{\kappa}=\frac{\beta_0}{\kappa}+\frac12\Big(\frac{\beta_-}{\rho_-}+\frac{\beta_+}{\rho_+}\Big)\Big(1-\frac{D_0}{\kappa}\Big)=\frac{\beta_0}{D_0}\Big[1+\mathcal O\big(\rho_+\rho_-/D_0^2\big)\Big],
+\end{equation}
+with $\beta_0=\avg N$. The terms $\beta_\pm/\rho_\pm$ are not small: both $\beta_\pm$ and $\rho_\pm$ are linear in $q$, so their ratio is $\mathcal O(\Gamma^0)$. They carry the helicity-flip ($\Delta J_z=\pm1$) structures discussed earlier. They appear in the draft's separate $c_\pm$ and $c_{0,\infty}$, and they cancel in the sum. In our earlier discussion I expected these flip data to survive at leading order. The check shows they do not: the remainder is suppressed by $M^{-2}$. At $M_R=2.6$, $m=1$, $d_\triangleright$ alone is $7\%$ of $S$ at $\Gamma=0.03$ and $2.3\%$ at $\Gamma=0.01$, while $(S-\avg N/D_0)/S$ is below $10^{-5}$.
+\end{remark}
+
+\subsection{Step 6: the numerator may be taken strictly forward}
+
+\begin{lemma}[Strictly forward numerator]\label{lem:forward}
+Let $N^{\rm os}_X(z)\equiv N_X(z)\big|_{s_3\to s_2}$, so $q=0$, $p_3=p_2$, $p_4=p_1$ and $\ell_3=\ell_1$. Then
+\begin{equation}
+\frac{S_X}{M^2}=\frac{\avg{N^{\rm os}_X}}{M^2D_0}\Big[1+\mathcal O\Big(\frac{M_R\Gamma}{mM}\Big)\Big].
+\label{eq:forwardlemma}
+\end{equation}
+At $q=0$ the fourth line of the box is on shell for every $z$.
+\end{lemma}
+\begin{proof}
+$N_X$ depends on $s_3$ only through $q$. It is analytic in $q$, so $\avg{N_X}-\avg{N_X^{\rm os}}=q^\mu\avg{\partial_\mu N}+\mathcal O(q^2)$. The vector $q$ enters in three places:
+\begin{itemize}
+\item $\slashed\ell_3=\slashed\ell_1+\slashed q$. Here $\slashed q$ replaces an $\mathcal O(M)$ matrix by one with $\mathcal O(M_R\Gamma/M)$ components, a relative change of $\mathcal O(M_R\Gamma/M^2)$.
+\item Momenta at vertex $d$, $p_4/M=(p_1+q)/M$. The relative change is again $\mathcal O(M_R\Gamma/M^2)$.
+\item The spinor $\bar u(p_4)$. Because $q\cdot p_1=0$ and $q^2=0$, $p_4$ is obtained from $p_1$ by the null rotation $\Lambda=\exp\omega$ with $\omega^\mu{}_\nu=(q^\mu p_{1\nu}-p_1^\mu q_\nu)/m^2$. One checks $\omega p_1=q$ and $\omega q=0$, so $\Lambda p_1=p_1+q$ exactly. In a little-group gauge transported by $\Lambda$, $\bar u(p_4)=\bar u(p_1)\,[1+\slashed q\slashed p_1/(2m^2)+\dots]$. Acting on the string this is at most a relative $\mathcal O(|q|/m)=\mathcal O(M_R\Gamma/(mM))$.
+\end{itemize}
+The worst case is the third item, which gives the bound in Eq.~\eqref{eq:forwardlemma}. Dividing by $D_0=\mathcal O(M_R\Gamma)$, the correction to $S_X/M^2$ is $\mathcal O(1/(mM))$, against a leading term $\mathcal O(1/\Gamma)$. It is suppressed by $1/M$ and by $\Gamma$.
+\end{proof}
+
+Numerically the correction is better than this bound. $\|S-\avg{N^{\rm os}}/D_0\|/M^2$ is independent of $\Gamma$ and scales as $M^{-2}$ (Table~\ref{tab:checks}). Equivalently, the relative error is $\mathcal O(M_R\Gamma/M^2)$, as the first two items alone would give. The spinor term apparently cancels to this order. A general proof of the sharper rate is left open; the leading-order statement needs only the bound.
+
+Lemmas~\ref{lem:circle}--\ref{lem:forward} combine into the key intermediate result, valid at leading order in $1/M$ and to all orders in $\Gamma$:
+\begin{equation}
+\boxed{\;\sum_X\frac{\rho_X}{M_X^6}S_X(\shat)=\frac{\shat}{s_3-s_2}\sum_X\frac{\rho_X}{M_X^6}\avg{N^{\rm os}_X}\;}
+\label{eq:keyresult}
+\end{equation}
+The enhancement $1/(s_3-s_2)\propto1/\Gamma$ has a simple origin: the light fermion between vertices $c$ and $d$ is off shell only by $D_0\propto s_3-s_2$, uniformly along the cut.
+
+\subsection{Step 7: on-shell factorization}
+
+\begin{proposition}[On-shell factorization]\label{prop:fact}
+At $q=0$ set $p_{1'}=p_{4'}=-\ell_1$. For every $z$,
+\begin{equation}
+N^{\rm os}_X(z)=\sum_{I,J}R_X^{I_4IJI_1}(z)\;K_{IJ}(z),\qquad K_{IJ}\equiv\bar v_I(p_{4'})\,V_3(c)\,(\slashed\ell_2+m)\,V_3(b)\,v_J(p_{1'}),
+\label{eq:fact}
+\end{equation}
+with $R_X$ from Eq.~\eqref{eq:R} at $p_4=p_1$.
+\end{proposition}
+\begin{proof}
+$\sum_Iv_I\bar v_I(p_{1'})=\slashed p_{1'}-m=-(\slashed\ell_1+m)$. Inserting this completeness relation twice, at the positions of $(\slashed\ell_3+m)$ and $(\slashed\ell_1+m)$ in Eq.~\eqref{eq:N}, produces two minus signs, which cancel. At $q=0$, $\slashed\ell_3+m=\slashed\ell_1+m$.
+\end{proof}
+
+$R_X$ is the auxiliary residue of Section~\ref{sec:obs}, now at strictly forward kinematics. $K$ is the product of the two IR decay amplitudes $b$ and $c$, glued over the on-shell $\ell_2$. Every object is on shell.
+
+\begin{lemma}[Reconstruction from $\B^{\,h}$]\label{lem:recon}
+For each $z$, the pair $(p_1,p_{1'}=-\ell_1(z))$ has the same invariants: $p_1^2=p_{1'}^2=m^2$ and $(p_1+p_{1'})^2=M_X^2$. All such pairs form one orbit of the complexified Lorentz group, because a nondegenerate Gram matrix determines the pair up to $SO(4,\mathbb C)$. Since $R_X$ is covariant,
+\begin{equation}
+R_X^{I_4IJI_1}(z)=\sum_{h\in H}R_{X,h}(M_X^2)\,\mathcal E_h^{I_4IJI_1}(z),\qquad
+\mathcal E_h\equiv R^{I_4}_{h_4}(p_1)\,R^{I}_{h_{4'}}(p_{1'})\,R^{*I_1}_{h_1}(p_1)\,R^{*J}_{h_{1'}}(p_{1'}),
+\label{eq:recon}
+\end{equation}
+with $z$-independent coefficients. Here $R^I_h$ are the draft's rotational projections, continued analytically, and $R^*$ denotes the dual basis. By Lemma~\ref{lem:disp},
+\begin{equation}
+\sum_X\frac{\rho_X}{M_X^6}R_X^{I_4IJI_1}(z)=\sum_{h\in H}\B^{\,h}\,\mathcal E_h^{I_4IJI_1}(z).
+\label{eq:RtoB}
+\end{equation}
+\end{lemma}
+\begin{proof}
+The $R_{X,h}$ are Lorentz-invariant functions of the invariants. Equation~\eqref{eq:disp} identifies their spectral sum with $\B^{\,h}$.
+\end{proof}
+
+\why{This is the bridge between the measurement and the cut. $\B^{\,h}$ is measured at real forward kinematics. The cut needs $R_X$ at complex forward kinematics. Both are forward elastic with the same $s$, so they lie on one Lorentz orbit and share the same six numbers. No crossing at complex momenta and no helicity-flip data enter.}
+
+%=======================================================================
+\section{The main result}
+\label{sec:result}
+%=======================================================================
+
+\begin{definition}[IR kernel]\label{def:K}
+\begin{equation}
+\K^{I_1I_4}_h(\shat;s_2)\equiv\int_0^{2\pi}\frac{d\varphi}{2\pi}\sum_{I,J}\mathcal E_h^{I_4IJI_1}(e^{i\varphi})\,K_{IJ}(e^{i\varphi})\Big|_{q=0}.
+\end{equation}
+It uses only the IR decay amplitudes, the rotational projections, and the triple-cut kinematics. These depend on $M$ only through $\shat$ at leading order, so $\ell^2=M^2$ may be replaced by $\ell^2=\Lambda^2$, as in the draft's prescription.
+\end{definition}
+
+\begin{theorem}[IR calculability]\label{thm:main}
+Under A1--A3, at $t=0$ and at leading order in $1/M$, Eq.~\eqref{eq:start} equals Eq.~\eqref{eq:goal}.
+\end{theorem}
+\begin{proof}
+\begin{align*}
+\sum_X\frac{\rho_X}{M_X^6}S_X
+&\overset{\text{L.\ref{lem:box},\ref{lem:circle}}}{=}\sum_X\frac{\rho_X}{M_X^6}\avg{\frac{N_X}{D_t}}
+\overset{\text{L.\ref{lem:D0}}}{=}\frac{1}{D_0}\sum_X\frac{\rho_X}{M_X^6}\avg{N_X}
+\overset{\text{L.\ref{lem:forward}}}{=}\frac{\shat}{s_3-s_2}\sum_X\frac{\rho_X}{M_X^6}\avg{N^{\rm os}_X}\\
+&\overset{\text{P.\ref{prop:fact}}}{=}\frac{\shat}{s_3-s_2}\avg{\sum_{I,J}\Big[\sum_X\frac{\rho_X}{M_X^6}R_X^{I_4IJI_1}\Big]K_{IJ}}
+\overset{\text{L.\ref{lem:recon}}}{=}\frac{\shat}{s_3-s_2}\sum_{h\in H}\B^{\,h}\,\K^{I_1I_4}_h.
+\end{align*}
+Each equality holds up to a relative $\mathcal O(M^{-1})$ or smaller. Insert this into Eq.~\eqref{eq:start}. The factor $\shat$ turns $d\shat/\shat^4$ into $d\shat/\shat^3$, which gives Eq.~\eqref{eq:goal}.
+\end{proof}
+
+\paragraph{What is UV and what is IR.} The only UV input is $\B^{\,h}$, a low-energy coefficient of stable-particle scattering. The decay amplitudes, rotational projections, endpoints $\shat^\pm_\triangleright(s_2)$, and the prefactor $1/(s_3-s_2)$ are IR data. No off-shell object appears: $\ell_3$ is on shell because $q\to0$ in the numerator.
+
+%=======================================================================
+\section{Matching with the large-mass results}
+\label{sec:match}
+%=======================================================================
+
+\subsection{The kernel for a neutral scalar decay}
+
+Take $V_3(b)=V_3(c)=y_\psi$, a Yukawa coupling of the neutral scalar to $\psi$. First an identity. Let $P\equiv\slashed\ell_1+m$, so $P^2=2mP$ on shell. Using $\slashed\ell_2\slashed\ell_1=2\ell_1\!\cdot\!\ell_2-\slashed\ell_1\slashed\ell_2$,
+\begin{equation}
+P\,\slashed\ell_2\,P=P\big[2\ell_1\!\cdot\!\ell_2-(\slashed\ell_1-m)\slashed\ell_2\big]=2\ell_1\!\cdot\!\ell_2\,P-(\ell_1^2-m^2)\slashed\ell_2=2\ell_1\!\cdot\!\ell_2\,P,
+\end{equation}
+so $P(\slashed\ell_2+m)P=(2\ell_1\!\cdot\!\ell_2+2m^2)P$. On the cut, $2\ell_1\!\cdot\!\ell_2=\ell_1^2+\ell_2^2-(\ell_2-\ell_1)^2=2m^2-s_2$, and therefore
+\begin{equation}
+(\slashed\ell_1+m)(\slashed\ell_2+m)(\slashed\ell_1+m)=(4m^2-s_2)(\slashed\ell_1+m).
+\end{equation}
+Sandwich between $\bar v_I(p_{1'})$ and $v_J(p_{1'})$. Since $\bar v(-\ell_1)\slashed\ell_1=m\bar v$ and $\slashed\ell_1v(-\ell_1)=mv$, each outer $P$ gives a factor $2m$, and $\bar v_Iv_J=-2m\delta_{IJ}$:
+\begin{equation}
+4m^2\,\bar v_I(\slashed\ell_2+m)v_J=(4m^2-s_2)\,2m\,(-2m)\delta_{IJ}\quad\Longrightarrow\quad
+K_{IJ}=y_\psi^2\,(s_2-4m^2)\,\delta_{IJ}.
+\label{eq:Kscalar}
+\end{equation}
+The result is analytic in $m$, so it also holds at $m\to0$ by continuity. By the draft's identity $\sum|\bar uv|^2=2(M^2-4m^2)$, with $M^2\to s_2$, $K=\tfrac12\sum_{\rm spins}|\Amp_3(h\to\psi\bar\psi)|^2\,\mathbf 1$: the kernel is the spin-summed squared decay amplitude. Numerically $K\propto\mathbf 1$ to $10^{-12}$, also for $y_S+y_P\gamma_5$.
+
+With $K\propto\delta_{IJ}$, orthonormality $\sum_IR^I_{h}R^{*I}_{h'}=\delta_{hh'}$ forces $h_{4'}=h_{1'}$, and forward $J_z$ conservation then gives $h_4=h_1$. So
+\begin{equation}
+\sum_{h\in H}\B^{\,h}\K_h^{I_1I_4}=y_\psi^2(s_2-4m^2)\sum_{h_1}\mathcal B^{h_1}_{2,\rm unpol}\,R^{I_4}_{h_1}(p_1)R^{*I_1}_{h_1}(p_1),
+\end{equation}
+which is independent of $z$ and $\shat$. In the draft's frame this is diagonal in $(I_1,I_4)$, matching the matrices in Eqs.~\draft{eq:B2\_spin0} and \draft{eq:B2\_spin1}. Below I write a single diagonal entry.
+
+\subsection{The $\shat$ integral}
+
+From Eq.~\draft{eq:ano\_bounds}, $\shat^\pm=\big(s_2\pm\sqrt{s_2(s_2-4m^2)}\big)/(2m^2)$. Rationalizing,
+\begin{equation}
+\frac1{\shat^\pm}=\frac{2m^2\big(s_2\mp\sqrt{s_2(s_2-4m^2)}\big)}{s_2^2-s_2(s_2-4m^2)}=\frac{1\mp\beta_2}{2},\qquad\beta_2\equiv\sqrt{1-\frac{4m^2}{s_2}},
+\end{equation}
+with principal branches, which agree for $s_2$ near the real axis above $4m^2$. Then
+\begin{equation}
+\int_{\shat^+}^{\shat^-}\frac{d\shat}{\shat^3}=\frac12\Big[\frac1{(\shat^+)^2}-\frac1{(\shat^-)^2}\Big]=\frac18\big[(1-\beta_2)^2-(1+\beta_2)^2\big]=-\frac{\beta_2}{2}.
+\end{equation}
+
+\subsection{The $\triangleright$ and $\triangleleft$ terms}
+
+Insert into Eq.~\eqref{eq:goal}:
+\begin{equation}
+\triangleright:\quad \mathcal N\,\frac{4\pi i}{s_3-s_2}\,y_\psi^2(s_2-4m^2)\,\mathcal B_{2,\rm unpol}\Big(-\frac{\beta_2}{2}\Big)
+=\mathcal N\,2\pi i\,y_\psi^2\,\mathcal B_{2,\rm unpol}\,\frac{(s_2-4m^2)\beta_2}{s_2-s_3}.
+\end{equation}
+The $\triangleleft$ term follows from $\triangleright$ by $p_1\leftrightarrow p_4$, $p_2\leftrightarrow p_3$. This swaps $s_2\leftrightarrow s_3$ and reverses the direction of continuation ($+\to-$). The $\pm$ labels of the branch points are fixed by the direction of continuation (Figure~\draft{fig:unstable\_pole}), not by the branch of the square root. Reversing the direction therefore exchanges the endpoints, and the $\shat$ integral becomes $+\beta_3/2$. Equivalently, for $s_3=s_2^*$ the $\triangleleft$ term is the complex conjugate of the $\triangleright$ term, which makes $B_{2,\rm UV\,anom}$ real. Either way,
+\begin{equation}
+\boxed{\;B_{2,\rm UV\,anom}=\mathcal N\;2\pi i\;y_\psi^2\,\mathcal B_{2,\rm unpol}\;\frac{(s_2-4m^2)\beta_2+(s_3-4m^2)\beta_3}{s_2-s_3}\;}
+\label{eq:final_model}
+\end{equation}
+
+\subsection{Comparison with Section 4}
+
+In Eqs.~\draft{eq:B2\_spin0} and \draft{eq:B2\_spin1}, $\mathsf B(s_2,s_3)$ contains $(s_2-4m^2)\Lambda_{\rm bub}(s_2)-(s_3-4m^2)\Lambda_{\rm bub}(s_3)$ divided by $s_2-s_3$. On the $(+,-)$ path, $\Lambda_{\rm bub}^+(s_2)=\mathrm{pv}+2\pi i\beta_2$ (since ${\rm Im}\,s_2<0$) and $\Lambda_{\rm bub}^-(s_3)=\mathrm{pv}-2\pi i\beta_3$. The anomalous part is therefore
+\begin{equation}
+\mathsf B\supset\frac{(s_2-4m^2)(2\pi i\beta_2)-(s_3-4m^2)(-2\pi i\beta_3)}{s_2-s_3}=2\pi i\,\frac{(s_2-4m^2)\beta_2+(s_3-4m^2)\beta_3}{s_2-s_3},
+\end{equation}
+which is the bracket of Eq.~\eqref{eq:final_model}, exactly as a function of $s_2,s_3$.
+
+\paragraph{Prefactors.} Section~4 has $B_2=\frac{g_0}{16\pi^2M_0^4}\mathsf B$ with $g_0=y^2(y_d^2+y_u^2)$ for the doublet, and $B_2=\frac{2g_1}{16\pi^2M_1^4}\mathsf B$ with $g_1=\mathsf e^2y_d^2$ for the vector. Summing Eq.~\eqref{eq:final_model} over the light species in the loop and using Eq.~\eqref{eq:Bvalues}:
+\begin{align}
+\text{doublet:}&\quad\mathcal N\sum_{\psi=d,u}y_\psi^2\,\frac{y^2}{M_0^4}=\mathcal N\,\frac{g_0}{M_0^4},\\
+\text{vector:}&\quad\mathcal N\,y_d^2\,\frac{2\mathsf e^2}{M_1^4}=\mathcal N\,\frac{2g_1}{M_1^4}.
+\end{align}
+Both agree with Section~4 if and only if $\mathcal N=1/(16\pi^2)$, including the factor 2 of the vector model. The match holds at leading order in $1/M$ and exactly in $\Gamma$.
+
+\subsection{Narrow-width form}
+
+With $s_{2,3}=M_R^2\mp iM_R\Gamma$ and $\beta\equiv\beta(M_R^2)$, the bracket is $2(M_R^2-4m^2)\beta/(-2iM_R\Gamma)$ at leading order in $\Gamma$. Then $2\pi i\times$bracket$=-2\pi(M_R^2-4m^2)\beta/(M_R\Gamma)=-2\pi M_R\beta^3/\Gamma$. With the partial width $\Gamma_\psi=y_\psi^2M_R\beta^3/(8\pi)$ this becomes $-16\pi^2\,\Gamma_\psi/(y_\psi^2\Gamma)$, and so
+\begin{equation}
+B_{2,\rm UV\,anom}=-\sum_\psi\frac{\Gamma_\psi}{\Gamma}\,\mathcal B_{2,\psi,\rm unpol}\Big[1+\mathcal O\Big(\frac{\Gamma^2}{M_R^2}\Big)\Big].
+\end{equation}
+In words: the leading UV anomalous threshold is minus the branching-ratio-weighted dimension-eight coefficient of the auxiliary scattering. Its size is tree level, which is why it can overturn the loop-suppressed $B_{2,\rm norm}$. With $\Gamma_\psi=\Gamma$ it is the $-16\pi^2$ of Eq.~\draft{eq:unstable1} times $g_0/(16\pi^2M_0^4)$.
+
+\paragraph{Comparison with the draft's Section 4.2.} The correct chain gives $(4\pi)^2B_{2,\rm UV\,anom}/(y_u^2+y_d^2)=-(4\pi)^2\,y^2/M_0^4$, the method-of-regions value. The draft writes $-(4\pi)^2\B$ with $\B=2y^2/M_0^4$, which is twice that, as found in check T4 of \texttt{ir\_kernel\_checks.md}. Three slips are involved. (a) The factor 2 in $\B$ (Remark~\ref{rem:factor2}). (b) The printed bracket subtracts the $\triangleleft$ piece where it should add it. Evaluated as printed, $2\pi i\times$ bracket is $+8\pi^2/y_d^2$ in the narrow-width limit, not $-(4\pi)^2/y_d^2$. (c) The loop factor $\mathcal N$ is restored only by hand.
+
+%=======================================================================
+\section{Numerical verification}
+%=======================================================================
+
+Script: \texttt{sec33\_check.py}, re-run for this version. Setup: $m=1$, $M_R=2.6$, $\shat=2.3$, $t=0$, exact complex kinematics. Three models: a chiral heavy scalar; a heavy vector with an axial coupling and the full $-\eta+\ell\ell/M^2$; and the same vector with a CP-violating IR Yukawa $y_S+y_P\gamma_5$.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lll}
+\toprule
+Check & Quantity & Result\\
+\midrule
+L.\ref{lem:circle} & roots $|z^1|,|z^2|$ & $10^{-3},\ 1.1\times10^{3}$ ($M=30$); $10^{-4},\ 1.2\times10^{4}$ ($M=100$)\\
+L.\ref{lem:D0} & $\max_{|z|=1}|D_t-D_0|/|D_0|$ & $1.8\times10^{-3}$ ($M=30$), $1.6\times10^{-4}$ ($M=100$)\\
+Eq.~\eqref{eq:D0} & $|D_0\shat/(s_3-s_2)-1|$ & $1.5\times10^{-3}$, $1.4\times10^{-4}$\\
+L.\ref{lem:forward} & $\|S-\avg{N^{\rm os}}/D_0\|/\|S\|$, $\Gamma=0.1,0.03,0.01$ & $6.4,\ 1.9,\ 0.64\times10^{-6}$ (vector, $M=100$): $\propto\Gamma$\\
+L.\ref{lem:forward} & $\|S-\avg{N^{\rm os}}/D_0\|/M^2$ & $\Gamma$-independent; $1.6\times10^{-3}\to1.4\times10^{-4}$ ($M=30\to100$): $\propto M^{-2}$\\
+P.\ref{prop:fact} & $\|N^{\rm os}-RK\|/\|N^{\rm os}\|$ & $3\times10^{-14}$ to $2\times10^{-13}$\\
+Eq.~\eqref{eq:Kscalar} & $\|K-y^2(s_2-4m^2)\mathbf 1\|$ & $10^{-12}$; also $\propto\mathbf 1$ for $y_S+y_P\gamma_5$\\
+L.\ref{lem:recon} & 6-structure fit of $R(z)$; $z$-variation of coefficients & residual $1.5\times10^{-15}$; variation $2\times10^{-14}$\\
+R.\ref{rem:cancel} & $|d_\triangleright|/|S|$ at $\Gamma=0.03,0.01$ & $0.07,\ 0.023$ (cancels in the sum)\\
+Eq.~\eqref{eq:Bvalues} & $\sum_IR^{II}/M^2$ (in magnitude) & scalar $1$, vector $2$\\
+\bottomrule
+\end{tabular}
+\caption{Numerical checks of each step.}
+\label{tab:checks}
+\end{table}
+
+%=======================================================================
+\section{Proposed changes to the draft}
+%=======================================================================
+
+\begin{enumerate}
+\item Section~3.3.1: keep A1--A3 and the box/$s$-channel split. Add one sentence that the $u$-channel box is $\mathcal O(M^{-2})$ in any case.
+\item Section~3.3.2: open with Definition~\ref{def:B2}, Lemma~\ref{lem:disp} and the toy example. Use six forward components and the physical $v$-spinor convention, and drop the factor 2 in Eq.~\draft{eq:dimension8\_coeff}.
+\item Replace Eqs.~\draft{eq:one-loop-coeff-matching}--\draft{eq:tri\_EFT\_compute}, the separate box and triangle contributions, by Lemmas~\ref{lem:circle}--\ref{lem:forward}, Eq.~\eqref{eq:keyresult}, Proposition~\ref{prop:fact} and Lemma~\ref{lem:recon}. Keep Remark~\ref{rem:cancel} to explain why the separate pieces are not needed.
+\item Replace Eq.~\draft{eq: ir\_calculability} by Eq.~\eqref{eq:goal}, with $\K_h$ from Definition~\ref{def:K}.
+\item Fix the loop factor: state the measure of the scalar integrals in Eq.~\draft{eq:double\_disc\_int}, or include $\mathcal N=1/(16\pi^2)$ in Eq.~\draft{eq:UV\_anom\_full\_main}.
+\item Section~3.2: replace $\Pi^1=\mathcal P$ by the physical sign (Remark~\ref{rem:Pisign}).
+\item Section~4.2: use $\mathcal B_{2,\rm unpol}=y^2/M_0^4$ and Eq.~\eqref{eq:final_model}, and add the branching-ratio form. Eq.~\draft{eq: decay\_width} includes only $h\to d\bar d$ while the loop includes the $u$ quark; either add $h\to u\bar u$ to $\Gamma$ or drop the $u$ loop.
+\end{enumerate}
+
+\paragraph{Open points.}
+\begin{enumerate}
+\item[(i)] Lemma~\ref{lem:forward} is proved with the bound $\mathcal O(M_R\Gamma/(mM))$. The numerics show $\mathcal O(M_R\Gamma/M^2)$. A proof of the sharper rate would tighten the error estimate but is not needed at leading order.
+\item[(ii)] The endpoint exchange for $\triangleleft$ follows from the direction of continuation and agrees with reality and with Section~4. A sentence deriving it from the contour of Eq.~\draft{eq:violation} would make the draft self-contained.
+\item[(iii)] $\mathcal N=1/(16\pi^2)$ is inferred from the agreement with Section~4. It should be confirmed against the normalization used in Eq.~\draft{eq:double\_disc\_int}.
+\item[(iv)] For decay vertices with $K\not\propto\mathbf 1$, the double-flip components of $H$ contribute. Neither model in Section~4 tests this case.
+\end{enumerate}
+
+\end{document}

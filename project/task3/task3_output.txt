@@ -1,0 +1,58 @@
+==== Task 3 check: reduction to S, Vtilde, ubar g5 u, ubar p2slash g5 u ====
+--- symbolic reduction ---
+  example: ubar p1slash p2slash u -> F = {(-m^2 + s - s2)/2, -m, 0, 0}   (expect {P, -m, 0, 0}, P = (-m^2 + s - s2)/2)
+  example: ubar p3perpslash u -> F = {-(a1*m) + ((-1 + a2)*(m^2 - s + s2))/(2*m), 1 - a2, 0, 0}
+  example: ubar p1slash p2slash p3perpslash g5 u -> F = {0, 0, m*(-((-1 + a1)*m^2) + (-1 + a1)*s + s2 - a1*s2 + a2*s2 - s3), a1*m^2}
+  spin-0 (complex psi0, chiral Yukawa y) (symbols al, be, a1, a2, w1, kap1, p3q as in Task 2):
+     F1 = InputForm[-1/2*(m*(2*m^2 + 3*al*m^2 - 2*be*m^2 + 2*s + al*s + 2*be*s - s2 - al*s2)*y^2*yh^2)/(m^2 - s) - ((-8*m^4 - 7*al*m^4 + 2*a1*al*m^4 - a2*al*m^4 + 4*be*m^4 - a1*be*m^4 - 2*al*m^2*s - 2*a1*al*m^2*s + 2*a2*al*m^2*s - 4*be*m^2*s + 2*a1*be*m^2*s + al*s^2 - a2*al*s^2 - a1*be*s^2 + 2*m^2*s2 + 4*al*m^2*s2 + 2*a1*al*m^2*s2 - 2*a2*al*m^2*s2 + 2*be*m^2*s2 - 2*a1*be*m^2*s2 + 2*a2*be*m^2*s2 - 2*al*s*s2 + 2*a2*al*s*s2 + 2*be*s*s2 + 2*a1*be*s*s2 - 2*a2*be*s*s2 + al*s2^2 - a2*al*s2^2 - 2*be*s2^2 - a1*be*s2^2 + 2*a2*be*s2^2 - be*m^2*s3 + be*s*s3 - be*s2*s3)*y^2*yh^2)/(4*kap1*m) + ((-4*m^4 - 7*a1*m^4 + a1^2*m^4 + 4*a2*m^4 - a1*a2*m^4 - m^2*p3q + 4*m^2*s - 2*a1*m^2*s - a1^2*m^2*s - 4*a2*m^2*s + 2*a1*a2*m^2*s + p3q*s + a1*s^2 - a1*a2*s^2 - 3*m^2*s2 + 4*a1*m^2*s2 + a1^2*m^2*s2 + 2*a2*m^2*s2 - 2*a1*a2*m^2*s2 + a2^2*m^2*s2 - p3q*s2 - s*s2 - 2*a1*s*s2 + 2*a2*s*s2 + 2*a1*a2*s*s2 - a2^2*s*s2 + s2^2 + a1*s2^2 - 2*a2*s2^2 - a1*a2*s2^2 + a2^2*s2^2 + m^2*s3 - a2*m^2*s3 - s*s3 + a2*s*s3 + s2*s3 - a2*s2*s3)*w1*y^2*yh^2)/(4*kap1*m)]
+     F2 = InputForm[-(((1 + al)*m^2*y^2*yh^2)/(m^2 - s)) + ((2*m^2 + 3*al*m^2 + 2*a1*al*m^2 - a2*al*m^2 + 4*be*m^2 - a1*be*m^2 - al*s + a2*al*s + a1*be*s + al*s2 - a2*al*s2 - 2*be*s2 - a1*be*s2 + 2*a2*be*s2 - be*s3)*y^2*yh^2)/(2*kap1) - ((-4*m^2 + 3*a1*m^2 + a1^2*m^2 + 4*a2*m^2 - a1*a2*m^2 - p3q - a1*s + a1*a2*s + s2 + a1*s2 - 2*a2*s2 - a1*a2*s2 + a2^2*s2 + s3 - a2*s3)*w1*y^2*yh^2)/(2*kap1)]
+     F3 = InputForm[((1 + 2*be)*m*y^2*yh^2)/2 - (m*(m^2 + 5*al*m^2 - s - al*s - 2*be*s2)*y^2*yh^2)/(2*kap1) + (m*(-8*m^2 + 5*a1*m^2 - a1*s + 2*s2 - 2*a2*s2 + 2*s3)*w1*y^2*yh^2)/(2*kap1)]
+     F4 = InputForm[((al - 2*be)*m^2*y^2*yh^2)/(m^2 - s) + ((al*m^2 + 2*a1*al*m^2 - a2*al*m^2 + 4*be*m^2 - a1*be*m^2 - al*s + a2*al*s + a1*be*s + al*s2 - a2*al*s2 - 2*be*s2 - a1*be*s2 + 2*a2*be*s2 - be*s3)*y^2*yh^2)/(2*kap1) - ((-4*m^2 + a1*m^2 + a1^2*m^2 + 4*a2*m^2 - a1*a2*m^2 - p3q - a1*s + a1*a2*s + s2 + a1*s2 - 2*a2*s2 - a1*a2*s2 + a2^2*s2 + s3 - a2*s3)*w1*y^2*yh^2)/(2*kap1)]
+  spin-1 (vector A, coupling e) (symbols al, be, a1, a2, w1, kap1, p3q as in Task 2):
+     F1 = InputForm[-((e^2*(-5*m^4 + 6*al*m^4 - 4*be*m^4 - 2*m^2*s + 2*al*m^2*s + 4*be*m^2*s - s^2 + 4*m^2*s2 - 2*al*m^2*s2 + 2*s*s2 - s2^2)*yh^2)/(m*(m^2 - s))) + (e^2*(-8*m^4 + 9*al*m^4 + 2*a1*al*m^4 - a2*al*m^4 - 4*be*m^4 - a1*be*m^4 - 2*al*m^2*s - 2*a1*al*m^2*s + 2*a2*al*m^2*s + 4*be*m^2*s + 2*a1*be*m^2*s + al*s^2 - a2*al*s^2 - a1*be*s^2 + 2*m^2*s2 + 2*al*m^2*s2 + 2*a1*al*m^2*s2 - 2*a2*al*m^2*s2 - 5*be*m^2*s2 - 2*a1*be*m^2*s2 + 2*a2*be*m^2*s2 - 2*al*s*s2 + 2*a2*al*s*s2 + be*s*s2 + 2*a1*be*s*s2 - 2*a2*be*s*s2 + al*s2^2 - a2*al*s2^2 - be*s2^2 - a1*be*s2^2 + 2*a2*be*s2^2 - 2*al*m^2*s3)*yh^2)/(kap1*m) - (e^2*(4*m^4 + 9*a1*m^4 + a1^2*m^4 - 4*a2*m^4 - a1*a2*m^4 - m^2*p3q - 4*m^2*s - 2*a1*m^2*s - a1^2*m^2*s + 4*a2*m^2*s + 2*a1*a2*m^2*s + p3q*s + a1*s^2 - a1*a2*s^2 + 4*m^2*s2 + 2*a1*m^2*s2 + a1^2*m^2*s2 - 5*a2*m^2*s2 - 2*a1*a2*m^2*s2 + a2^2*m^2*s2 - p3q*s2 - 2*a1*s*s2 + a2*s*s2 + 2*a1*a2*s*s2 - a2^2*s*s2 + a1*s2^2 - a2*s2^2 - a1*a2*s2^2 + a2^2*s2^2 - 2*a1*m^2*s3)*w1*yh^2)/(kap1*m)]
+     F2 = InputForm[(-2*e^2*(-m^2 + 2*al*m^2 - s + s2)*yh^2)/(m^2 - s) - (2*e^2*(2*m^2 + 3*al*m^2 + 2*a1*al*m^2 - a2*al*m^2 - 4*be*m^2 - a1*be*m^2 - al*s + a2*al*s + a1*be*s + al*s2 - a2*al*s2 - be*s2 - a1*be*s2 + 2*a2*be*s2)*yh^2)/kap1 + (2*e^2*(4*m^2 + 3*a1*m^2 + a1^2*m^2 - 4*a2*m^2 - a1*a2*m^2 - p3q - a1*s + a1*a2*s + a1*s2 - a2*s2 - a1*a2*s2 + a2^2*s2)*w1*yh^2)/kap1]
+     F3 = InputForm[0]
+     F4 = InputForm[0]
+--- check 1: reduction rules on random elements of the 16-dim algebra of p1slash, p2slash, p3perpslash, g5 ---
+  basis elements reduced: 16 (each to 4 coefficients F_a)
+     InputForm[1]  ->  F = InputForm[{1, 0, 0, 0}]
+     InputForm[GA[5]]  ->  F = InputForm[{0, 0, 1, 0}]
+     InputForm[GS[p1]]  ->  F = InputForm[{m, 0, 0, 0}]
+     InputForm[GS[p1] . GA[5]]  ->  F = InputForm[{0, 0, -m, 0}]
+     InputForm[GS[p2]]  ->  F = InputForm[{-1/2*(m^2 - s + s2)/m, 1, 0, 0}]
+     InputForm[GS[p2] . GA[5]]  ->  F = InputForm[{0, 0, 0, 1}]
+     InputForm[GS[p3p]]  ->  F = InputForm[{-(a1*m) + ((-1 + a2)*(m^2 - s + s2))/(2*m), 1 - a2, 0, 0}]
+     InputForm[GS[p3p] . GA[5]]  ->  F = InputForm[{0, 0, (-2 + a1)*m, 1 - a2}]
+     InputForm[GS[p1] . GS[p2]]  ->  F = InputForm[{(-m^2 + s - s2)/2, -m, 0, 0}]
+     InputForm[GS[p1] . GS[p2] . GA[5]]  ->  F = InputForm[{0, 0, -m^2 + s - s2, m}]
+     InputForm[GS[p1] . GS[p3p]]  ->  F = InputForm[{((-1 - 2*a1 + a2)*m^2 - (-1 + a2)*(s - s2))/2, (-1 + a2)*m, 0, 0}]
+     InputForm[GS[p1] . GS[p3p] . GA[5]]  ->  F = InputForm[{0, 0, (-3 - a1 + a2)*m^2 - (-1 + a2)*(s - s2), m - a2*m}]
+     InputForm[GS[p2] . GS[p3p]]  ->  F = InputForm[{-(a2*s2) + (a1*(m^2 - s + s2))/2 + s3, -((-2 + a1)*m), 0, 0}]
+     InputForm[GS[p2] . GS[p3p] . GA[5]]  ->  F = InputForm[{0, 0, m^2 - s + s2 - a2*s2 + s3, a1*m}]
+     InputForm[GS[p1] . GS[p2] . GS[p3p]]  ->  F = InputForm[{(m*(-2*a2*s2 + a1*(m^2 - s + s2) + 2*s3))/2, (2 + a1)*m^2, 0, 0}]
+     InputForm[GS[p1] . GS[p2] . GS[p3p] . GA[5]]  ->  F = InputForm[{0, 0, m*(-((-1 + a1)*m^2) + (-1 + a1)*s + s2 - a1*s2 + a2*s2 - s3), a1*m^2}]
+  M = 10: Gram det of (p1, p2, p4) = 1.96e-2 (nonzero: the three momenta are independent);  5 random elements, max relative |ubar X u - sum F_a S_a| over I,J = <1e-41
+  M = 100: Gram det of (p1, p2, p4) = 1.96e-2 (nonzero: the three momenta are independent);  5 random elements, max relative |ubar X u - sum F_a S_a| over I,J = <1e-36
+  M = 1000: Gram det of (p1, p2, p4) = 1.96e-2 (nonzero: the three momenta are independent);  5 random elements, max relative |ubar X u - sum F_a S_a| over I,J = <1e-32
+--- check 2: SMEFT models ---
+  couplings (identical to Task 2): {y -> 0.9710898794016893 + 0.4998924527328677*I, yh -> 0.13055219935465423 - 0.6839561683533127*I, e -> 0.8239437457400238 - 0.07682519117637303*I}
+  M = 10, spin-0 (complex psi0, chiral Yukawa y):
+     sum F_a S_a vs ubar_I Gamma_eff u_J (I,J = 1,2): <1e-41;  vs Task 2 contour of the direct trees: <1e-36;  4x4 (p4slash+m)(Gamma_eff - sum F_a Gamma_a)(p1slash+m): <1e-41
+     F (machine precision, for orientation) = {530.5223661685052 - 108.99505244170436*I, 3.612871039949758 - 0.7448015149269884*I, -55.083255256853235 - 207.75036376008828*I, 3.5534223192151915 - 0.7317954512121184*I}
+  M = 10, spin-1 (vector A, coupling e):
+     sum F_a S_a vs ubar_I Gamma_eff u_J (I,J = 1,2): <1e-40;  vs Task 2 contour of the direct trees: <1e-36;  4x4 (p4slash+m)(Gamma_eff - sum F_a Gamma_a)(p1slash+m): <1e-40
+     F (machine precision, for orientation) = {297.34667085813766 - 1259.7387194580044*I, 1.887219234400289 - 7.9705876768235475*I, 0., 0.}
+  M = 100, spin-0 (complex psi0, chiral Yukawa y):
+     sum F_a S_a vs ubar_I Gamma_eff u_J (I,J = 1,2): <1e-36;  vs Task 2 contour of the direct trees: <1e-28;  4x4 (p4slash+m)(Gamma_eff - sum F_a Gamma_a)(p1slash+m): <1e-36
+     F (machine precision, for orientation) = {53301.111677349145 - 10966.54322986456*I, 3.554153292170999 - 0.7312810820145547*I, -53.58542292088472 - 201.2841762130672*I, 3.5535804600837233 - 0.7311557668049498*I}
+  M = 100, spin-1 (vector A, coupling e):
+     sum F_a S_a vs ubar_I Gamma_eff u_J (I,J = 1,2): <1e-35;  vs Task 2 contour of the direct trees: <1e-28;  4x4 (p4slash+m)(Gamma_eff - sum F_a Gamma_a)(p1slash+m): <1e-35
+     F (machine precision, for orientation) = {28637.36890214341 - 121678.47001567695*I, 1.9082316919513382 - 8.107736988923396*I, 0., 0.}
+  M = 1000, spin-0 (complex psi0, chiral Yukawa y):
+     sum F_a S_a vs ubar_I Gamma_eff u_J (I,J = 1,2): <1e-31;  vs Task 2 contour of the direct trees: n/a (Task 2 ran M = 10, 100 only);  4x4 (p4slash+m)(Gamma_eff - sum F_a Gamma_a)(p1slash+m): <1e-31
+     F (machine precision, for orientation) = {5.330370388874559*^6 - 1.096723590241541*^6*I, 3.553587716303914 - 0.7311508418268794*I, -53.57100152984067 - 201.2219401971695*I, 3.5535819900683654 - 0.7311495891312201*I}
+  M = 1000, spin-1 (vector A, coupling e):
+     sum F_a S_a vs ubar_I Gamma_eff u_J (I,J = 1,2): <1e-30;  vs Task 2 contour of the direct trees: n/a (Task 2 ran M = 10, 100 only);  4x4 (p4slash+m)(Gamma_eff - sum F_a Gamma_a)(p1slash+m): <1e-30
+     F (machine precision, for orientation) = {2.862661289837729*^6 - 1.216365034660542*^7*I, 1.908431599926679 - 8.109058632111651*I, 0., 0.}
+saved results to task3_results.m
+==== done ====

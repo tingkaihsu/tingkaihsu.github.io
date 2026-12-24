@@ -1,0 +1,62 @@
+==== Task 2 check: residue sum of Cut/z and Gamma_eff ====
+--- Part A: exact symbolic checks of lines 203, 206, 217, 218 ---
+  Box_1: kappa^2 - (D0^2 - 4 p3perp^2 r^2) = 0;  {z dD3/dz at z1 - kappa, z1 - 2A/(D0+kappa)} = {0, 0}
+         (Res_0 + Res_z1)[(R + R' lslash)/(z D3)] - (R + R' lslash_Box1)/kappa_Box1 = 0
+  Box_2: {kappa^2 - ((E0-D0)^2 - 4 p3perp^2 r^2), z dD_U/dz at z1 - kappa, check of E0-D0} = {0, 0, 0}
+         (Res_0 + Res_z1)[(P + P' lslash)/(z D_U)] - (P + P' lslash_Box2)/kappa_Box2 = 0
+  lines 217-218 (with r^2 p3perp^2 = A B, r^2 p3perpslash = r (B Qslash + A Qbarslash)), i, k = 0..6: failures = {}
+         e.g. i = k = 2:  Res_0 D3^2/z = 2*As*Bs + D0s^2,   tau_2 = 2*D0s   (line 220: D0^2 + 2 p3perp^2 r^2 and 2 D0)
+--- Part B: exact kinematic quantities (t = 0) ---
+  a1 = InputForm[((m^2 - s + s2)*(s2 - s3))/(m^4 + (s - s2)^2 - 2*m^2*(s + s2))],   check vs -(s-m^2-s2)(s2-s3)/lambda: 0
+  a2 = InputForm[(m^4 + (s - s2)^2 - 2*m^2*(s + s3))/(m^4 + (s - s2)^2 - 2*m^2*(s + s2))],   check vs ((s-m^2-s2)^2 - 2 m^2 (s2+s3))/lambda: 0
+  p3perp^2 = InputForm[(m^2*(s2 - s3)^2)/(m^4 - 2*m^2*s + s^2 - 2*m^2*s2 - 2*s*s2 + s2^2)]
+  D0 - beta (s2 - s3) = 0   (line 126 at t = 0)
+  alpha p1 + beta p2 on the cut: 2 l_par.p1 + M^2 = 0,  2 l_par.p2 - (m^2 - s) = 0,  l_par^2 + r^2 - M^2 = 0
+--- Part B (numerical): kinematic identities at shat = 3, m = 1, M_R = 0.7, Gamma = 0.2 ---
+  columns: M | p3perp.p1 | p3perp.p2 | p3perp^2 - formula | D3(z) - (D0 - 2 p3.lperp) | kappa1^2 - (D0^2-4p3perp^2 r^2) | D3(z11), D_U(z21) | z dD3/dz(z11) - kappa1 | |z11|, |z21| (inside) | |z12|, |z22| (outside)
+  10 | <1e-46 | <1e-46 | <1e-46 | <1e-42 | <1e-49 | <1e-36, <1e-29 | <1e-40 | {9.64e-3, 4.44e-6} | {1.04e2, 2.25e5}
+  100 | <1e-44 | <1e-44 | <1e-44 | <1e-38 | <1e-49 | <1e-26, <1e-15 | <1e-34 | {9.44e-5, 4.41e-10} | {1.06e4, 2.27e9}
+--- Part C: general line 191 with random 4x4 R, R', P, P', c_0..c_3, g_0..g_3 (Box_2 term included) ---
+  M = 10: contour |z| = 1.00e0, 200 points, aliasing bound 1e-403;  max|contour - Gamma_eff| / max|Gamma_eff| = <1e-38  (max|Gamma_eff| 1.88e2)
+  M = 100: contour |z| = 1.00e0, 200 points, aliasing bound 1e-804;  max|contour - Gamma_eff| / max|Gamma_eff| = <1e-32  (max|Gamma_eff| 1.85e3)
+--- Part D: SMEFT spin-0 and spin-1 models (R, R', c_0, g_0 from ../task1/item4_results.m) ---
+  loaded models: {spin-0 (complex psi0, chiral Yukawa y), spin-1 (vector A, coupling e)};  P, P' = {{0, 0}, {0, 0}};  number of c_i, g_k: {{1, 1}, {1, 1}}
+  spin-0 (complex psi0, chiral Yukawa y): Gamma_eff = (R + R' lslash_Box1)/kappa_Box1 + c_0 + g_0 lslash_par, in the basis (6 structures; symbols al, be, a1, a2, w1, kap1, p3q = p3perp^2):
+     [InputForm[GS[p1] . GA[6]]]  x  InputForm[(-2*(1 + al)*m^2*y^2*yh^2)/(m^2 - s) - ((-4*m^2 + 2*a1*m^2 - 4*al*m^2 + s2 - a2*s2 + al*s2 - a2*al*s2 + a1*be*s2 + s3 + al*s3)*y^2*yh^2)/kap1]
+     [InputForm[GS[p2] . GA[6]]]  x  InputForm[-(((1 + 2*be)*m^2*y^2*yh^2)/(m^2 - s)) + ((m^2 - a1*m^2 - a2*m^2 + a1*al*m^2 + 4*be*m^2 - a1*be*m^2 + s - a2*s + a1*be*s - s2 + a2*s2 - be*s2 - a1*be*s2 + a2*be*s2 - be*s3)*y^2*yh^2)/kap1 + (p3q*w1*y^2*yh^2)/kap1]
+     [InputForm[GS[p3p] . GA[6]]]  x  InputForm[((-m^2 + al*m^2 - s - al*s + s2 + al*s2 - be*s2)*y^2*yh^2)/kap1 - ((-4*m^2 + a1*m^2 - a1*s + s2 + a1*s2 - a2*s2 + s3)*w1*y^2*yh^2)/kap1]
+     [InputForm[GS[p1] . GS[p2] . GA[6]]]  x  InputForm[((1 + 2*al - 2*be)*m*y^2*yh^2)/(m^2 - s)]
+     [InputForm[GS[p1] . GS[p2] . GS[p3p] . GA[6]]]  x  InputForm[((1 + al)*y^2*yh^2)/kap1 - (a1*w1*y^2*yh^2)/kap1]
+     [InputForm[GA[6]]]  x  InputForm[-((m*(2*s + 2*al*s - s2 - 2*al*s2 + 2*be*s2)*y^2*yh^2)/(m^2 - s))]
+     free of q (no lslash left): True;  free of p3, p4: True
+  spin-1 (vector A, coupling e): Gamma_eff = (R + R' lslash_Box1)/kappa_Box1 + c_0 + g_0 lslash_par, in the basis (8 structures; symbols al, be, a1, a2, w1, kap1, p3q = p3perp^2):
+     [InputForm[1]]  x  InputForm[(4*e^2*m*(m^2 - al*s + al*s2 - be*s2)*yh^2)/(m^2 - s) + (e^2*m*(al*m^4 + a1*al*m^4 - a2*al*m^4 - 12*m^2*M^2 + a1*m^2*M^2 - 2*al*m^2*s - a1*al*m^2*s + 2*a2*al*m^2*s + a1*M^2*s + al*s^2 - a2*al*s^2 + al*m^2*s2 - a2*al*m^2*s2 - be*m^2*s2 + a2*be*m^2*s2 + M^2*s2 - a1*M^2*s2 + a2*M^2*s2 - al*s*s2 + a2*al*s*s2 + be*s*s2 - a2*be*s*s2 + M^2*s3)*yh^2)/(kap1*M^2) + (e^2*m*p3q*(m^2 - s)*w1*yh^2)/(kap1*M^2)]
+     [InputForm[GS[p1] . GS[p2]]]  x  InputForm[(2*(1 + 2*al - 2*be)*e^2*m*yh^2)/(m^2 - s) + (e^2*m*(al*m^2 - a2*al*m^2 + a1*be*m^2 - 2*M^2 - a1*M^2 + 2*a2*M^2 - al*s + a2*al*s - a1*be*s)*yh^2)/(kap1*M^2)]
+     [InputForm[GS[p1] . GS[p3p]]]  x  InputForm[(e^2*m*(-(al*m^2) + 2*M^2 + al*s)*yh^2)/(kap1*M^2) + (a1*e^2*m*(m^2 - s)*w1*yh^2)/(kap1*M^2)]
+     [InputForm[GS[p2] . GS[p3p]]]  x  InputForm[(e^2*m*(-(be*m^2) + M^2 + be*s)*yh^2)/(kap1*M^2) + ((-1 + a2)*e^2*m*(m^2 - s)*w1*yh^2)/(kap1*M^2)]
+     [InputForm[GS[p1] . GS[p2] . GS[p3p]]]  x  InputForm[-((e^2*(-(be*m^2) + 3*M^2 + 2*al*M^2 + be*s)*yh^2)/(kap1*M^2)) + (e^2*(m^2 - a2*m^2 + 2*a1*M^2 - s + a2*s)*w1*yh^2)/(kap1*M^2)]
+     [InputForm[GS[p1]]]  x  InputForm[(-2*e^2*(-2*m^2 + 2*al*m^2 + s2)*yh^2)/(m^2 - s) + (e^2*(-(al*m^4) - a1*al*m^4 + a2*al*m^4 + 4*m^2*M^2 - a1*m^2*M^2 + 8*al*m^2*M^2 + 2*al*m^2*s + a1*al*m^2*s - 2*a2*al*m^2*s - a1*M^2*s - al*s^2 + a2*al*s^2 - al*m^2*s2 + a2*al*m^2*s2 + be*m^2*s2 - a2*be*m^2*s2 + M^2*s2 + 2*a1*M^2*s2 - 3*a2*M^2*s2 - 2*a2*al*M^2*s2 + 2*a1*be*M^2*s2 + al*s*s2 - a2*al*s*s2 - be*s*s2 + a2*be*s*s2 + M^2*s3)*yh^2)/(kap1*M^2) - (e^2*p3q*(m^2 - s)*w1*yh^2)/(kap1*M^2)]
+     [InputForm[GS[p2]]]  x  InputForm[(-2*e^2*(-2*m^2 + 2*be*m^2 - s + s2)*yh^2)/(m^2 - s) - (e^2*(al*m^4 - a2*al*m^4 + a1*be*m^4 - 4*m^2*M^2 - 3*a1*m^2*M^2 + 4*a2*m^2*M^2 + 2*a1*al*m^2*M^2 - 8*be*m^2*M^2 - 2*a1*be*m^2*M^2 - al*m^2*s + a2*al*m^2*s - a1*be*m^2*s + 2*M^2*s - 2*a2*M^2*s + 2*a1*be*M^2*s - M^2*s2 + a2*M^2*s2 - 2*a1*be*M^2*s2 + 2*a2*be*M^2*s2)*yh^2)/(kap1*M^2) - (2*e^2*p3q*w1*yh^2)/kap1]
+     [InputForm[GS[p3p]]]  x  InputForm[-((e^2*(-(al*m^4) + 4*m^2*M^2 + 2*al*m^2*M^2 + al*m^2*s - 2*M^2*s - 2*al*M^2*s + M^2*s2 + 2*al*M^2*s2 - 2*be*M^2*s2)*yh^2)/(kap1*M^2)) + (e^2*(-(a1*m^4) + 8*m^2*M^2 + 2*a1*m^2*M^2 + a1*m^2*s - 2*a1*M^2*s + 2*a1*M^2*s2 - 2*a2*M^2*s2)*w1*yh^2)/(kap1*M^2)]
+     free of q (no lslash left): True;  free of p3, p4: True
+  random complex couplings (same for all M): {y -> 0.9710898794016893 + 0.4998924527328677*I, yh -> 0.13055219935465423 - 0.6839561683533127*I, e -> 0.8239437457400238 - 0.07682519117637303*I}
+  M = 10: spinor checks (pslash1 u = m u, ubar4 pslash4 = m ubar4, ubar u = 2m for p1 and p4): max residual <1e-42;  contour |z| = 1.00e0, 200 points, aliasing bound 1e-403
+    spin-0 (complex psi0, chiral Yukawa y):
+       4x4 matrix: max|contour - Gamma_eff| / max|Gamma_eff| = <1e-36   (max|Gamma_eff| 6.26e1)
+       ubar_I(p4) Gamma_eff u_J(p1), I,J = 1,2: max relative residual vs contour = <1e-36
+       ubar Gamma_eff u (machine precision, for orientation) = {{2121.8566786942265 - 436.9901584301754*I, 0.04345277377773086 + 0.19666334853513165*I}, {0.16870001324132058 + 0.17066008259224752*I, 0.024478999548522586 - 0.001704215707394848*I}}
+    spin-1 (vector A, coupling e):
+       4x4 matrix: max|contour - Gamma_eff| / max|Gamma_eff| = <1e-36   (max|Gamma_eff| 2.20e2)
+       ubar_I(p4) Gamma_eff u_J(p1), I,J = 1,2: max relative residual vs contour = <1e-36
+       ubar Gamma_eff u (machine precision, for orientation) = {{593.5775180209777 - 2519.7418959004344*I, -0.016260244234565364 + 0.06333039277705971*I}, {0.016260244234565364 - 0.06333039277705971*I, 593.5775180209777 - 2519.7418959004344*I}}
+  M = 100: spinor checks (pslash1 u = m u, ubar4 pslash4 = m ubar4, ubar u = 2m for p1 and p4): max residual <1e-38;  contour |z| = 1.00e0, 200 points, aliasing bound 1e-804
+    spin-0 (complex psi0, chiral Yukawa y):
+       4x4 matrix: max|contour - Gamma_eff| / max|Gamma_eff| = <1e-28   (max|Gamma_eff| 6.28e2)
+       ubar_I(p4) Gamma_eff u_J(p1), I,J = 1,2: max relative residual vs contour = <1e-28
+       ubar Gamma_eff u (machine precision, for orientation) = {{213204.2417147755 - 43867.16806682526*I, 0.00041996934080616813 + 0.0018962870791605804*I}, {0.012003875082499059 - 0.0004892096798726343*I, 0.00023824033791360044 - 0.000016032596467423885*I}}
+    spin-1 (vector A, coupling e):
+       4x4 matrix: max|contour - Gamma_eff| / max|Gamma_eff| = <1e-28   (max|Gamma_eff| 1.84e3)
+       ubar_I(p4) Gamma_eff u_J(p1), I,J = 1,2: max relative residual vs contour = <1e-28
+       ubar Gamma_eff u (machine precision, for orientation) = {{57273.60272173136 - 243357.20718643765*I, -0.002931081352405362 + 0.012398938190107595*I}, {0.002931081352405362 - 0.012398938190107595*I, 57273.60272173136 - 243357.20718643765*I}}
+saved results to task2_results.m
+==== done ====

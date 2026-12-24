@@ -1,0 +1,23 @@
+==== Item 3 check: contraction with Pi^(J) ====
+--- (1) Pi^(J) from P^{mu nu} vs explicit polarisation sum (upper indices) ---
+  M=10: #pols J=1: 3, J=2: 5 | max|sum_e e e - P| = <1e-45 | max|sum eps eps - Pi2| = <1e-45 | trace <1e-47, l.Pi2 <1e-46, sym <1e-47 | Tr Pi2 (= 2J+1) = 5.
+  M=100: #pols J=1: 3, J=2: 5 | max|sum_e e e - P| = <1e-46 | max|sum eps eps - Pi2| = <1e-46 | trace <1e-47, l.Pi2 <1e-45, sym <1e-47 | Tr Pi2 (= 2J+1) = 5.
+--- J = 0: 2 x 4 = 8 basis pairs (time 2 s) ---
+  (2) max number of lslash in any term after reduction: 1
+      leftover l.p_j / l^mu after substituting l^2 and line 185: 0
+      symbols in the reduced coefficients: {bP, bS, D3, m, s2, s3}
+      highest power of D3 in any reduced string: 1
+--- J = 1: 4 x 12 = 48 basis pairs (time 25 s) ---
+  (2) max number of lslash in any term after reduction: 1
+      leftover l.p_j / l^mu after substituting l^2 and line 185: 0
+      symbols in the reduced coefficients: {bP, bS, D3, m, M, s, s2, s3}
+      highest power of D3 in any reduced string: 2
+--- J = 2: 4 x 20 = 80 basis pairs (time 91 s) ---
+  (2) max number of lslash in any term after reduction: 1
+      leftover l.p_j / l^mu after substituting l^2 and line 185: 0
+      symbols in the reduced coefficients: {bP, bS, D3, m, M, s, s2, s3}
+      highest power of D3 in any reduced string: 3
+--- example: J=1, A_a = gamma^nu, S_cd = gamma^mu (scalar b) ---
+InputForm[-(bS*(7*m^2 - s - s2)) - (bS*(m^2 - s)*GS[l] . GS[p1])/M^2 - bS*GS[p1] . GS[p2] + (bS*m*(m^2 + 4*M^2 - s)*GS[l])/M^2 + 2*bS*m*GS[p1] + bS*m*GS[p2]]
+saved 136 reduced strings to item3_results.m
+==== done ====

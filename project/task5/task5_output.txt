@@ -1,0 +1,88 @@
+==== Task 5 check: counting ====
+--- Part A: exact large-M expansion of F_a (s = shat M^2, all other inputs fixed) ---
+  spin-0 (complex psi0, chiral Yukawa y):
+     F1 ~ M^2  x  InputForm[((4*m^2 - s2)*sh*y^2*yh^2)/(4*m*(s2 - s3))]     target M^2   OK
+     F2 ~ M^0  x  InputForm[((4*m^2 - s2)*y^2*yh^2)/(2*(s2 - s3))]     target M^2   OK
+     F3 ~ M^0  x  InputForm[(m*((-2 + sh)/sh + ((-4*m^2 + s2)*sh)/(s2 - s3) + ((-8*m^2 + s2 + s3)*(s2 - s2*sh + m^2*sh^2))/(s2 - s3)^2)*y^2*yh^2)/2]     target M^4   OK
+     F4 ~ M^0  x  InputForm[((4*m^2 - s2)*y^2*yh^2)/(2*(s2 - s3))]     target M^0   OK
+  spin-1 (vector A, coupling e):
+     F1 ~ M^2  x  InputForm[(e^2*(4*m^2 - s2)*sh*yh^2)/(m*(s2 - s3))]     target M^2   OK
+     F2 ~ M^0  x  InputForm[(2*e^2*(4*m^2 - s2)*yh^2)/(s2 - s3)]     target M^2   OK
+     F3 ~ M^-Infinity  x  InputForm[0]     target M^4   OK
+     F4 ~ M^-Infinity  x  InputForm[0]     target M^0   OK
+--- Part B: leading terms of Part A vs the exact F_a (Task 3), unit couplings ---
+  M = 100: (exact F_a) / (leading term), spin 0: {1.0000, 1.0002, 1.0003, 1.0000};  spin 1: {1.0004, 0.9998, 0, 0}
+  M = 1000: (exact F_a) / (leading term), spin 0: {1.0000, 1.0000, 1.0000, 1.0000};  spin 1: {1.0000, 1.0000, 0, 0}
+  M = 10000: (exact F_a) / (leading term), spin 0: {1.0000, 1.0000, 1.0000, 1.0000};  spin 1: {1.0000, 1.0000, 0, 0}
+--- Part C1: pipeline validation on the SMEFT models (F_a from contour + linear solve vs exact Task 3 F_a) ---
+  M = 10: spin 0 max|F_pipeline - F_exact|/max|F_exact| = <1e-42 (fit residual <1e-42);  spin 1: 1.30e-63 (fit residual <1e-42)
+  M = 100: spin 0 max|F_pipeline - F_exact|/max|F_exact| = <1e-31 (fit residual <1e-31);  spin 1: <1e-32 (fit residual <1e-32)
+--- Part C2: test models (random O(1) couplings) ---
+  couplings: y, yh, e = {0.9710898794016893 - 0.9902150010884045*I, -0.7197223905524897 - 0.276376274498725*I, -0.06991473635067305 + 0.935884985057351*I};  gV, gA = {-0.9984188320706724 - 0.6156182355073319*I, -0.33116974152253204 + 0.9386680284199544*I};  pseudovector g = -0.6965481326642029 + 0.4127347243935338*I, mu = m = 1
+  SMEFT spin 0 (reference):
+     M | |F1| | |F2| | |F3| | |F4| | max_IJ|Cut sum| / M^2 | sum_a |F_a| max|S_a| / M^2 | fit residual
+     10 | 1.07e3 | 7.29e0 | 4.25e2 | 7.17e0 | 4.28e1 | 4.28e1 | <1e-42
+     30 | 9.68e3 | 7.18e0 | 4.13e2 | 7.17e0 | 4.30e1 | 4.30e1 | <1e-37
+     100 | 1.08e5 | 7.17e0 | 4.12e2 | 7.17e0 | 4.30e1 | 4.30e1 | <1e-31
+     300 | 9.68e5 | 7.17e0 | 4.12e2 | 7.17e0 | 4.30e1 | 4.30e1 | <1e-26
+     1000 | 1.08e7 | 7.17e0 | 4.12e2 | 7.17e0 | 4.30e1 | 4.30e1 | <1e-20
+     local slopes (300 -> 1000) of |F1..F4|, of max|Cut sum|: {2.0000, ~1.36e-5, ~2.60e-5, ~5.93e-9}, 2.0000    (targets for F: {2, 2, 4, 0}; for Cut: 2)
+  SMEFT spin 1 (reference):
+     M | |F1| | |F2| | |F3| | |F4| | max_IJ|Cut sum| / M^2 | sum_a |F_a| max|S_a| / M^2 | fit residual
+     10 | 2.04e3 | 1.29e1 | 0 | 0 | 4.08e1 | 4.08e1 | <1e-42
+     30 | 1.78e4 | 1.31e1 | 0 | 0 | 3.96e1 | 3.96e1 | <1e-37
+     100 | 1.97e5 | 1.31e1 | 0 | 0 | 3.94e1 | 3.94e1 | <1e-32
+     300 | 1.77e6 | 1.31e1 | 0 | 0 | 3.94e1 | 3.94e1 | <1e-27
+     1000 | 1.97e7 | 1.31e1 | 0 | 0 | 3.94e1 | 3.94e1 | <1e-22
+     local slopes (300 -> 1000) of |F1..F4|, of max|Cut sum|: {2.0000, ~1.36e-5, zero, zero}, 2.0000    (targets for F: {2, 2, 4, 0}; for Cut: 2)
+  (i) heavy vector, gamma^mu (gV + gA g5) at a, d_s, d_t:
+     M | |F1| | |F2| | |F3| | |F4| | max_IJ|Cut sum| / M^2 | sum_a |F_a| max|S_a| / M^2 | fit residual
+     10 | 1.52e3 | 9.04e0 | 2.06e3 | 3.48e1 | 1.28e2 | 1.34e2 | <1e-42
+     30 | 1.27e4 | 9.31e0 | 2.01e3 | 3.48e1 | 1.28e2 | 1.33e2 | <1e-37
+     100 | 1.40e5 | 9.34e0 | 2.00e3 | 3.48e1 | 1.28e2 | 1.33e2 | <1e-32
+     300 | 1.26e6 | 9.35e0 | 2.00e3 | 3.48e1 | 1.28e2 | 1.33e2 | <1e-27
+     1000 | 1.40e7 | 9.35e0 | 2.00e3 | 3.48e1 | 1.28e2 | 1.33e2 | <1e-21
+     local slopes (300 -> 1000) of |F1..F4|, of max|Cut sum|: {1.9999, ~2.75e-5, ~2.60e-5, ~5.93e-9}, 2.0000    (targets for F: {2, 2, 4, 0}; for Cut: 2)
+  (i') same, pure axial gV = 0:
+     M | |F1| | |F2| | |F3| | |F4| | max_IJ|Cut sum| / M^2 | sum_a |F_a| max|S_a| / M^2 | fit residual
+     10 | 2.16e3 | 1.50e1 | 0 | 0 | 4.32e1 | 4.32e1 | <1e-42
+     30 | 1.99e4 | 1.48e1 | 0 | 0 | 4.42e1 | 4.42e1 | <1e-37
+     100 | 2.22e5 | 1.48e1 | 0 | 0 | 4.43e1 | 4.43e1 | <1e-32
+     300 | 1.99e6 | 1.48e1 | 0 | 0 | 4.43e1 | 4.43e1 | <1e-27
+     1000 | 2.22e7 | 1.48e1 | 0 | 0 | 4.43e1 | 4.43e1 | <1e-22
+     local slopes (300 -> 1000) of |F1..F4|, of max|Cut sum|: {2.0000, ~1.28e-5, zero, zero}, 2.0000    (targets for F: {2, 2, 4, 0}; for Cut: 2)
+  (ii) spin 0 with pseudovector (g/m) p3slash g5 at c_s, c_t:
+     M | |F1| | |F2| | |F3| | |F4| | max_IJ|Cut sum| / M^2 | sum_a |F_a| max|S_a| / M^2 | fit residual
+     10 | 3.59e3 | 2.43e1 | 1.32e2 | 2.40e1 | 1.44e2 | 1.44e2 | <1e-41
+     30 | 3.20e4 | 2.37e1 | 1.28e2 | 2.37e1 | 1.42e2 | 1.42e2 | <1e-35
+     100 | 3.55e5 | 2.37e1 | 1.28e2 | 2.37e1 | 1.42e2 | 1.42e2 | <1e-29
+     300 | 3.19e6 | 2.36e1 | 1.28e2 | 2.36e1 | 1.42e2 | 1.42e2 | <1e-23
+     1000 | 3.55e7 | 2.36e1 | 1.28e2 | 2.36e1 | 1.42e2 | 1.42e2 | <1e-17
+     local slopes (300 -> 1000) of |F1..F4|, of max|Cut sum|: {2.0000, ~2.24e-5, ~2.42e-5, ~1.37e-5}, 2.0000    (targets for F: {2, 2, 4, 0}; for Cut: 2)
+  (ii') spin 1 with pseudovector (g/m) p3slash g5 at c_s, c_t:
+     M | |F1| | |F2| | |F3| | |F4| | max_IJ|Cut sum| / M^2 | sum_a |F_a| max|S_a| / M^2 | fit residual
+     10 | 0 | 0 | 2.45e2 | 4.40e1 | 1.31e2 | 1.31e2 | <1e-42
+     30 | 0 | 0 | 2.39e2 | 4.34e1 | 1.30e2 | 1.30e2 | <1e-36
+     100 | 0 | 0 | 2.38e2 | 4.33e1 | 1.30e2 | 1.30e2 | <1e-31
+     300 | 0 | 0 | 2.38e2 | 4.33e1 | 1.30e2 | 1.30e2 | <1e-25
+     1000 | 0 | 0 | 2.38e2 | 4.33e1 | 1.30e2 | 1.30e2 | <1e-20
+     local slopes (300 -> 1000) of |F1..F4|, of max|Cut sum|: {zero, zero, ~2.44e-5, ~1.37e-5}, 2.0000    (targets for F: {2, 2, 4, 0}; for Cut: 2)
+--- Part C3: pseudovector = pseudoscalar (-2 g g5) + contact -(g/m)(V_d g5 + g5 V_d) ---
+  spin 0, M = 10: identity at a test z, max|(p4slash+m)(pv - ps - contact)| / max|(p4slash+m) pv| = <1e-49;  max|contact vertex C| = 1.12e0
+  spin 0, M = 1000: identity at a test z, max|(p4slash+m)(pv - ps - contact)| / max|(p4slash+m) pv| = <1e-37;  max|contact vertex C| = 1.12e0
+  spin 1, M = 10: identity at a test z, max|(p4slash+m)(pv - ps - contact)| / max|(p4slash+m) pv| = <1e-49;  max|contact vertex C| = 0
+  spin 1, M = 1000: identity at a test z, max|(p4slash+m)(pv - ps - contact)| / max|(p4slash+m) pv| = <1e-37;  max|contact vertex C| = 0
+  spin 0: contact part alone, max_IJ |residue sum| / M^2 = {{100, 2.40e0}, {300, 2.40e0}, {1000, 2.40e0}};  slope 300 -> 1000: 2.0000
+  spin 0 with the equivalent natural pseudoscalar -2 g g5 at c_s, c_t (no contact):
+     M | |F1| | |F2| | |F3| | |F4| | max_IJ|Cut sum| / M^2 | sum_a |F_a| max|S_a| / M^2 | fit residual
+     10 | 3.59e3 | 2.43e1 | 1.32e2 | 2.40e1 | 1.43e2 | 1.44e2 | <1e-42
+     30 | 3.19e4 | 2.37e1 | 1.28e2 | 2.37e1 | 1.42e2 | 1.42e2 | <1e-36
+     100 | 3.55e5 | 2.36e1 | 1.28e2 | 2.36e1 | 1.42e2 | 1.42e2 | <1e-31
+     300 | 3.19e6 | 2.36e1 | 1.28e2 | 2.36e1 | 1.42e2 | 1.42e2 | <1e-25
+     1000 | 3.55e7 | 2.36e1 | 1.28e2 | 2.36e1 | 1.42e2 | 1.42e2 | <1e-20
+     local slopes (300 -> 1000) of |F1..F4|, of max|Cut sum|: {2.0000, ~2.24e-5, ~2.42e-5, ~1.38e-5}, 2.0000    (targets for F: {2, 2, 4, 0}; for Cut: 2)
+--- Part D: unit couplings (y = yh = e = 1), max_IJ |ubar Gamma_eff u| / M^2 ---
+  M = 100: spin 0: 37.6352;  spin 1: 75.3004
+  M = 1000: spin 0: 37.6370;  spin 1: 75.2744
+saved results to task5_results.m
+==== done ====

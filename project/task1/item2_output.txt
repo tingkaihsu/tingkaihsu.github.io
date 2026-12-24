@@ -1,0 +1,83 @@
+==== Item 2 check: vertices a and cd ====
+3-gamma identity residual with sgn = -1: 2 ; with sgn = +1: 0
+--- line 185 and line 124-126 at random z (t = 0): ---
+  M=10: t=<1e-46  p4^2-m^2=<1e-45  p3^2-s3=<1e-45  2l.p4-(D3-M^2)=<1e-43  2l.p3-(m^2-s-D3)=<1e-43  D3-(D0-2 lperp.p3)=<1e-43
+  M=100: t=<1e-44  p4^2-m^2=<1e-43  p3^2-s3=<1e-43  2l.p4-(D3-M^2)=<1e-39  2l.p3-(m^2-s-D3)=<1e-39  D3-(D0-2 lperp.p3)=<1e-39
+--- Vertex a ---
+  columns: M, J, #basis, rank(basis images), rank(basis+extras images), rank P1, rank (p1slash+m)
+  {10, 0, 2, 2, 2, 2, 2}
+  {10, 1, 4, 4, 4, 2, 2}
+  {10, 2, 4, 4, 4, 2, 2}
+  {10, 3, 4, 4, 4, 2, 2}
+  {100, 0, 2, 2, 2, 2, 2}
+  {100, 1, 4, 4, 4, 2, 2}
+  {100, 2, 4, 4, 4, 2, 2}
+  {100, 3, 4, 4, 4, 2, 2}
+  analytic rules at vertex a (residual max|P1.(lhs - rhs).(p1slash+m)| over 6 null e, and scale):
+   M = 10
+     lslash -> 0   residual <1e-44   scale <1e-44
+     lslash g5 -> 2m g5   residual <1e-44   scale 258.2
+     sigma(p1,l) -> -i M^2/2   residual <1e-43   scale 6455.
+     sigma(p1,l) g5 -> i(2m^2-M^2/2) g5   residual <1e-43   scale 6197.
+     e.l1 -> e.p1   residual <1e-43   scale 1871.
+     eslash lslash -> 2 e.p1 - 2m eslash   residual <1e-42   scale 3798.
+     sigma(e,l) -> 2i e.p1 - 2i m eslash   residual <1e-42   scale 3798.
+     eslash lslash g5 -> 2 e.p1 g5   residual <1e-42   scale 3743.
+     sigma(e,l) g5 -> 2i e.p1 g5   residual <1e-42   scale 3743.
+     eps(e,gamma,p1,l) -> -(i M^2/2) eslash g5   residual <1e-41   scale 12410.
+     eps(e,gamma,p1,l) g5 -> -i(M^2/2-2m^2) eslash - 2i m e.p1   residual <1e-41   scale 14980.
+     Gordon: (2m) eslash -> (p1+l1).e + i sigma(e,l)   residual <1e-42   scale 520.5
+   M = 100
+     lslash -> 0   residual <1e-41   scale <1e-41
+     lslash g5 -> 2m g5   residual <1e-41   scale 10230.
+     sigma(p1,l) -> -i M^2/2   residual <1e-39   scale 2.557e7
+     sigma(p1,l) g5 -> i(2m^2-M^2/2) g5   residual <1e-39   scale 2.557e7
+     e.l1 -> e.p1   residual <1e-42   scale 2.000e5
+     eslash lslash -> 2 e.p1 - 2m eslash   residual <1e-40   scale 4.002e5
+     sigma(e,l) -> 2i e.p1 - 2i m eslash   residual <1e-40   scale 4.002e5
+     eslash lslash g5 -> 2 e.p1 g5   residual <1e-40   scale 4.001e5
+     sigma(e,l) g5 -> 2i e.p1 g5   residual <1e-40   scale 4.001e5
+     eps(e,gamma,p1,l) -> -(i M^2/2) eslash g5   residual <1e-38   scale 4.347e7
+     eps(e,gamma,p1,l) g5 -> -i(M^2/2-2m^2) eslash - 2i m e.p1   residual <1e-38   scale 4.346e7
+     Gordon: (2m) eslash -> (p1+l1).e + i sigma(e,l)   residual <1e-40   scale 17390.
+--- Vertex cd ---
+  columns: M, J, kinematics, #basis, 4(2J+1), rank(basis images), rank(basis+extras), rank(p4slash+m), rank P2
+  {10, 0, t=0, 4, 4, 4, 4, 2, 2}
+  {10, 1, t=0, 12, 12, 12, 12, 2, 2}
+  {10, 2, t=0, 20, 20, 20, 20, 2, 2}
+  {10, 3, t=0, 28, 28, 28, 28, 2, 2}
+  {100, 0, t=0, 4, 4, 4, 4, 2, 2}
+  {100, 1, t=0, 12, 12, 12, 12, 2, 2}
+  {100, 2, t=0, 20, 20, 20, 20, 2, 2}
+  {100, 3, t=0, 28, 28, 28, 28, 2, 2}
+  {10, 0, t!=0, 4, 4, 4, 4, 2, 2}
+  {10, 1, t!=0, 12, 12, 12, 12, 2, 2}
+  {10, 2, t!=0, 20, 20, 20, 20, 2, 2}
+  {10, 3, t!=0, 28, 28, 28, 28, 2, 2}
+  {100, 0, t!=0, 4, 4, 4, 4, 2, 2}
+  {100, 1, t!=0, 12, 12, 12, 12, 2, 2}
+  {100, 2, t!=0, 20, 20, 20, 20, 2, 2}
+  {100, 3, t!=0, 28, 28, 28, 28, 2, 2}
+  eps-structures at cd, J=1, expressed in the 12-element basis: max |coefficient| (all momenta / M):
+   M=10 t=0  : {1.49, 2., 1., 1.493}
+   M=100 t=0  : {1.5, 2., 1., 1.5}
+   M=1000 t=0  : {1.5, 2., 1., 1.5}
+   M=10 t!=0 : {1.142, 2., 1., 1.493}
+   M=100 t!=0 : {1.152, 2., 1., 1.5}
+   M=1000 t!=0 : {1.153, 2., 1., 1.5}
+--- Channels of V4(cd) ---
+  M=10: D3=(-0.0002617) + (0.09133) i  (i) t-channel identity <1e-41  (ii) l3slash P3 - m P3 - D3 <1e-42  (iii) c_u -> cS+cP g5 <1e-39
+      (iv) U3 count, J=1,2,3: rank of {(p3.e)^J, ((l+p3).e)^J, ((2l+p3).e)^J} = {1, 1, 1}
+  M=100: D3=(3.743e-6) + (0.09331) i  (i) t-channel identity <1e-37  (ii) l3slash P3 - m P3 - D3 <1e-37  (iii) c_u -> cS+cP g5 <1e-33
+      (iv) U3 count, J=1,2,3: rank of {(p3.e)^J, ((l+p3).e)^J, ((2l+p3).e)^J} = {1, 1, 1}
+  (v) d_t at the D3 = 0 pole (z = root of D3(z)):
+      M=10 z*=(-1.795) + (-103.7) i D3(z*)=<1e-41  J=0: #basis 2, rank 2, rank with extras 2
+      M=10 z*=(-1.795) + (-103.7) i D3(z*)=<1e-41  J=1: #basis 4, rank 4, rank with extras 4
+      M=10 z*=(-1.795) + (-103.7) i D3(z*)=<1e-41  J=2: #basis 4, rank 4, rank with extras 4
+      M=100 z*=(-184.7) + (-10590.) i D3(z*)=<1e-35  J=0: #basis 2, rank 2, rank with extras 2
+      M=100 z*=(-184.7) + (-10590.) i D3(z*)=<1e-35  J=1: #basis 4, rank 4, rank with extras 4
+      M=100 z*=(-184.7) + (-10590.) i D3(z*)=<1e-35  J=2: #basis 4, rank 4, rank with extras 4
+  (vi) t-channel pole-numerator table (ubar(p4)-side projector, P2 on the right):
+      M=10: max residual over J=1,2 and 8 polarisations <1e-40
+      M=100: max residual over J=1,2 and 8 polarisations <1e-34
+==== done ====

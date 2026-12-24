@@ -1,0 +1,5 @@
+==== Item 3 check (3): reduced vs direct string ====
+  J = 0: 32 comparisons (8 pairs x M = 10, 100 x 2 random z):  max relative residual <1e-46   (at M, a, cd, scale = {10, 1, 1, 1.15e1})
+  J = 1: 192 comparisons (48 pairs x M = 10, 100 x 2 random z):  max relative residual <1e-43   (at M, a, cd, scale = {10, gam, p3 . 1, 7.61e2})
+  J = 2: 320 comparisons (80 pairs x M = 10, 100 x 2 random z):  max relative residual <1e-43   (at M, a, cd, scale = {10, gam p1, p3p3 . 1, 1.87e4})
+==== done ====

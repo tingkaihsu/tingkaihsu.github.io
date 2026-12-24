@@ -1,0 +1,29 @@
+==== Item 1 check: vertex b ====
+Clifford residual (should be 0): 0
+Part A: symbolic residual P2.V3(b).P1 - P2.(bS+bP g5).P1, after Expand: {0}
+   P2.(1).P1 = P2.(1 + (0) g5).P1   residual: {0}
+   P2.(l1slash).P1 = P2.(m + (0) g5).P1   residual: {0}
+   P2.(l2slash).P1 = P2.(m + (0) g5).P1   residual: {0}
+   P2.(l2slash.l1slash).P1 = P2.(m^2 + (0) g5).P1   residual: {0}
+   P2.(g5).P1 = P2.(0 + (1) g5).P1   residual: {0}
+   P2.(l1slash.g5).P1 = P2.(0 + (-m) g5).P1   residual: {0}
+   P2.(l2slash.g5).P1 = P2.(0 + (m) g5).P1   residual: {0}
+   P2.(l2slash.l1slash.g5).P1 = P2.(0 + (-m^2) g5).P1   residual: {0}
+Part B1: rank of the 8 basis matrices (as 16-vectors), expect 8: 8
+   sigma^{mu nu} l1_mu l2_nu in span of the 8?  rank with it added = 8
+   sigma^{mu nu} l1 l2 g5 in span of the 8?  rank with it added = 8
+   eps_{mu nu rho sg} l1 l2 g^rho g^sg in span of the 8?  rank with it added = 8
+   l1slash.l2slash in span of the 8?  rank with it added = 8
+   l1slash.l2slash.g5 in span of the 8?  rank with it added = 8
+   g5.l1slash in span of the 8?  rank with it added = 8
+   eps_{mu nu rho sg} g^rho g^sg = c sigma_{mu nu} g5 with c = 2 ; residual over all mu,nu: 0
+Part B2: rank of {P2.Gamma.P1} over the 8 elements, expect 2: 2
+         rank of {P2.P1, P2.g5.P1}, expect 2: 2
+Part C: shat = 3, m = 1, M_R = 0.7, Gamma = 0.2, 50-digit arithmetic, random complex z.
+Part C: on the triple cut. Columns: M, z, l^2-M^2, l1^2-m^2, l2^2-m^2, l1.l2-(m^2-s2/2),
+        2l.p1+M^2, 2l.p2-(m^2-s), max|residual|, max|P2.V.P1| (scale)
+   10 | -0.4012 + -0.3617 i | <1e-38 | <1e-38 | <1e-38 | <1e-38 | <1e-45 | <1e-45 | <1e-35 | 25.44
+   10 | -0.7847 + -0.5986 i | <1e-39 | <1e-39 | <1e-39 | <1e-39 | <1e-45 | <1e-45 | <1e-36 | 32.47
+   100 | 0.7686 + -0.9754 i | <1e-39 | <1e-39 | <1e-39 | <1e-39 | <1e-43 | <1e-43 | <1e-33 | 66.55
+   100 | 0.9186 + 0.1617 i | <1e-39 | <1e-39 | <1e-39 | <1e-39 | <1e-43 | <1e-43 | <1e-33 | 230.8
+==== done ====

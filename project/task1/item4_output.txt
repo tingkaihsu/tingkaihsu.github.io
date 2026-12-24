@@ -1,0 +1,27 @@
+==== Item 4 check: partial fractions in D3, SMEFT spin-0 and spin-1 models ====
+--- spin-0 (complex psi0, chiral Yukawa y), J = 0 (symbolic time 0 s) ---
+  max number of lslash in any term: 1
+  t-channel numerator: polynomial in D3 of degree 0; expansion residual 0
+  (a) R and R' free of D3: True;  c_i, g_k free of D3: True;  pole numerators of the Box_2 pole: P = P' = 0 (no u-channel in this model)
+      polynomial part: degree 0 in D3;  symbols in R, R', c_i, g_k: {m, s, s2, s3, y, yh}
+      lowest power of D3 in the t-numerator and in the polynomial part (must be >= 0): {0, 0}
+  (b) reconstructed Gamma vs direct product of trees: M = 10, 100, 1000; 3 random complex z each; random complex y, yh, e:
+      max relative residual <1e-26   (max |entry| 7.92e3)
+  R        = InputForm[(2*m^2 - s3)*y^2*yh^2*GS[p1] . GA[6] - m^2*y^2*yh^2*GS[p2] . GA[6] + (m^2 + s - s2)*y^2*yh^2*GS[p4] . GA[6] - y^2*yh^2*GS[p1] . GS[p2] . GS[p4] . GA[6]]
+  R' lslash = InputForm[(3*m^2 + s - s2 - s3)*y^2*yh^2*GS[q] . GA[6] - y^2*yh^2*GS[p1] . GS[p2] . GS[q] . GA[6] - y^2*yh^2*GS[p2] . GS[p4] . GS[q] . GA[6]]
+  c_0      = InputForm[(-2*m^2*y^2*yh^2*GS[p1] . GA[6])/(m^2 - s) - (m^2*y^2*yh^2*GS[p2] . GA[6])/(m^2 - s) + (2*m*y^2*yh^2*GS[p1] . GS[p3] . GA[6])/(m^2 - s) + (2*m*y^2*yh^2*GS[p1] . GS[p4] . GA[6])/(m^2 - s) + (m*y^2*yh^2*GS[p2] . GS[p3] . GA[6])/(m^2 - s) + (m*y^2*yh^2*GS[p2] . GS[p4] . GA[6])/(m^2 - s) - (m*(m^2 + 3*s - s2)*y^2*yh^2*GA[6])/(m^2 - s)]
+  g_0 lslash = InputForm[(-2*m^2*y^2*yh^2*GS[q] . GA[6])/(m^2 - s) - (2*m*y^2*yh^2*GS[p3] . GS[q] . GA[6])/(m^2 - s) - (2*m*y^2*yh^2*GS[p4] . GS[q] . GA[6])/(m^2 - s)]
+--- spin-1 (vector A, coupling e), J = 1 (symbolic time 1 s) ---
+  max number of lslash in any term: 1
+  t-channel numerator: polynomial in D3 of degree 1; expansion residual 0
+  (a) R and R' free of D3: True;  c_i, g_k free of D3: True;  pole numerators of the Box_2 pole: P = P' = 0 (no u-channel in this model)
+      polynomial part: degree 0 in D3;  symbols in R, R', c_i, g_k: {e, m, M, s, s2, s3, yh}
+      lowest power of D3 in the t-numerator and in the polynomial part (must be >= 0): {0, 0}
+  (b) reconstructed Gamma vs direct product of trees: M = 10, 100, 1000; 3 random complex z each; random complex y, yh, e:
+      max relative residual <1e-27   (max |entry| 5.77e4)
+  R        = InputForm[-(e^2*m*(11*m^2 - s - s2 - s3)*yh^2) - e^2*m*yh^2*GS[p1] . GS[p2] - 2*e^2*m*yh^2*GS[p1] . GS[p4] - e^2*m*yh^2*GS[p2] . GS[p4] + 3*e^2*yh^2*GS[p1] . GS[p2] . GS[p4] + e^2*(3*m^2 - s + s3)*yh^2*GS[p1] + 3*e^2*m^2*yh^2*GS[p2] + e^2*(4*m^2 - 2*s + s2)*yh^2*GS[p4]]
+  R' lslash = InputForm[(e^2*m*(m^2 - s)*yh^2*GS[p1] . GS[q])/M^2 - (e^2*m*(m^2 - s)*yh^2*GS[p4] . GS[q])/M^2 + 2*e^2*yh^2*GS[p1] . GS[p2] . GS[q] + (e^2*(m^2 - s)*yh^2*GS[p1] . GS[p4] . GS[q])/M^2 + 2*e^2*yh^2*GS[p2] . GS[p4] . GS[q] - (e^2*(m^4 - 10*m^2*M^2 - m^2*s + 2*M^2*s)*yh^2*GS[q])/M^2]
+  c_0      = InputForm[(e^2*m*(3*m^2 - s)*yh^2)/(m^2 - s) + (e^2*m*yh^2*GS[p1] . GS[p2])/(m^2 - s) + (2*e^2*m*yh^2*GS[p1] . GS[p3])/(m^2 - s) + (2*e^2*m*yh^2*GS[p1] . GS[p4])/(m^2 - s) + (e^2*m*yh^2*GS[p2] . GS[p3])/(m^2 - s) + (e^2*m*yh^2*GS[p2] . GS[p4])/(m^2 - s) + (e^2*yh^2*GS[p1] . GS[p2] . GS[p3])/(m^2 - s) + (e^2*yh^2*GS[p1] . GS[p2] . GS[p4])/(m^2 - s) - (e^2*(m^2 + s + s2)*yh^2*GS[p1])/(m^2 - s) - (e^2*(-m^2 + 2*s - s2)*yh^2*GS[p2])/(-m^2 + s) + (e^2*(6*m^2 - s2)*yh^2*GS[p3])/(m^2 - s) + (e^2*(6*m^2 - s2)*yh^2*GS[p4])/(m^2 - s)]
+  g_0 lslash = InputForm[(e^2*m*yh^2*GS[p1] . GS[q])/M^2 + (e^2*m*yh^2*GS[p2] . GS[q])/M^2 - (e^2*m*(m^2 + 4*M^2 - s)*yh^2*GS[p3] . GS[q])/(M^2*(m^2 - s)) - (e^2*m*(m^2 + 4*M^2 - s)*yh^2*GS[p4] . GS[q])/(M^2*(m^2 - s)) - (e^2*yh^2*GS[p1] . GS[p2] . GS[q])/M^2 + (e^2*yh^2*GS[p1] . GS[p3] . GS[q])/M^2 + (e^2*yh^2*GS[p1] . GS[p4] . GS[q])/M^2 - (e^2*m^2*(m^2 + 4*M^2 - s)*yh^2*GS[q])/(M^2*(m^2 - s))]
+saved results to item4_results.m
+==== done ====

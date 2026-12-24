@@ -11,8 +11,8 @@
   </author>
   <entry>
     <title>退伍後的第一個禮拜紀錄</title>
-    <link href="https://tingkaihsu.github.io/2026/11/09/Nov_8/"/>
-    <id>https://tingkaihsu.github.io/2026/11/09/Nov_8/</id>
+    <link href="https://tingkaihsu.github.io/2026/11/08/Nov_8/"/>
+    <id>https://tingkaihsu.github.io/2026/11/08/Nov_8/</id>
     <published>2026-11-09T03:56:16.000Z</published>
     <updated>2026-11-09T03:56:16.000Z</updated>
     <summary type="html"><![CDATA[<p>這是第一周退伍後的紀錄，感覺我把日子過得有點鬆散。特別是現在還沒有研究生的自覺。</p>]]></summary>
@@ -39,8 +39,8 @@
     <updated>2026-11-04T10:18:00.000Z</updated>
     <summary type="html"><![CDATA[<p>先略，有空補。</p>]]></summary>
     <content type="html"><![CDATA[<h1 id="Introduction"><a href="#Introduction" class="headerlink" title="Introduction"></a>Introduction</h1><p>先略，有空補。</p>
-<h1 id="Anomalous-Threshold-in-Terms-of-Triple-Cut"><a href="#Anomalous-Threshold-in-Terms-of-Triple-Cut" class="headerlink" title="Anomalous Threshold in Terms of Triple Cut"></a>Anomalous Threshold in Terms of Triple Cut</h1><p>Scalar integral decomposistion:</p>
-<p>For a one-loop amplitude of the two-to-two scattering of unstable scalar and spin-$\frac12$ fermion, we labels the in-out states of the scalar $1$ and $4$ while the in-out states of the fermion are $2$ and $3$.$$A_4(s,t) = \sum_{\Box_i} d_{\Box_i} I_{\Box_i} + \sum_{\triangleright_i}d_{\triangleright_i} I_{\triangleright_i} + \sum_{\triangleleft_i}d_{\triangleleft_i}I_{\triangleleft_i} + \cdots$$where the ellipsis represents the other scalar integrals and the rational term.</p>
+<h1 id="Anomalous-Threshold-in-Terms-of-Triple-Cut"><a href="#Anomalous-Threshold-in-Terms-of-Triple-Cut" class="headerlink" title="Anomalous Threshold in Terms of Triple Cut"></a>Anomalous Threshold in Terms of Triple Cut</h1><p>Scalar integral decomposition:</p>
+<p>For a one-loop amplitude of the two-to-two scattering of unstable scalar and spin-$\frac12$ fermion, we label the in-out states of the unstable scalar $2$ and $3$ while the in-out states of the stable fermion are $1$ and $4$.$$A_4(s,t) = \sum_X\rho_X\left(\sum_{\Box_i} d_{\Box_i} I_{\Box_i} + \sum_{\triangleright_i}d_{\triangleright_i} I_{\triangleright_i} + \sum_{\triangleleft_i}d_{\triangleleft_i}I_{\triangleleft_i} + \cdots\right)$$where the ellipsis represents the other scalar integrals and the rational term. The spectral density is a sum over the spins and masses of the heavy states $X$ in the loop.</p>
 <p>The topologies of the scalar integrals can be classified by the cuts.</p>
 <h2 id="Boxes"><a href="#Boxes" class="headerlink" title="Boxes"></a>Boxes</h2><p>We can have four types of box topologies</p>
 <ol>
@@ -57,51 +57,200 @@
 <ol>
 <li><p>$\triangleright_1 \equiv \{\ell, \ell+p_1,\ell+p_1+p_2\}$ contains $\Box_1, \Box_2$,</p>
 </li>
-<li><p>$\triangleright_2 \equiv \{\ell, \ell+p_4, \ell+p_3+p_4\}$ contains $\Box_1, \Box_3$,</p>
+<li><p>$\triangleright_2 \equiv \{\ell, \ell+p_2, \ell+p_1+p_2\}$ contains $\Box_3, \Box_4$,</p>
 </li>
-<li><p>$\triangleleft_1 \equiv \{\ell,\ell+p_2,\ell+p_1+p_2\}$ contains $\Box_3, \Box_4$,</p>
+<li><p>$\triangleleft_1 \equiv \{\ell,\ell+p_3+p_4,\ell+p_4\}$ contains $\Box_1, \Box_3$,</p>
 </li>
-<li><p>$\triangleleft_2 \equiv \{\ell, \ell+p_3, \ell+p_3+p_4\}$ contains $\Box_2, \Box_4$.</p>
+<li><p>$\triangleleft_2 \equiv \{\ell, \ell+p_3+p_4, \ell+p_3\}$ contains $\Box_2, \Box_4$.</p>
 </li>
 </ol>
 <p>其中$\triangleright_1$可以透過下列的變換得到其他的topologies</p>
 <p>$$
-  \triangleright_1 \to \triangleright_2: p_1 \to p_4,\quad p_2\to p_3\,,\\
-  \triangleright_1 \to \triangleleft_1: p_1 \to p_2,\quad p_2 \to p_1\,,\\
+  \triangleright_1 \to \triangleleft_1: p_1 \to p_4,\quad p_2\to p_3\,,\\
+  \triangleright_1 \to \triangleright_2: p_1 \to p_2,\quad p_2 \to p_1\,,\\
   \triangleright_1 \to \triangleleft_2: p_1 \to p_3,\quad p_2 \to p_4.
 $$In the following, we focus on the $\triangleright_1$ topology and the boxes $\Box_1$ and $\Box_2$ which it contains.</p>
-<h2 id="Double-Discontinuities-of-Scalar-Integrals"><a href="#Double-Discontinuities-of-Scalar-Integrals" class="headerlink" title="Double Discontinuities of Scalar Integrals"></a>Double Discontinuities of Scalar Integrals</h2><p>For the kinematics $t\to 0, s_2 = s_3^* = M_R^2-i \Gamma M_R$ and $s \in [s_{\triangleright}^+(s_2), s_{\triangleright}^-(s_2)]$, the double discontinuities of the scalar triangle</p>
-<p>$$
-  \rm{Disc}_s^2 I_{\triangleright_1} = \frac{(2\pi i)^2}{\sqrt{s-(m-\sqrt{s_2})^2}\sqrt{s-(m+\sqrt{s_2})^2}}\,,
+<h2 id="Double-Discontinuities-of-Scalar-Integrals"><a href="#Double-Discontinuities-of-Scalar-Integrals" class="headerlink" title="Double Discontinuities of Scalar Integrals"></a>Double Discontinuities of Scalar Integrals</h2><p>For a topology $\sigma$ with propagators $(\ell+q_i)^2-m_i^2$, let us define$$
+(Q_\sigma)_{ij} = -2\,\ell_i\cdot\ell_j\,,\qquad S_\sigma = \det Q_\sigma\,,
+$$with $\ell_i = \ell+q_i$. On the cut of $\sigma$, $(Q_{\sigma})_{ij} = (q_i-q_j)^2-m_i^2-m_j^2$. For $\triangleright_1$, the triple-cut solution of the next section gives$$
+S_{\triangleright_1} = 2\left[m^2(s-m^2)^2+s_2M^4-s_2M^2(s+3m^2-s_2)\right]\,.
+$$The contour runs between the triangle points, the two roots of $S_{\triangleright_1}=0$,$$
+s_{\triangleright_1}^\pm = m^2+\frac{M^2s_2\pm\sqrt{M^2(M^2-4m^2)}\sqrt{s_2(s_2-4m^2)}}{2m^2}\,.
 $$</p>
-<p>where the branch cut at $s\in [(m-\sqrt{s_2})^2, (m+\sqrt{s_2})^2]$.</p>
-<p>The double discontinuity of the scalar boxes</p>
-<p>$$
-  \rm{Disc}_s^2 I_{\Box_1} = \frac{(2\pi i)^2}{\sqrt{M^2(M^2-4m^2)}}\frac{1}{2i\Gamma M_R}\,,
+<p>The discontinuity of the triangle integral across the normal threshold in $s$ is$$
+\mathrm{Disc}_s I_{\triangleright_1} = \frac{2\pi i}{\sqrt{s-(m+\sqrt{s_2})^2}\sqrt{s-(m-\sqrt{s_2})^2}}\ln\left(\frac{\sqrt{2sS_{\triangleright_1}+\lambda_{sMm}\lambda_{\triangleright_1}}-\sqrt{\lambda_{sMm}\lambda_{\triangleright_1}}}{\sqrt{2sS_{\triangleright_1}+\lambda_{sMm}\lambda_{\triangleright_1}}+\sqrt{\lambda_{sMm}\lambda_{\triangleright_1}}}\right)\,,
+$$where $\lambda_{sMm} = \lambda(s,M^2,m^2),\lambda_{\triangleright_1} = \lambda(s,m^2,s_2)$, and that of the box integrals is$$
+\mathrm{Disc}_sI_{\Box_i} = \frac{2\pi i}{\sqrt{S_{\Box_i}}}\ln\left(\frac{\sqrt{S_{\triangleright_1}S_{\triangleleft_i}+\lambda_{sMm}S_{\Box_i}}+\sqrt{\lambda_{sMm}S_{\Box_i}}}{\sqrt{S_{\triangleright_1}S_{\triangleleft_i}+\lambda_{sMm}S_{\Box_i}}-\sqrt{\lambda_{sMm}S_{\Box_i}}}\right)\,,
+$$where $\triangleleft_i$ is the other triangle topology contained in $\Box_i$. </p>
+<p>Both logarithms have a branch point at $S_{\triangleright_1}=0$: the numerator of the first one vanishes there, and the denominator of the second one. The double discontinuity is the discontinuity of $\mathrm{Disc}_s I$ across this triangular branch cut, which runs between the two triangle points $s_{\triangleright_1}^\pm$ given above. Taking it in the same direction for all integrals, we obtain$$
+\mathrm{Disc}_s^2 I_{\triangleright_1} = \frac{(2\pi i)^2}{\sqrt{s-(m+\sqrt{s_2})^2}\sqrt{s-(m-\sqrt{s_2})^2}}\,,\qquad
+\mathrm{Disc}_s^2 I_{\Box_i} = -\frac{(2\pi i)^2}{\sqrt{S_{\Box_i}}}\,.
+$$In the forward limit $t\to 0$ with $s_2 = s_3^* = M_R^2-i \Gamma M_R$, we have$$
+S_{\Box_1} = M^2(M^2-4m^2)(s_2-s_3)^2\,,
+$$which is independent of $s$ and vanishes only in the stable limit $\Gamma\to0$, and $S_{\Box_2} = \prod_{k=1}^4(s-s^k_{\Box_2})$. The branch of $\sqrt{S_{\Box_i}}$ is chosen to be$$
+\mathrm{Disc}_s^2 I_{\Box_1} = \frac{(2\pi i)^2}{\sqrt{M^2(M^2-4m^2)}(s_3-s_2)}\,,\quad \mathrm{Disc}_s^2 I_{\Box_2} = -\frac{(2\pi i)^2}{\sqrt{(s-s_{\Box_2}^1)(s-s_{\Box_2}^2)}\sqrt{(s-s_{\Box_2}^3)(s-s_{\Box_2}^4)}}\,.
 $$</p>
-<p>and </p>
-<p>$$
-  \rm{Disc}_s^2 I_{\Box_2} = \frac{(2\pi i)^2}{\sqrt{(s-s^{1}_{\Box_2})(s-s^{2}_{\Box_2})}\sqrt{(s-s^{3}_{\Box_2})(s-s^{4}_{\Box_2})}}\,,
-$$where $s^{i}_{\Box_2}$ are the solutions of $S_{\Box_2} = 0$. The branch cuts $s\in [s_{\Box_2}^1, s_{\Box_2}^2]$ and $s\in[s_{\Box_2}^3, s_{\Box_2}^4]$ are chosen to avoid the contour $s \in [s_{\triangleright}^+(s_2), s_{\triangleright}^-(s_2)]$. More precisely, up to $O(M^{-2})$, we have$$
-[s_{\Box_2}^1, s_{\Box_2}^2] = m^2-2m\sqrt{s_2}+s_3+\frac{m(m\pm\sqrt{s_2})(s_2-s_3)}{M^2}\,,
-$$</p>
-<p>$$
-[s_{\Box_2}^3, s_{\Box_2}^4] = M^2+s_2-\frac{2i \Gamma M_R m^2}{M^2}, M^2+s_2+\frac{6i \Gamma M_R m^2}{M^2}.
-$$</p>
-<p>I am still checking if the second branch cut could cut the contour…</p>
-<p>The contour </p>
-<p>$$
-s_\triangleright^\pm = \frac{M^2}{m^2}\left(s_2\pm\sqrt{s_2(s_2-4m^2)}\right) + \mathcal{O}\left(M^0\right).
-$$To me, it seems that there is nothing stopping the triangle singularities to approach the box singularities.</p>
 <h2 id="Triple-Cut-Conditions"><a href="#Triple-Cut-Conditions" class="headerlink" title="Triple Cut Conditions"></a>Triple Cut Conditions</h2><p>Let us consider the $\triangleright_1$-triple cut conditions$$
-	\ell^2 = M^2\,,\quad \ell_1^2 \equiv (\ell+p_1)^2 = m^2\,,\quad \ell^2_2 \equiv (\ell_1+p_2)^2 = m^2.
-$$Imposing these conditions, the loop momentum is left with an unfixed degree of freedom $z$<br>$$
-\ell(z) = \alpha p_1 + \beta p_2 + r(\frac Qz + \bar Q z)\,
-$$where $\alpha, \beta, r^2$ are fixed by the cut conditions. Upon the triple cut, the loop integrand can be expressed in terms of a product of on-shell tree-level amplitudes attached to the cut intermediate states, and we define it as the triple-cut integrand$$
+\ell^2 = M^2\,,\quad \ell_1^2 \equiv (\ell+p_1)^2 = m^2\,,\quad \ell^2_2 \equiv (\ell_1+p_2)^2 = m^2.
+$$The second condition, together with the first, fixes $2\ell\cdot p_1 = -M^2$. The third, together with the second, fixes $2\ell_1\cdot p_2 = -s_2$, that is, $2\ell\cdot p_2 = m^2-s$. These two projections determine $\alpha,\beta$. The first condition then fixes $r^2 = M^2-\ell_{||}^2$, and one unfixed degree of freedom $z$ is left,$$
+\ell(z) = \alpha p_1 + \beta p_2 + r\left(\frac Qz + \bar Q z\right),\quad \ell_{||} = \alpha p_1 + \beta p_2\,,\quad \ell_{\perp} = r\left(\frac Qz + \bar Q z\right)
+$$where $Q$ and $\bar Q$ are null, orthogonal to $p_1$ and $p_2$, and normalized as $2Q\cdot\bar Q = 1$, so that $\ell_\perp^2 = r^2$. The cut conditions give$$
+\alpha=\frac{2M^2s_2-(s-m^2)(s-m^2-s_2)}{\lambda_{\triangleright_1}}\,,\quad
+\beta=\frac{2m^2(s-m^2)-M^2(s-m^2-s_2)}{\lambda_{\triangleright_1}}\,,\quad
+r^2=\frac{S_{\triangleright_1}}{2\lambda_{\triangleright_1}}\,.
+$$Upon the triple cut, the loop integrand is a product of on-shell tree-level amplitudes attached to the cut intermediate states, which we define as the triple-cut integrand$$
 \mathrm{Cut}_{\triangleright_1}(z) = A_3(a) A_3(b) A_4(cd)\,,
-$$where $A_3(a) = A_3(\ell, p_1, \ell_1)$ and $A_4(cd) = A_4(\ell, \ell_2, p_3, p_4)$ are UV amplitudes since they are connected by the heavy state and $A_3(b) = A_3(\ell_1, \ell_2, p_2)$ is the IR amplitude. The spin degree of freedom of the intermediate states are summed over. </p>
-<h3 id="Box-Coefficients"><a href="#Box-Coefficients" class="headerlink" title="Box Coefficients"></a>Box Coefficients</h3><p>The UV amplitude $A_4(cd)$ can contain tree-level exchanges: the t-channel exchange is $\frac1{\ell_3(z)^2-m^2}$ where $\ell_3(z) \equiv \ell_2(z)-p_3$, the s-channel exchange is $z$-independent $\frac{1}{s-m^2}$, and the u-channel exchange is $\frac1{M^2+s_3+2m^2-\ell_3(z)^2-s-m^2}$. </p>
-<h3 id="Triangle-Coefficient"><a href="#Triangle-Coefficient" class="headerlink" title="Triangle Coefficient"></a>Triangle Coefficient</h3>]]></content>
+$$where $A_3(a) = A_3(\ell, p_1, \ell_1)$ and $A_4(cd) = A_4(\ell, \ell_2, p_3, p_4)$ are UV amplitudes since they attach to the heavy state, and $A_3(b) = A_3(\ell_1, \ell_2, p_2)$ is the IR amplitude. We suppress the sum over the spins of the intermediate states.</p>
+<h3 id="Box-Coefficients"><a href="#Box-Coefficients" class="headerlink" title="Box Coefficients"></a>Box Coefficients</h3><p>The UV amplitude $A_4(cd)$ contains tree-level exchanges in three channels. The $s$-channel exchange is a fermion of mass $m$ with momentum $p_3+p_4$; its propagator $1/(s-m^2)$ is $z$-independent. The $t$-channel exchange is a fermion of mass $m$ with momentum $\ell_3\equiv\ell+p_4$. The $u$-channel exchange is a spinless scalar of mass $m$ with momentum $\ell+p_3$. Their propagators are $1/D_3(z)$ and $1/D_U(z)$, with$$
+D_3(z) \equiv \ell_3^2-m^2 = D_0-2\ell_{\perp}\cdot p_3\,,\qquad D_U(z) \equiv (\ell+p_3)^2-m^2 = M^2+s_3-s-D_3(z)\,,
+$$where $D_0 = t(\beta-\alpha)+\beta(s_2-s_3)$. In the forward limit $t=0$, $D_0 = \beta(s_2-s_3)$. The box topologies $\Box_1$ and $\Box_2$ correspond to the finite poles of the triple-cut integrand,$$
+D_3\left(z_{\Box_1}^{1,2}\right) = 0\,,\qquad D_U\left(z_{\Box_2}^{1,2}\right) = 0\,,
+$$which are quadratic equations in $z$, and the box coefficient is its average over the two solutions:$$
+d_{\Box_i} = \sum_{j=1,2}\kappa_{\Box_i}(z_{\Box_i}^j)\,Res_{z = z_{\Box_i}^j}\frac{\mathrm{Cut}_{\triangleright_1}(z)}{2z}\,,
+$$where the Jacobian factors are $\kappa_{\Box_1}(z) \equiv z\partial_z D_3(z)$ and $\kappa_{\Box_2}(z) \equiv z\partial_z D_U(z) = -\kappa_{\Box_1}(z)$. Let $z^1_{\Box_i}$ be the root that goes to $0$ at the $\triangleright_1$-triangle singularities $S_{\triangleright_1}=0$, and $z^2_{\Box_i}$ the other root. The Jacobian factors are opposite at the two roots, $\kappa_{\Box_i}(z^2_{\Box_i}) = -\kappa_{\Box_i}(z^1_{\Box_i})$. We denote the value at the first root by $\kappa_{\Box_i}\equiv\kappa_{\Box_i}(z^1_{\Box_i})$:$$
+\kappa_{\Box_1} = D_0\sqrt{1-\frac{4p_{3\perp}^2r^2}{D_0^2}}\,,\qquad
+\kappa_{\Box_2} = (M^2-s+s_3-D_0)\sqrt{1-\frac{4p_{3\perp}^2r^2}{(M^2-s+s_3-D_0)^2}}\,,
+$$where each square root is the branch that tends to $1$ as $r^2\to0$.</p>
+<p>The box determinants satisfy $S_{\Box_i} = \lambda_{\triangleright_1}\kappa_{\Box_i}^2$ exactly, and$$
+\kappa_{\Box_i} = \frac{ \mathrm{Disc}_s^2 I_{\triangleright_1}}{ \mathrm{Disc}_s^2 I_{\Box_i} }\,.
+$$</p>
+<h3 id="Triangle-Coefficient"><a href="#Triangle-Coefficient" class="headerlink" title="Triangle Coefficient"></a>Triangle Coefficient</h3><p>By taking the residue difference at $z = 0$ and $z=\infty$, the triangle coefficient is isolated from the box contributions,$$
+d_{\triangleright_1} = \left(Res_{z = 0}-Res_{z = \infty}\right)\frac{\mathrm{Cut}_{\triangleright_1}(z)}{2z}\,.
+$$</p>
+<h2 id="Anomalous-thresholds-in-Terms-of-On-shell-Data"><a href="#Anomalous-thresholds-in-Terms-of-On-shell-Data" class="headerlink" title="Anomalous-thresholds in Terms of On-shell Data"></a>Anomalous-thresholds in Terms of On-shell Data</h2><p>The triple-cut integrand has poles only at $z=0$, $z=\infty$, and the four box roots, since the $s$-channel exchange is constant. Let us denote by $c^j_{\Box_i} = \kappa_{\Box_i}(z^j_{\Box_i})\,Res_{z=z^j_{\Box_i}}\mathrm{Cut}_{\triangleright_1}/z$ the quadruple-cut integrands, so that $d_{\Box_i} = (c^1_{\Box_i}+c^2_{\Box_i})/2$. Here we assume the box roots are simple and different from $0$ and $\infty$, that is, $\kappa_{\Box_i}\neq0$ and $r^2\neq0$. For $\Gamma\neq0$, $\kappa_{\Box_1}\simeq(s_3-s_2)/\hat s\neq0$ and $\kappa_{\Box_2}\simeq M^2(1-\hat s)\neq0$. The residues of $\mathrm{Cut}_{\triangleright_1}(z)/z$ add up to zero,$$
+\left(Res_{z=0}+Res_{z=\infty}\right)\frac{\mathrm{Cut}_{\triangleright_1}(z)}{z} + \sum_i\frac{c^1_{\Box_i}-c^2_{\Box_i}}{\kappa_{\Box_i}} = 0\,,
+$$and eliminating the residue at $z=\infty$ gives$$
+d_{\triangleright_1} + \sum_{i} \frac{d_{\Box_i}}{\kappa_{\Box_i}} = \left(Res_{z=0}+Res_{z=z_{\Box_1}^1}+Res_{z=z_{\Box_2}^1}\right)\frac{\mathrm{Cut}_{\triangleright_1}(z)}{z}\,.
+$$The Jacobian factors on the left-hand side are the ratios of the double discontinuities of the triangle and box integrals.</p>
+<p>Let us now take the double discontinuity of the one-loop amplitude around $S_{\triangleright_1}=0$. Only $I_{\triangleright_1}$, $I_{\Box_1}$, and $I_{\Box_2}$ contain this singularity. Therefore$$
+\mathrm{Disc}_s^2A_4(s) = \sum_X\rho_X\,\mathrm{Disc}_s^2 I_{\triangleright_1} \sum_i Res_{z=z_i} \frac{\mathrm{Cut}_{\triangleright_1}(z)}{z}+ \cdots\,,
+$$where $z_i$ runs over $0$, $z_{\Box_1}^1$, $z_{\Box_2}^1$, and the ellipsis represents the other triangular topologies, whose double discontinuities sit at their own triangle singularities. Thus, in the forward limit, the UV anomalous threshold has the on-shell representation$$
+B_{2,UV\, anom} = 2\sum_X\rho_X\int_{s_{\triangleright_1}^+}^{s_{\triangleright_1}^-}\frac{ds}{2\pi i} \mathrm{Disc}_s^2 I_{\triangleright_1} \sum_iRes_{z = z_i} \frac{\mathrm{Cut}_{\triangleright_1}(z)}{z}+\text{other triangular topologies}.
+$$</p>
+<h2 id="Large-M-Expansion"><a href="#Large-M-Expansion" class="headerlink" title="Large-M Expansion"></a>Large-M Expansion</h2><p>We work in the forward limit $t=0$ at fixed $\hat s = s/M^2$ with $\hat s,\ \hat s-1 &gt;0$. The external scalars are unstable, $s_2 = s_3^* = M_R^2-i\Gamma M_R$, with $m^2, M_R^2, \Gamma M_R = O(M^0)$ and $\Gamma\neq0$ fixed. The closed-form functions $s_{\triangleright_1}^\pm$ and $\mathrm{Disc}_s^2 I_{\triangleright_1}$ are expanded directly. We first evaluate the residue sum exactly and then take the large-$M$ expansion.</p>
+<h3 id="Does-z-evaluation-Bring-Additional-M-Powers"><a href="#Does-z-evaluation-Bring-Additional-M-Powers" class="headerlink" title="Does z-evaluation Bring Additional M Powers?"></a>Does z-evaluation Bring Additional M Powers?</h3><p>Let us extract the wavefunctions of external fermions $1$ and $4$<br>$$
+\mathrm{Cut}_{\triangleright_1}(z) = \bar{u}(p_4)\, \Gamma_{\triangleright_1}(z)\, u(p_1)\,.
+$$The $z$-dependence of $\Gamma_{\triangleright_1}(z)$ comes from two quantities: the Lorentz invariant $D_3(z) = \ell_3^2(z) - m^2$ and the matrix $\slashed\ell(z)$. The cut numerators $\slashed\ell_{1,2}+m$ and the projector $\Pi^{(J)}(\ell)$ (introduced below) contain $\ell$ only as $\slashed\ell$ or as $\ell\cdot p_j$. On the cut these products are$$
+2\ell\cdot p_1 = -M^2\,,\quad 2\ell\cdot p_2 = m^2-s\,,\quad 2\ell\cdot p_4 = D_3-M^2\,,\quad 2\ell\cdot p_3 = m^2-s-D_3\,.
+$$A product of several $\slashed\ell$ reduces to at most one, using $\slashed\ell\gamma^\rho = 2\ell^\rho-\gamma^\rho\slashed\ell$, $\slashed\ell\gamma_5 = -\gamma_5\slashed\ell$ and $\slashed\ell\slashed\ell = M^2$.</p>
+<p>Therefore$$
+\Gamma_{\triangleright_1}(z) = \frac{R+R' \slashed\ell(z) }{D_3(z)} + \frac{P + P'\slashed\ell(z)}{M^2+s_3-s-D_3(z)} + \sum_i c_i D_3^i(z) + \sum_k g_{k} \slashed\ell(z) D_3^{k}(z)\,,
+$$where the pole terms correspond to the $\Box_1$- and $\Box_2$-box topologies and the orders of polynomials $i$, $k$ are finite. In general $R'$, $P'$, $g_k$ stand for $z$-independent matrices on both sides of $\slashed\ell(z)$; since everything below is linear in $\ell(z)$, this changes nothing.</p>
+<p>We write $\ell(z) = \ell_{||} + \ell_\perp(z)$ with $\ell_{||} = \alpha p_1 + \beta p_2$, $\ell_{||}^2 = M^2 - r^2$, $\ell_\perp^2 = r^2$, and$$
+\alpha = -1 + O(M^{-2})\,,\quad \beta = -\frac1{\hat s} + O(M^{-2})\,,\quad r^2 = m^2 + \frac{s_2(1-\hat s)}{\hat s^2} + O(M^{-2})\,.
+$$</p>
+<h4 id="Pole-Terms"><a href="#Pole-Terms" class="headerlink" title="Pole Terms"></a>Pole Terms</h4><p>We have $D_3(z) = D_0 - 2p_3\cdot \ell_\perp(z)$. Taking the residue sum of the pole terms is equivalent to evaluating the numerators, $N_1(\ell) = R + R'\slashed\ell$ and $N_2(\ell) = P + P'\slashed\ell$, at the effective loop momenta$$
+\left(Res_{z=0}+Res_{z=z_{\Box_1}^1}+Res_{z=z_{\Box_2}^1}\right) \left(\frac{N_{1}(\ell(z))}{zD_3(z)}+\frac{N_{2}(\ell(z))}{z(M^2-s+s_3-D_3(z))}\right) = \frac{N_1(\ell_{\Box_1})}{\kappa_{\Box_1}}+\frac{N_2(\ell_{\Box_2})}{\kappa_{\Box_2}}
+$$where the effective momenta are$$ \ell_{\Box_1} = \ell_{||}+\frac{2r^2}{D_0+\kappa_{\Box_1}}p_{3\perp},\quad \ell_{\Box_2} = \ell_{||}-\frac{2r^2}{(M^2-s+s_3-D_0)+\kappa_{\Box_2}}p_{3\perp}\,. $$</p>
+<p>The transverse parts of the effective loop momenta are proportional to $p_{3\perp}$ and the proportionalities are $O(M^0)$ and $O(M^{-2})$, respectively.<br>In the forward limit at fixed $\Gamma\neq0$, the large-$M$ expansions of the prefactors are$$ \frac{1}{\kappa_{\Box_1}} = \frac{\hat s}{s_3-s_2}+O(M^{-2}),\quad \frac1{\kappa_{\Box_2}} = \frac{1}{M^2(1-\hat s)}+O(M^{-4})\,. $$Thus, taking the residue sum of the pole terms does NOT enhance the large-M behavior of the triple-cut integrand.</p>
+<h4 id="Polynomials"><a href="#Polynomials" class="headerlink" title="Polynomials"></a>Polynomials</h4><p>For$$ \sum_i c_i D_3^{i}(z) + \sum_k g_k \slashed\ell(z) D_3^k(z)\,, $$only the residue at $z=0$ contributes, and the $z^0$ terms follow from the multinomial theorem:$$ Res_{z=0} \frac{D_3^i(z)}{z} = \sum_{j} \frac{i!}{(j!)^2(i-2j)!} D_0^{i-2j}(p_{3\perp}^2r^2)^j\,, $$$$ Res_{z=0} \frac{\slashed\ell(z) D_3^k(z)}{z} = \big[D_3^k\big]_{z^0}\,\slashed\ell_{||} - r^2 \slashed p_{3\perp}\sum_{j}\frac{k!}{j!(j+1)!(k-2j-1)!}D_0^{k-2j-1}(p_{3\perp}^2r^2)^j\,. $$For $i = 2, k = 2$, we have$$ (D_0^2+2p_{3\perp}^2r^2) \left(c_2 + g_2\slashed\ell_{||}\right) - 2g_2 D_0r^2 \slashed p_{3\perp}\,. 
+$$These are composed of $D_0$, $r^2$, $p_{3\perp}^2$, which are $O(M^0)$ or smaller. Therefore, we conclude that the z-evaluation does not bring additional large-M power.</p>
+<h2 id="In-Short"><a href="#In-Short" class="headerlink" title="In Short"></a>In Short</h2><p>I have shown that for triple-cut integrand (contains polynomial and pole terms of loop momentum), the residue sum of z does NOT bring additional large-M powers. The residue sum of the pole terms is equivalent to plugging in an effective loop momentum, and the $z^0$ term in the polynomials is composed of $O(M^0)$ quantities. My current concern is that I do not quite know how to argue about the explicit large-M behavior of the triple-cut integrand from the normalization of the tree fermionic amplitudes.</p>
+<h3 id="A-Heuristic-Argument-on-Triple-cut-Integrand"><a href="#A-Heuristic-Argument-on-Triple-cut-Integrand" class="headerlink" title="A Heuristic Argument on Triple-cut Integrand"></a>A Heuristic Argument on Triple-cut Integrand</h3><p>We have shown that the z-evaluation of the triple-cut integrand does not change the large-M behavior. In this section, we provide a heuristic argument about the large-M behavior of the triple-cut integrand. Because the triple-cut integrand is a product of IR and UV tree amplitudes summed over the cut states carrying complex momenta $\ell, \ell_1, \ell_2$, the dimensionful cubic couplings should be characterized by the largest scale of kinematic invariants and masses involved in each amplitude. </p>
+<p>Therefore, we conclude that the large-M behavior of the triple-cut integrand is$$
+\left(Res_{z=0}+Res_{z=z_{\Box_1}^1}+Res_{z=z_{\Box_2}^1}\right) \frac{\mathrm{Cut}_{\triangleright_1}(z)}z = M^2 \left(Res_{z=0}+Res_{z=z_{\Box_1}^1}+Res_{z=z_{\Box_2}^1}\right) \frac{\widehat{\mathrm{Cut}}_{\triangleright_1}(z)}z\,,
+$$where $\left(Res_{z=0}+Res_{z=z_{\Box_1}^1}+Res_{z=z_{\Box_2}^1}\right) \tfrac{\widehat{\mathrm{Cut}}_{\triangleright_1}(z)}z$ is $O(M^0)$.</p>
+<h2 id="Discussion-After-Meeting-with-Professor"><a href="#Discussion-After-Meeting-with-Professor" class="headerlink" title="Discussion After Meeting with Professor"></a>Discussion After Meeting with Professor</h2><p>We should write the wavefunction explicitly$$
+\mathrm{Cut}_{\triangleright_1}(z) = \Pi^{(J)}_{(\mu)(\nu)}(\ell)\; \bar u(p_4)\,V_{4}^{(\mu)}(cd)\,(\slashed\ell_2+m)\,V_3(b)\,(\slashed\ell_1+m)\,V_3^{(\nu)}(a)\, u(p_1)\,,
+$$where the four-point vertex is$$
+V_4^{(\mu)}(cd) = c_4^{(\mu)} + \frac{V_{3}(c_u)\,U_3^{(\mu)}(d_u)}{D_U(z)}+\frac{V_3(c_s)\,(\slashed p_3+\slashed p_4+m)\,V_3^{(\mu)}(d_s)}{s-m^2}+\frac{V_3^{(\mu)}(d_t)\,(\slashed\ell_3+m)\,V_3(c_t)}{D_3(z)}\,.
+$$In each channel, $d$ is the vertex that carries the heavy index $(\mu)$ and $c$ is the other one. In the $s$- and $t$-channels, $c$ is the $\phi\psi\psi$ vertex and $d$ the $X\psi\psi$ vertex. In the $u$-channel, $c_u$ is the $S\psi\psi$ vertex, where $S$ is the spinless scalar of mass $m$, and $d_u$ is the $X\phi S$ vertex. The factors $\slashed\ell_i+m$ are the spin sums of the cut fermions.</p>
+<p>$X$ is a boson of integer spin $J$, since fermion number flows along $p_1\to\ell_1\to\ell_2\to p_4$. Its polarization sum$$
+\Pi^{(J)}_{(\mu)(\nu)}(\ell)\equiv\sum_{\lambda=-J}^{J}\epsilon^*_{\lambda,(\mu)}(\ell)\,\epsilon_{\lambda,(\nu)}(\ell)
+$$has $\epsilon^*$ at $cd$, where $X$ is emitted, and $\epsilon$ at $a$, where it is absorbed. It is the dimensionless, symmetric, traceless, transverse projector, a polynomial in $\mathcal P^{\mu\nu}(\ell) = -g^{\mu\nu}+\ell^\mu\ell^\nu/M^2$. So $\ell$ enters only as $\ell^\mu/M$, contracted with the external momenta attached to the vertices $a$ and $cd$. For example, $\Pi^{(1)}_{\mu\nu} = \mathcal P_{\mu\nu}$.</p>
+<p>All cubic couplings can be expressed in terms of the kinematic invariants and the Dirac matrices $\gamma^\mu$, $\gamma_5$, $\sigma^{\mu\nu} = \tfrac i2[\gamma^\mu,\gamma^\nu]$, or the identity. We assume that these invariants are normalized by the largest mass involved in the interaction vertices. The cubic coupling $U_3^{(\mu)}(d_u)$ to the heavy state in the u-channel pole of $V_4(cd)$ has mass dimension one, so we extract a factor of $M$ in the large-$M$ power counting. </p>
+<p>&#x3D;&#x3D;Now, the true problem is, we have to show that in this form, the triple-cut integrand is $O(M^2)$ plugging in the cut conditions. We should show this by reducing the form into $\bar u(p_4)\,\Gamma_{\triangleright_1}(z)\,u(p_1)$.&#x3D;&#x3D; Because the cubic couplings are still general, so it might be hard for us to perform reduction using Dirac algebra.</p>
+<h3 id="Structure-of-Couplings"><a href="#Structure-of-Couplings" class="headerlink" title="Structure of Couplings"></a>Structure of Couplings</h3><p>Because we have written the spin degree of freedom of the IR amplitude out explicitly, the kinematic inputs to $V(b)$ are Lorentz invariant$$
+(\ell_2\cdot\gamma+m)V_3(b)(\ell_1\cdot \gamma+m) = (\ell_2\cdot\gamma+m)(b_S+b_P\gamma_5)(\ell_1\cdot \gamma+m)\,,
+$$that is, it can be expressed in terms of this form upon applying the cut condition and Dirac equation. The scalar and psuedo-scalar couplings $b_S$ and $b_P$ are dimensionless and only depend on the kinemtic invariants, which are $O(M^0)$. </p>
+<p>On the other hand, the UV cubic coupling at vertex $a$ have the following form$$
+V_3^{(\nu)}(a) = \left(a_V\gamma^{\nu_1}+\frac{a_S}{M}p_1^{\nu_1}+(a_A\gamma^{\nu_1}+\frac{a_P}{M}p^{\nu_1}_1)\gamma_5\right)\frac{p_1^{\nu_2}}{M}\cdots \frac{p_1^{\nu_J}}M\,,
+$$for $J\ge 1$ and$$
+V_3(a) = a_S+a_P\gamma_5\,,
+$$for $J=0$.</p>
+<p>We normalize the $p_1$-dependent basis by $M$ in the UV couplings.</p>
+<p>The UV four-point coupling contains a contact term, s-, t-, and u-channel pole terms$$
+V_4^{(\mu)}(cd) = \frac{c_4^{(\mu)}}{M}+\frac{V_3^{(\mu)}(d_t)(\ell_3\cdot\gamma+m)V_3(c_t)}{D_3}+\frac{MU_3^{(\mu)}(d_u)}{D_u} V_3(c_u)+\frac{V_3(c_s)((p_3+p_4)\cdot\gamma+m)V_3^{(\mu)}(d_s)}{s-m^2}\,,
+$$where $V_3^{(\mu)}(d_t)\,,V^{(\mu)}_3(d_s)$ are $V_3^{(\mu)}(a)$-kind UV cubic couplings and $V_3(c_s), V_3(c_t)$ are $V_3(b)$-kind IR cubic couplings. The couplings are dimensionless. $U_3(d_u)$ are cubic coupling between unstable external scalar, light scalar with mass $m$, and the heavy state $X$. </p>
+<h3 id="Reduction-to-$\bar u(p_4)\Gamma_{\triangleright_1}(z) u(p_1)$"><a href="#Reduction-to-$\bar u(p_4)\Gamma_{\triangleright_1}(z) u(p_1)$" class="headerlink" title="Reduction to $\bar u(p_4)\Gamma_{\triangleright_1}(z) u(p_1)$"></a>Reduction to $\bar u(p_4)\Gamma_{\triangleright_1}(z) u(p_1)$</h3><p>The polarization sum of the heavy state depends on the normalized loop momentum $\frac{\ell^\mu}{M}$ and the derivatives in the UV couplings are normalized by $M$. The reduction to $\Gamma_{\triangleright_1}(z)$ can be done by the following identities$$
+\cancel{\ell} \cancel{\ell} = M^2\,,\quad \cancel{p}_j\cancel{\ell} = -\cancel{\ell}\cancel{p}_j+2\ell\cdot p_j\,,
+$$where $2\ell\cdot p_j$ can be expressed in terms of external masses, Mandelstam’s variables, and $D_3(z)$. In chiral thoery, we have$$
+\gamma_5\cancel{\ell} = -\cancel{\ell}\gamma_5\,.
+$$Therefore, we can always reduce to $\Gamma_{\triangleright_1}(z)$. The triple-cut integrand carries mass dimension two, and because the momenta in the UV couplings are normalized by $M$ while the dimensionless couplings are assumed to be $O(M^0)$, we have$$
+\mathrm{Cut}_{\triangleright_1}(z) = O(M^2)\,,
+$$plugging in the loop momentum solution $\ell(z)$. Because we have shown that the sum of z-residues does not enhance the large-M behavior, we must have$$
+\sum_iRes_{z=z_i}\frac{\mathrm{Cut}_{\triangleright_1}}{z} = M^2\sum_i Res_{z=z_i}\frac{\widehat{\mathrm{Cut}}_{\triangleright_1}(z)}{z}\,,
+$$where $Res_{z=z_i}\frac{\widehat{\mathrm{Cut}}_{\triangleright_1}(z)}{z} = O(M^0)$.<br>Therefore, the UV anomalous-threshold contribution has the following large-M expansion</p>
+<h3 id="SMEFT-Applications"><a href="#SMEFT-Applications" class="headerlink" title="SMEFT Applications"></a>SMEFT Applications</h3><p>The Lagrangian of the spinless heavy state$$
+\mathcal{L}_{\text{full},0} = \mathcal{L}_{\text{SM}}+( D^{\mu} \Psi_i )^{ \dagger } D_{ \mu }\Psi_i - M_0^2 \Psi^{ \dagger }_i \Psi_i - y \left( \bar Q_{ L,i\,a } \Psi_{ i } d_{R}^a + \bar d_{R,a} \Psi^{ \dagger }_{ i } Q_{ L,i }^a \right)\,,
+$$where $\mathcal L_{ \rm{SM} }$ is the Standard Model Lagrangian where the Higgs Yukawa couplings $y_d$, $y_u$ are distinct from the UV one $y$, $D^\mu$ is the covariant derivative, and$$
+Q_{L,i}^{a} = 
+    \begin{pmatrix}
+      u_L^a\\
+      d_L^a
+    \end{pmatrix},\quad
+  \Psi_i = 
+    \begin{pmatrix}
+      \psi^+\\
+      \psi^0
+    \end{pmatrix},\quad
+  \Psi^{ \dagger }_i = 
+  \Psi_i^T \,,
+$$where $\psi^+(x)$ and $\psi^0(x)$ are real scalar fields and the UV Yukawa coupling $y$ is real.</p>
+<p>On the other hand, the Lagrangian of spin-1 heavy state reads$$
+\begin{aligned}
+\mathcal{L}_{\mathrm{full},1} ={}&amp; \mathcal{L}_{\mathrm{SM}} - \frac{1}{4}\,\mathsf{F}^2
++ \frac{M_1^2}{2}\left(\mathsf{A}^\mu - \frac{1}{M_1}\,\partial^\mu \mathsf{S}\right)^2
+- \frac{1}{2\alpha}\left(\partial\cdot\mathsf{A} + \alpha M_1 \mathsf{S}\right)^2 \\
+&amp;\quad + \mathsf{e}\left(
+\bar{d}_{R,a}\,\not{\mathsf{A}}\, d_R^a
++ \bar{Q}^i_{L,a}\,\not{\mathsf{A}}\, Q_{L,i}^a
++ \bar{u}_{R,a}\,\not{\mathsf{A}}\, u_R^a
+\right).
+\end{aligned}
+$$<strong>We consider the scattering of stable fermion (chiral quark) and unstable scalar (Higgs boson).</strong></p>
+<h1 id="Archived"><a href="#Archived" class="headerlink" title="Archived"></a>Archived</h1><p>This section collects failed ideas… Perhaps one day they will revive.</p>
+<h4 id="Some-Thoughts-on-Step-1"><a href="#Some-Thoughts-on-Step-1" class="headerlink" title="Some Thoughts on Step 1"></a>Some Thoughts on Step 1</h4><p>In the C.O.M. frame, $\ell_{1||} = \ell_1-\ell_{\perp}$ and $\ell_{2||} = \ell_2 - \ell_{\perp}$ are collinear to $p_2$ up to $O(M^{-1})$ components. For a Yukawa vertex at $b$ this gives the exact identity$$
+(\ell_2\cdot\gamma+m)(\ell_1\cdot\gamma+m) = 2m^2+\beta s_2 + m\,(2\ell_1+p_2)\cdot\gamma + (1+\alpha)\,p_2\cdot\gamma\, p_1\cdot\gamma + p_2\cdot\gamma\,\ell_\perp(z)\cdot\gamma\,,
+$$whose entries are $O(M)$ for $|z| = O(1)$ instead of the naive $O(M^2)$. This is the precise sense in which the IR amplitude is $O(M^0)$ for fermions. &#x3D;&#x3D;It does not by itself prove Step 1 for the full string, and it fails away from $|z|\sim1$, e.g. at $z_{\Box_1}^1$ in the forward limit.&#x3D;&#x3D;</p>
+<h2 id="Does-Loop-Momentum-Input-Change-IR-Amplitude"><a href="#Does-Loop-Momentum-Input-Change-IR-Amplitude" class="headerlink" title="Does Loop Momentum Input Change IR Amplitude?"></a>Does Loop Momentum Input Change IR Amplitude?</h2><p>The kinematic inputs to the IR amplitude in the triple-cut integrand are $A_3(b) = A_3(p_2, \ell_1, \ell_2)$. The scalar amplitude only depends on the Lorentz invariants $p_2\cdot \ell_1 = -s_2/2$, $\ell_1\cdot \ell_2=m^2-s_2/2$, and $p_2\cdot\ell_2=s_2/2$, so there is no large-$M$ enhancement in the IR amplitude after plugging in the loop momentum solution. However, for fermionic amplitude, the components of the loop momentum are important.</p>
+<h3 id="Fermionic-Amplitude"><a href="#Fermionic-Amplitude" class="headerlink" title="Fermionic Amplitude"></a>Fermionic Amplitude</h3><p>Let us assume that, in the C.O.M. frame, the incoming momenta $p_1$ and $p_2$ lie in the $3$ direction: $p_1 = (E_1, 0, 0, p),\, p_2 = (E_2,0,0,-p)$, and the entire scattering happens on the $1$-$3$ plane. Therefore, the transverse basis can be$$
+Q = \frac{1}{2}(0,1,i,0),\quad \bar Q = -\frac12(0,1,-i,0).
+$$The loop momenta become$$
+\ell_1 \equiv \ell+p_1 = \left((1+\alpha)E_1+\beta E_2, r(\frac{1}{2z}-\frac{z}{2}), ir(\frac1{2z}+\frac{z}{2}),(1+\alpha-\beta)p\right)\,,
+$$and$$
+\ell_2 \equiv \ell_1+p_2 = \left((1+\alpha)E_1+(1+\beta)E_2, r(\frac1{2z}-\frac z2),ir(\frac1{2z}+\frac{z}2), (\alpha-\beta)p\right)\,.
+$$</p>
+<p>The energies $E_1, E_2$ are$$
+E_1 = \frac{s+m^2-s_2}{2\sqrt{s}} = \frac{M^2\hat s+m^2-s_2}{2M\sqrt{\hat s}}\,,\quad E_2 = \frac{s+s_2-m^2}{2\sqrt{s}} = \frac{M^2 \hat s+s_2-m^2}{2M\sqrt{\hat s}}\,,
+$$and the momentum is$$
+p = \frac{\sqrt{s-(m+\sqrt{s_2})^2}\sqrt{s-(m-\sqrt{s_2})^2}}{2\sqrt{s}} = M\frac{\sqrt{\hat s-(\tfrac{m+\sqrt{s_2}}{M})^2}\sqrt{\hat s-(\tfrac{m-\sqrt{s_2}}{M})^2}}{2\sqrt{\hat s}}\,,
+$$</p>
+<p>Therefore, we use these components for spinor variables $|\ell_1\rangle, |\ell_1]$ and $|\ell_2\rangle, |\ell_2]$.</p>
+<p>$$
+\lambda_\alpha^{I_p} = \tilde{\lambda}_{I_p\dot \alpha} = \frac1{\sqrt{2(m_p+E_p)}}\begin{pmatrix}
+m_p+E_p-p_z &amp; -p_x+ip_y\\
+-p_x-ip_y &amp; m_p+E_p+p_z
+\end{pmatrix},
+$$where we have the off-diagonal components $-p_x+ip_y = -\tfrac{r}{z}$ and $-p_x-ip_y = rz$. More precisely,$$
+[\ell_1| = |\ell_1\rangle = \frac{1}{\sqrt{2(m+E_{\ell_1})}}\begin{pmatrix}
+m+E_{\ell_1}-(1+\alpha-\beta)p &amp; -\frac rz\\
+rz &amp; m+E_{\ell_1}+(1+\alpha-\beta)p
+\end{pmatrix},
+$$and$$
+[\ell_2| = |\ell_2\rangle = \frac{1}{\sqrt{2(m+E_{\ell_2})}}\begin{pmatrix}
+m+E_{\ell_2}-(\alpha-\beta)p &amp; -\frac rz\\
+rz &amp; m+E_{\ell_2}+(\alpha-\beta)p
+\end{pmatrix},
+$$where $E_{\ell_1} = (1+\alpha)E_1 + \beta E_2$ and $E_{\ell_2} = (1+\alpha)E_1+(1+\beta)E_2$.<br>We thus can express the spinor product in terms of energies and momenta in the C.O.M. frame. &#x3D;&#x3D;Is it a Lorentz invariant way to discuss the large-M counting???&#x3D;&#x3D;</p>
+<p>For example, consider $\langle \ell_1 \ell_2 \rangle \equiv \lambda_{\alpha}^{I_1}(\ell_1) \lambda_{\beta}^{I_2}(\ell_2) \epsilon^{\alpha\beta}$, we obtain$$
+\langle \ell_1 \ell_2 \rangle = \begin{pmatrix}
+\frac{rz(E_{\ell_1}-E_{\ell_2}+(1+2\beta)p)}{2\sqrt{E_{\ell_1}+m}\sqrt{E_{\ell_2}+m}} &amp; \frac{(E_{\ell_1}+m-(1+\alpha-\beta)p)(E_{\ell_2}+m+(\alpha-\beta)p)+r^2}{2\sqrt{E_{\ell_1}+m}\sqrt{E_{\ell_2}+m}}\\
+-\frac{(E_{\ell_1}+m+(1+\alpha-\beta)p)(E_{\ell_2}+m-(2+\alpha+\beta)p)+r^2}{2\sqrt{E_{\ell_1}+m}\sqrt{E_{\ell_2}+m}} &amp; \frac{(E_{\ell_1}-E_{\ell_2}+p)r}{2\sqrt{E_{\ell_1}+m}\sqrt{E_{\ell_2}+m}z}
+\end{pmatrix}\,.
+$$We found that the spinor product is $z$-dependent. </p>
+<p>&#x3D;&#x3D;Do we have to show the large-M dependence of the spinor products at the poles $z=0$ and $z = z_{\Box_i}^-$?</p>
+]]></content>
     <category term="research"/>
     <category term="notes"/>
   </entry>
@@ -219,6 +368,26 @@ $$</p>
 J_{3+k}(z).
 $$</p>
 <p>Thus the oscillatory term of the $q=0$ row involves a Bessel function of order $3+k$. Its full coefficient also includes the prefactor specific to that row.</p>
+<h2 id="Large-Spin-Tail-test20v3"><a href="#Large-Spin-Tail-test20v3" class="headerlink" title="Large-Spin Tail (test20v3)"></a>Large-Spin Tail (test20v3)</h2><p>The grids above stop at $b_{\max}=100$ for every spin. At the sparse spins $J\geq 400$ this leaves the window $100&lt;b\leq 200$, which lies well inside the continuum, without any phase-resolved masses. In test20v3 we extend the cutoff there only:</p>
+<p>$$
+b_{\max}(J)=\begin{cases}200, &amp; J\geq 400,\\ 100, &amp; J&lt;400,\end{cases}
+\qquad
+K_{s,J}=\left\lfloor\frac{\min\{(J+\tfrac72)\,\theta_s(M_{\mathrm{gap},s}),\ m_A\, b_{\max}(J)\}}{\Delta\psi}\right\rfloor ,
+$$</p>
+<p>with $\Delta\psi=\pi/4$ unchanged. For $m_A^2=1/5$ the phase at threshold exceeds $200\,m_A$ at every $J\geq400$ in both sectors, so the impact-parameter entry is the one that binds. Each of the twelve large spins (neutral $400,10^3,10^4,5\cdot10^4$; charged $J$ and $J+1$ for each) gains $57$ masses, which is 684 blocks in total.</p>
+<p>The fixed-impact-parameter nodes are extended to the same range,</p>
+<p>$$
+\mathcal B_{\rm v3}=\left\{\frac{\ell\,\Delta\psi}{m_A}\ \middle|\ \ell=0,\ldots,\left\lfloor\frac{200\,m_A}{\Delta\psi}\right\rfloor\right\}\cup\{200\},
+$$</p>
+<p>which gives 115 nodes instead of 58 (171 extra blocks). The endpoint $b=100$ of the old set is no longer a node; its neighbours are $98.35$ and $100.10$.</p>
+<p><img src="https://tingkaihsu.github.io/../images/mixed_state_bootstrap/fig4_phase_view.png" alt="Sampling in the phase coordinate"></p>
+<p>In the phase coordinate $\psi=(J+\tfrac72)\theta_s(M)\approx m_A b$, the supplementary masses sit on the horizontal rows $\psi=j\Delta\psi$.</p>
+<ul>
+<li>Region C ($J\geq40$, $\psi\leq 100\,m_A$) is the test20 grid.</li>
+<li>Region A ($J\geq400$, $100\,m_A&lt;\psi\leq200\,m_A$) is new in test20v3.</li>
+<li>Region B ($J\leq200$, $100\,m_A&lt;\psi\leq200\,m_A$) is covered only by the base grid. There, the base masses are spaced by up to $\Delta\psi\approx2$ (neutral) and $\approx3$ (charged) at $J=200$, coarser than the supplementary step $\pi/4$.</li>
+</ul>
+<p><img src="https://tingkaihsu.github.io/../images/mixed_state_bootstrap/fig3_v3_new.png" alt="The v3 additions in the (M^2, J) plane"></p>
 ]]></content>
     <category term="research"/>
     <category term="notes"/>
@@ -239,7 +408,10 @@ X_0 = R \frac{\cosh t}{\cos \rho} \equiv \frac12 \left(\frac{z^2+\vec r^2+R^2}{z
 X_{d+1} = R\frac{\sinh t}{\cos \rho} \equiv \frac12 \left(\frac{z^2+\vec r^2-R^2}{z}\right)\,,\\
 X_i = \Omega_i R\tan \rho \equiv \frac Rz r_i.
 $$where $\vec r$ is the spacial d vector. Now, I have a question about Kaplan’s argument that $z$ should run from $0$ to $\infty$, and he argues that this is because $X_0$ has a fixed sign such that Eq.(1) holds even $\sum X_i^2 = 0$. I think the most obvious way to say that $X_0$ is positive is from the second parameterization $R\frac{\cosh t}{\cos \rho}$ for $t\in (-\infty, \infty)$ and $\rho \in [0, \pi/2)$.</p>
-<h1 id="Gauss’s-Law-in-AdS-and-Long-Range-Interactions"><a href="#Gauss’s-Law-in-AdS-and-Long-Range-Interactions" class="headerlink" title="Gauss’s Law in AdS and Long Range Interactions"></a>Gauss’s Law in AdS and Long Range Interactions</h1>]]></content>
+<h1 id="Gauss’s-Law-in-AdS-and-Long-Range-Interactions"><a href="#Gauss’s-Law-in-AdS-and-Long-Range-Interactions" class="headerlink" title="Gauss’s Law in AdS and Long Range Interactions"></a>Gauss’s Law in AdS and Long Range Interactions</h1><p>Another coordinate used in this section is$$
+
+$$</p>
+]]></content>
     <category term="research"/>
     <category term="reading"/>
     <category term="quantum gravity"/>
@@ -286,8 +458,8 @@ $$where $\vec r$ is the spacial d vector. Now, I have a question about Kaplan’
   </entry>
   <entry>
     <title>Comments on Paper Writing ahd Research</title>
-    <link href="https://tingkaihsu.github.io/2026/10/04/paper_writing/"/>
-    <id>https://tingkaihsu.github.io/2026/10/04/paper_writing/</id>
+    <link href="https://tingkaihsu.github.io/2026/10/03/paper_writing/"/>
+    <id>https://tingkaihsu.github.io/2026/10/03/paper_writing/</id>
     <published>2026-10-03T16:00:00.000Z</published>
     <updated>2026-10-03T16:00:00.000Z</updated>
     <summary type="html"><![CDATA[<p>這篇文章是我自己對於目前在寫論文中受到黃宇廷教授的指導以及自己的領悟下獲得的心得。目前我仍在學習做研究以及思考的方法，因此本文會不定時的得到一些修改。</p>]]></summary>
@@ -309,20 +481,20 @@ $$where $\vec r$ is the spacial d vector. Now, I have a question about Kaplan’
   </entry>
   <entry>
     <title>Gauge Theory by David Tong</title>
-    <link href="https://tingkaihsu.github.io/2026/10/04/reading_gauge_theory/"/>
-    <id>https://tingkaihsu.github.io/2026/10/04/reading_gauge_theory/</id>
+    <link href="https://tingkaihsu.github.io/2026/10/03/reading_gauge_theory/"/>
+    <id>https://tingkaihsu.github.io/2026/10/03/reading_gauge_theory/</id>
     <published>2026-10-03T16:00:00.000Z</published>
     <updated>2026-10-03T16:00:00.000Z</updated>
-    <summary type="html"><![CDATA[<p>會讀gauge theory主要是它在物理現象學、高能理論物理、凝態理論物理</p>]]></summary>
-    <content type="html"><![CDATA[<p>會讀gauge theory主要是它在物理現象學、高能理論物理、凝態理論物理</p>
+    <summary type="html"><![CDATA[<p>會讀gauge theory主要是它在物理現象學、高能理論物理、凝態理論物理plays an important role. It have beautiful mathematical ob</p>]]></summary>
+    <content type="html"><![CDATA[<p>會讀gauge theory主要是它在物理現象學、高能理論物理、凝態理論物理plays an important role. It have beautiful mathematical ob</p>
 ]]></content>
     <category term="research"/>
     <category term="reading"/>
   </entry>
   <entry>
     <title>Brief Introduction to Integrability and Thermodynamic Bethe Ansatz</title>
-    <link href="https://tingkaihsu.github.io/2025/12/12/integrable_systems/"/>
-    <id>https://tingkaihsu.github.io/2025/12/12/integrable_systems/</id>
+    <link href="https://tingkaihsu.github.io/2025/12/11/integrable_systems/"/>
+    <id>https://tingkaihsu.github.io/2025/12/11/integrable_systems/</id>
     <published>2025-12-11T16:00:00.000Z</published>
     <updated>2025-12-11T16:00:00.000Z</updated>
     <summary type="html"><![CDATA[<p>We present an introduction to quantum integrability through the example of the 1D interacting Bose gas, known as the Lieb–Liniger model. Starting from the two-body scattering problem, we derive the exact S-matrix and illustrate how factorized scattering leads to the Yang–Baxter equation and an infinite set of conserved charges. These structures provide the microscopic origin of integrability in one dimension. We then introduce the thermodynamic Bethe ansatz (TBA) formalism and derive the integral equation governing the pseudo-energy. Finally, we solve the TBA equation numerically and analyze the resulting momentum and energy distributions at finite temperature. The numerical results demonstrate the qualitative effects of interactions and are consistent with physical expectations for 1D quantum systems.</p>]]></summary>
@@ -337,8 +509,8 @@ $$where $\vec r$ is the spacial d vector. Now, I have a question about Kaplan’
   </entry>
   <entry>
     <title>The Database of Maxwellian Averaged Neutron Capture Cross Section (MACS) of the CERN Neutron Time-of-flight Facility (n_TOF) for Nuclear Astrophysics</title>
-    <link href="https://tingkaihsu.github.io/2025/12/10/CERN_nTOF_astrophysics_database/"/>
-    <id>https://tingkaihsu.github.io/2025/12/10/CERN_nTOF_astrophysics_database/</id>
+    <link href="https://tingkaihsu.github.io/2025/12/09/CERN_nTOF_astrophysics_database/"/>
+    <id>https://tingkaihsu.github.io/2025/12/09/CERN_nTOF_astrophysics_database/</id>
     <published>2025-12-09T16:00:00.000Z</published>
     <updated>2025-12-09T16:00:00.000Z</updated>
     <summary type="html"><![CDATA[<p>We construct a database for all available isotopes’ Maxwellian-Averaged Cross-Sections (MACS) measured at the CERN n_TOF facility. In addition to the experimental data, the database contains theoretical values calculated by the TALYS-2.0 program, as well as evaluated values from other libraries, for reference. Quantities such as Q-value, reaction rate, and stellar enhancement factor (SEF) are included for completeness. Our programming enables quick updates and modifications to data, with the entire process automated.  It requires minimal input and provides a high degree of freedom to add comments or change the plotting style. The database contains complete information ready for theoretical simulation of nuclear-astrophysical processes, and MACS measurements at the CERN n_TOF facility are, to our knowledge, the newest and of high resolution.</p>]]></summary>
@@ -352,24 +524,9 @@ $$where $\vec r$ is the spacial d vector. Now, I have a question about Kaplan’
     <category term="internship"/>
   </entry>
   <entry>
-    <title>Anisotropic Transmission of quantum information through quantum fields</title>
-    <link href="https://tingkaihsu.github.io/2025/12/10/Transmission_of_quantum_information_through_quantum_fields/"/>
-    <id>https://tingkaihsu.github.io/2025/12/10/Transmission_of_quantum_information_through_quantum_fields/</id>
-    <published>2025-12-09T16:00:00.000Z</published>
-    <updated>2025-12-09T16:00:00.000Z</updated>
-    <summary type="html"><![CDATA[<p>My <em>Quantum Information and Computation (QIC)</em> course report is a brief introduction to anisotropic transmission of quantum information through quantum fields. My classmates and I studied quantum information transmission, combining the non-perturbative quantum field theory with the Unruh-De Witt model. We tried some approaches to the anisotropic transmission and showed the results with some numerical plots.</p>]]></summary>
-    <content type="html"><![CDATA[<p>My <em>Quantum Information and Computation (QIC)</em> course report is a brief introduction to anisotropic transmission of quantum information through quantum fields. My classmates and I studied quantum information transmission, combining the non-perturbative quantum field theory with the Unruh-De Witt model. We tried some approaches to the anisotropic transmission and showed the results with some numerical plots.</p>
-<p><a href="https://tingkaihsu.github.io/files/QIC_Final_Project:Anisotropic_Transmission_of_quantum_information_through_quantum_fields.pdf">Download PDF</a></p>
-<iframe src="https://tingkaihsu.github.io/files/QIC_Final_Project:Anisotropic_Transmission_of_quantum_information_through_quantum_fields.pdf" width="100%" height="600px"></iframe>]]></content>
-    <category term="projects"/>
-    <category term="quantum fundamental"/>
-    <category term="quantum information"/>
-    <category term="course"/>
-  </entry>
-  <entry>
     <title>An Introduction to Black Hole Thermodynamics</title>
-    <link href="https://tingkaihsu.github.io/2025/12/10/black_hole_thermodynamics/"/>
-    <id>https://tingkaihsu.github.io/2025/12/10/black_hole_thermodynamics/</id>
+    <link href="https://tingkaihsu.github.io/2025/12/09/black_hole_thermodynamics/"/>
+    <id>https://tingkaihsu.github.io/2025/12/09/black_hole_thermodynamics/</id>
     <published>2025-12-09T16:00:00.000Z</published>
     <updated>2025-12-09T16:00:00.000Z</updated>
     <summary type="html"><![CDATA[<p>My course report in <em>Advanced Topics in Gravity</em> is a brief introduction to black hole thermodynamics. The attached file is the manuscript of my <strong>blackboard</strong> presentation. First, I introduced the spacetime temperature as an imaginary time period, which is identified by analytic continuation from Lorentzian spacetime to Euclidean spacetime. Then I demonstrated two methods for Schwarzschild black hole’ entropy: the Gibbons–Hawking–York (GHY) boundary term and the geometric approach (conical singularity).</p>]]></summary>
@@ -377,14 +534,29 @@ $$where $\vec r$ is the spacial d vector. Now, I have a question about Kaplan’
 <p><a href="https://tingkaihsu.github.io/files/black_hole_thermodynamics.pdf">Download PDF</a></p>
 <iframe src="https://tingkaihsu.github.io/files/black_hole_thermodynamics.pdf" width="100%" height="600px"></iframe>]]></content>
     <category term="projects"/>
-    <category term="course"/>
     <category term="black holes"/>
     <category term="thermodynamics"/>
+    <category term="course"/>
+  </entry>
+  <entry>
+    <title>Anisotropic Transmission of quantum information through quantum fields</title>
+    <link href="https://tingkaihsu.github.io/2025/12/09/Transmission_of_quantum_information_through_quantum_fields/"/>
+    <id>https://tingkaihsu.github.io/2025/12/09/Transmission_of_quantum_information_through_quantum_fields/</id>
+    <published>2025-12-09T16:00:00.000Z</published>
+    <updated>2025-12-09T16:00:00.000Z</updated>
+    <summary type="html"><![CDATA[<p>My <em>Quantum Information and Computation (QIC)</em> course report is a brief introduction to anisotropic transmission of quantum information through quantum fields. My classmates and I studied quantum information transmission, combining the non-perturbative quantum field theory with the Unruh-De Witt model. We tried some approaches to the anisotropic transmission and showed the results with some numerical plots.</p>]]></summary>
+    <content type="html"><![CDATA[<p>My <em>Quantum Information and Computation (QIC)</em> course report is a brief introduction to anisotropic transmission of quantum information through quantum fields. My classmates and I studied quantum information transmission, combining the non-perturbative quantum field theory with the Unruh-De Witt model. We tried some approaches to the anisotropic transmission and showed the results with some numerical plots.</p>
+<p><a href="https://tingkaihsu.github.io/files/QIC_Final_Project:Anisotropic_Transmission_of_quantum_information_through_quantum_fields.pdf">Download PDF</a></p>
+<iframe src="https://tingkaihsu.github.io/files/QIC_Final_Project:Anisotropic_Transmission_of_quantum_information_through_quantum_fields.pdf" width="100%" height="600px"></iframe>]]></content>
+    <category term="projects"/>
+    <category term="course"/>
+    <category term="quantum fundamental"/>
+    <category term="quantum information"/>
   </entry>
   <entry>
     <title>RPC Detector and Analysis of Cosmic Ray</title>
-    <link href="https://tingkaihsu.github.io/2025/07/12/academia_sinica_cosmic_ray/"/>
-    <id>https://tingkaihsu.github.io/2025/07/12/academia_sinica_cosmic_ray/</id>
+    <link href="https://tingkaihsu.github.io/2025/07/11/academia_sinica_cosmic_ray/"/>
+    <id>https://tingkaihsu.github.io/2025/07/11/academia_sinica_cosmic_ray/</id>
     <published>2025-07-11T16:00:00.000Z</published>
     <updated>2025-07-11T16:00:00.000Z</updated>
     <summary type="html"><![CDATA[<p>My summer internship at the Institute of Physics, Academia Sinica, in my 2023-2024 academic year. Mentored by Professor Wen-Chen Chang, I learned the design of detectors for different collision experiments and participated in the construction of a fixed-target cosmic-ray detector. Additionally, I developed a Python automation program for data acquisition and monitoring of cosmic rays, linking the computer to the RPC detector. We showed that the distribution of cosmic rays matches the Poisson distribution, and compared the efficiency of the RPC detector across different voltages.</p>]]></summary>
@@ -397,8 +569,8 @@ $$where $\vec r$ is the spacial d vector. Now, I have a question about Kaplan’
   </entry>
   <entry>
     <title>Brief Introduction to Effective Theory of Binary Inspirals</title>
-    <link href="https://tingkaihsu.github.io/2025/07/12/eft_binary_inspirals/"/>
-    <id>https://tingkaihsu.github.io/2025/07/12/eft_binary_inspirals/</id>
+    <link href="https://tingkaihsu.github.io/2025/07/11/eft_binary_inspirals/"/>
+    <id>https://tingkaihsu.github.io/2025/07/11/eft_binary_inspirals/</id>
     <published>2025-07-11T16:00:00.000Z</published>
     <updated>2025-07-11T16:00:00.000Z</updated>
     <summary type="html"><![CDATA[<p>My EFT course report is a brief introduction to the effective theory of binary inspirals. The attached file is the manuscript of my <strong>blackboard</strong> presentation. First, I introduced the setup, including the hierarchy, the power counting parameter, and the action. I categorized the modes of the gravitational field by their momenta, which is crucial for accurately calculating the effective action, including both the potential and the radiation. Next, I calculate the effective potential term for binary inspirals, emphasizing the use of Feynman diagrams and power counting. This approach allows us to reproduce the post-Newtonian potential terms, term by term, within this EFT formalism.</p>]]></summary>
@@ -412,8 +584,8 @@ $$where $\vec r$ is the spacial d vector. Now, I have a question about Kaplan’
   </entry>
   <entry>
     <title>Brief Introduction to Conformal Bootstrap</title>
-    <link href="https://tingkaihsu.github.io/2025/07/12/qft2_conformal_bootstrap/"/>
-    <id>https://tingkaihsu.github.io/2025/07/12/qft2_conformal_bootstrap/</id>
+    <link href="https://tingkaihsu.github.io/2025/07/11/qft2_conformal_bootstrap/"/>
+    <id>https://tingkaihsu.github.io/2025/07/11/qft2_conformal_bootstrap/</id>
     <published>2025-07-11T16:00:00.000Z</published>
     <updated>2025-07-11T16:00:00.000Z</updated>
     <summary type="html"><![CDATA[<p>My QFT II course report is a brief introduction to the conformal bootstrap. The initial chapters introduce the fundamental concepts of conformal field theory. We introduce the conformal group using embedding formalism, which provides a clear perspective on quantization. Next, we derive the OPE associativity in Euclidean signature, which serves as a consistent condition in the conformal bootstrap for higher-point correlation functions. Finally, we present some helpful coordinates for the four-point correlator and outline the numerical conformal bootstrap algorithm used to determine the spectrum of consistent theories.</p>]]></summary>

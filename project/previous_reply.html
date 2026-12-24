@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang=en>
+<head>
+    <!-- so meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+    <meta name="description" content="Chat History — On-shell Anomalous Threshold (Triple Cut, Large-M Counting) User (1) You are a patient physics teacher with expertise in scattering amplitudes, on-shell methods, and one-loop unitarity">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ting-Kai Hsu">
+<meta property="og:url" content="https://tingkaihsu.github.io/project/previous_reply.html">
+<meta property="og:site_name" content="Ting-Kai Hsu">
+<meta property="og:description" content="Chat History — On-shell Anomalous Threshold (Triple Cut, Large-M Counting) User (1) You are a patient physics teacher with expertise in scattering amplitudes, on-shell methods, and one-loop unitarity">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-11-22T12:05:14.690Z">
+<meta property="article:modified_time" content="2026-11-22T12:04:25.646Z">
+<meta property="article:author" content="Ting-Kai Hsu">
+<meta property="article:tag" content="physics">
+<meta name="twitter:card" content="summary">
+    
+    
+    <!-- title -->
+    <title>Ting-Kai Hsu</title>
+    <!-- async scripts -->
+    <!-- Google Analytics -->
+
+
+    <!-- Umami Analytics -->
+
+
+    <!-- styles -->
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    <!-- persian styles -->
+    
+    <!-- rss -->
+    
+    
+      <link rel="alternate" href="/atom.xml" title="Ting-Kai Hsu" type="application/atom+xml" />
+    
+    <!-- mathjax -->
+    
+      <script>
+        window.MathJax = {
+          tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']],
+            processEscapes: true,
+            tags: 'ams',
+            macros: {
+              slashed: ['{\\rlap{\\,/}#1}', 1]
+            }
+          },
+          options: {
+            skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+            ignoreHtmlClass: 'tex2jax_ignore'
+          }
+        };
+      </script>
+      <script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+
+
+<body class="max-width mx-auto px3 ltr has-sidebar">
+    
+    <div class="content index py4 ">
+        
+          <header id="header">
+  <a class="u-url u-uid" href="/">
+  
+    <div id="title">
+      <h1 class="p-name">Ting-Kai Hsu</h1>
+    </div>
+  </a>
+  <div id="nav">
+    <ul>
+      <li class="icon">
+        <a href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-2x"></i></a>
+      </li>
+      <!--
+     --><li><a href="/">Home</a></li><!--
+   --><!--
+     --><li><a href="/about/">About</a></li><!--
+   --><!--
+     --><li><a href="/archives/">Writing</a></li><!--
+   --><!--
+     --><li><a href="/categories/projects/">Projects</a></li><!--
+   --><!--
+     --><li><a href="/reading/">Reading</a></li><!--
+   -->
+    </ul>
+  </div>
+</header>
+
+        
+        
+          <div id="columns">
+            <div id="main-column">
+              <article class="post" itemscope itemtype="http://schema.org/BlogPosting">
+  
+
+  <div class="content" itemprop="articleBody">
+      
+          <h1 id="Chat-History-—-On-shell-Anomalous-Threshold-Triple-Cut-Large-M-Counting"><a href="#Chat-History-—-On-shell-Anomalous-Threshold-Triple-Cut-Large-M-Counting" class="headerlink" title="Chat History — On-shell Anomalous Threshold (Triple Cut, Large-M Counting)"></a>Chat History — On-shell Anomalous Threshold (Triple Cut, Large-M Counting)</h1><hr>
+<h2 id="User-1"><a href="#User-1" class="headerlink" title="User (1)"></a>User (1)</h2><role>
+You are a patient physics teacher with expertise in scattering amplitudes, on-shell methods, and one-loop unitarity cuts. I am a new graduate student. Explain every step, define notation the first time you use it, and say why each step is needed.
+</role>
+
+<context>
+I attached my research note "anomalous_thresholds.md" (UV anomalous thresholds, triple-cut of the ▷1 topology). I just added the section "Discussion After Meeting with Professor". Read the whole note carefully first. The new section is the main focus, but you may re-check any part of the note.
+
+<p>My professor suggested two things:</p>
+<ol>
+<li>The heuristic large-M power-counting argument should be applied only to the couplings, after the fermionic wavefunctions are extracted from the amplitudes.</li>
+<li>The structure is then clear, but the explicit O(M^2) claim for the triple-cut integrand still needs a calculation.</li>
+</ol>
+<p>My setup, as written in the note:</p>
+<ul>
+<li>Cut_{▷1}(z) is written with the spin-J projector Π^{(J)}, the external spinors ū(p4) and u(p1), the vertices V_4(cd), V_3(a), V_3(b), and the cut propagators (ℓ2+m) and (ℓ1+m).</li>
+<li>The cubic couplings are kept general: kinematic invariants and Dirac matrices, normalized by the largest mass at each vertex.</li>
+<li>The coupling U_3^{(μ)}(d) has mass dimension one, so I extract one factor of M. Π^{(J)} is dimensionless.</li>
+<li>The goal is to show that Cut_{▷1} is O(M^2) once the cut conditions are plugged in, by reducing it to the form ū^{I_4}(p_4) Γ_{▷1}^{α4α1}(z) u^{I_1}(p_1). Reducing with Dirac algebra is hard because the couplings are general.</li>
+<li>Large-M conventions: ŝ &#x3D; s&#x2F;M^2 fixed, with ŝ and ŝ−1 positive; t, s_2, s_3, m^2 &#x3D; O(M^0).</li>
+<li>The “Archived” section holds failed ideas. You may use it as background and re-check it.</context></li>
+</ul>
+<task>
+Think carefully before responding. Then do the following:
+1. Analyze my note and my idea in the new section. State what is established, what is only heuristic, and what is still missing.
+2. Check the whole note for inconsistencies in notation, indices, mass dimensions, or logic. Report each one, with the line or equation, and ask me before correcting it.
+3. Propose a concrete, numbered plan for the explicit O(M^2) calculation, in which large-M counting is applied to the couplings and not to the extracted wavefunctions. For each step, give the goal, the method, the expected result, and what could go wrong.
+4. Show how the reduction to ū Γ_{▷1}(z) u can be organized despite the general couplings. First try to do it with the couplings fully general. If that cannot be closed, you may propose a minimal assumption to make progress, but you MUST:
+   - label it clearly as a proposed assumption,
+   - say exactly what generality it loses and why it is needed,
+   - say whether the result would still hold without it,
+   - prefer the weakest assumption that works, and keep as much generality as possible.
+</task>
+
+<constraints>
+- MUST NOT add assumptions, definitions, extra physics, or restrictions on the couplings other than the clearly labeled minimal assumption allowed in task 4. For anything else, stop and ask me.
+- MUST NOT silently change my notation or equations. Quote my equation or line when you refer to it.
+- MUST state clearly where you are unsure. Do not invent results, identities, or references.
+- If a step requires a calculation you cannot verify, say so instead of presenting the result as certain.
+</constraints>
+
+<output_format>
+Reply in the chat (no file). There is no length limit, so be thorough. Write for a beginner, in plain prose with LaTeX for equations. Use numbered steps ("Step 1", "Step 2", ...), and begin with a summary (maximum 5 sentences) of what you understood my problem to be. Put any questions for me in a final section called "Questions for you", no more than 3, and keep the proposal itself free of unconfirmed additions.
+</output_format>
+
+<hr>
+<h2 id="Assistant-1"><a href="#Assistant-1" class="headerlink" title="Assistant (1)"></a>Assistant (1)</h2><p><strong>Summary of what I understood.</strong> Your note computes the UV anomalous threshold from the $\triangleright_1$ triple cut. You have already shown that the residue sum over $z$ gives coefficients that are $O(M^0)$ (line 201–212). What is missing is a calculation, not a heuristic, showing that the triple-cut integrand $\mathrm{Cut}_{\triangleright_1}$ is $O(M^2)$ once the fermion wavefunctions are explicit (line 243). Your professor’s point is that the “normalize by the largest mass” rule (line 219, 241) only makes sense for the couplings. The spinors $u(p_1)$, $\bar u(p_4)$, the cut numerators $\slashed\ell_i+m$ and the projector $\Pi^{(J)}(\ell)$ are kinematics and must be computed explicitly. The obstacle you name is that Dirac algebra on fully general couplings looks intractable.</p>
+<p>I re-derived several equations as I read. I checked lines 64, 68 and 110–112 symbolically in Mathematica: $\det Q_{\triangleright_1}=S_{\triangleright_1}$, both roots $s^\pm$ satisfy $S_{\triangleright_1}=0$, and $\alpha$, $\beta$, $r^2=S_{\triangleright_1}/(2\lambda_{\triangleright_1})$ solve the cut conditions. I checked lines 159–163, 201–204, 211 and 252 by hand. I say below which statements I could not verify.</p>
+<h3 id="Task-1-—-What-is-established-what-is-heuristic-what-is-missing"><a href="#Task-1-—-What-is-established-what-is-heuristic-what-is-missing" class="headerlink" title="Task 1 — What is established, what is heuristic, what is missing"></a>Task 1 — What is established, what is heuristic, what is missing</h3><p><strong>Established (I re-checked these):</strong></p>
+<ul>
+<li><strong>The cut solution and the triangle points (lines 62–68, 104–112).</strong> All verified.</li>
+<li><strong>The residue identity (lines 157–163).</strong> The sum of all residues of $\mathrm{Cut}/z$ vanishes. Combined with $d_{\triangleright_1}=\tfrac12(\mathrm{Res}_0-\mathrm{Res}_\infty)$ and $d_{\Box_i}=(c^1+c^2)/2$, this gives line 163. This combination is the same as the “circle average” in <code>large_M_argument_fermionic_v8.tex</code>. In v8 it was shown numerically to stay $O(M^2)$ even in the chiral model at $t=0$, where $d_\Box$ and $d_\triangleright$ are separately $O(M^4)$.</li>
+<li><strong>The effective momenta (lines 201–204).</strong> I re-derived these. Write $D_3=D_0+a/z+bz$ with $a=-r\,(2p_3\!\cdot\!Q)$ and $b=-r\,(2p_3\!\cdot\!\bar Q)$, and take a numerator linear in $\ell(z)$. Then$$\mathrm{Res}_{0}+\mathrm{Res}_{z^1_{\Box_1}} = \frac{N\big(\ell_\parallel + r(Q/z^2 + \bar Q z^1)\big)}{\kappa_{\Box_1}(z^1)}\,,$$where $z^2$ is the other root. Using $z^1z^2=a/b$, this becomes $\ell_\parallel+\frac{2r^2}{D_0+\kappa_{\Box_1}}p_{3\perp}$, which is your line 204. This works only when the numerator is linear in $\ell$ and has no other $z$-dependence, meaning partial fractions in $D_3$ have already been done.</li>
+<li><strong>The polynomial formulas (line 211).</strong> They agree with Eq. (Dk_average) and (fermion_poly_tri) of v8.</li>
+</ul>
+<p><strong>Heuristic only:</strong></p>
+<ul>
+<li><strong>Line 219–227.</strong> The claim that the residue sum is $M^2\times O(M^0)$ rests on “dimensionful couplings are set by the largest scale”. It is applied to the whole amplitudes, including spinors and cut numerators.</li>
+<li><strong>Line 241.</strong> “These invariants are normalized by the largest mass” is not yet a precise statement. I explain in Task 4 why it depends on the basis.</li>
+</ul>
+<p><strong>Missing:</strong></p>
+<ol>
+<li><strong>Coefficient size versus contribution size.</strong> The z-evaluation gives $O(M^0)$ <em>coefficients</em> of Dirac matrices. As v8 already warned, that is not an $O(M^0)$ <em>contribution</em>: in the UV region, $\bar u(p_4)\slashed p_2u(p_1)\simeq (s/2m)\,\bar u u$. The size of $\bar u(p_4)\,\Gamma\,u(p_1)$ has never been computed.</li>
+<li><strong>The heavy projector.</strong> $\Pi^{(J)}(\ell)$ is dimensionless (line 239), but its $\ell^\mu\ell^\nu/M^2$ pieces contract into $\ell\cdot p_j\sim M^2$. Whether this longitudinal piece enhances the result is not addressed.</li>
+<li><strong>The forward limit.</strong> $p_{3\perp}^2=O(M^{-4})$ at $t=0$. The prefactor $1/\kappa_{\Box_1}=\hat s/(s_3-s_2)$ diverges as $\Gamma\to0$. Uniformity in $t$ and $\Gamma$ is not shown.</li>
+<li><strong>The size of the pole residues.</strong> At $z^1_{\Box_2}\sim O(M^{-2})$ we have $\ell_\perp\sim r/z\sim M^2$, so individual residues are large. Only the residue sum (the effective momentum) is benign. Any counting must therefore be done <strong>after</strong> the residue sum, never on the raw integrand at the poles. This fits your earlier rule not to specialize $z$.</li>
+</ol>
+<p><strong>Why your professor’s suggestion is the right one.</strong> Look at the archived identity (line 252), which I verified by hand. The entries of $(\slashed\ell_2+m)(\slashed\ell_1+m)$ are $O(M)$, not the naive $O(M^2)$. The cancellation is purely kinematic: $\ell_1$ and $\ell_2$ are nearly collinear with $p_2$. A “largest mass” rule applied to such kinematic objects cannot see these cancellations. By contrast, couplings are scalar functions of fixed invariants, so a normalization statement about them is meaningful. Task 4 shows how to make that split exact.</p>
+<h3 id="Task-2-—-Inconsistencies-I-have-not-corrected-anything-please-tell-me-which-to-fix"><a href="#Task-2-—-Inconsistencies-I-have-not-corrected-anything-please-tell-me-which-to-fix" class="headerlink" title="Task 2 — Inconsistencies (I have not corrected anything; please tell me which to fix)"></a>Task 2 — Inconsistencies (I have not corrected anything; please tell me which to fix)</h3><ol>
+<li><p><strong>Lines 233, 237: missing slashes.</strong> $(\ell_2+m)_{\alpha_c\alpha_b}$, $(\ell_1+m)$, $(\ell_3+m)$ and $(p_3+p_4+m)^{\alpha_d\beta_d}$ are written as momenta. They must be Dirac matrices: $\slashed\ell+m$, or $\ell\cdot\sigma$ blocks in two-component form.</p>
+</li>
+<li><p><strong>Line 237, third term: reversed index order.</strong> It reads $V_3^{\alpha_c\alpha_d,(\mu)}(c')(\ldots)^{\alpha_d\beta_d}V_3^{\beta_d\alpha_4}(d')$, which starts at $\alpha_c$ and ends at $\alpha_4$. Every other term starts at $\alpha_4$, the $\bar u(p_4)$ side. Following the fermion flow, it should be $\bar u_{\alpha_4}V(d')\,(\slashed p_3+\slashed p_4+m)\,V^{(\mu)}(c')$ ending at $\alpha_c$. The index heights also mix: upper on $(p_3+p_4+m)^{\alpha_d\beta_d}$, lower on $(\ell_3+m)_{\alpha_d\beta_c}$ and $(\ell_2+m)_{\alpha_c\alpha_b}$.</p>
+</li>
+<li><p><strong>Line 237, second term (u-channel).</strong></p>
+<ul>
+<li>The labels $c$ and $d$ are reused. Here $V_3(c)$ is a fermion–fermion–boson vertex with the exchanged boson, and $U_3(d)$ couples $X$, $\phi(p_3)$ and that boson. In the fourth term, $c$ and $d$ are the $\psi\psi\phi$ and $X\psi\psi$ vertices.</li>
+<li>By fermion-number flow, the particle on $\ell+p_3$ is a <strong>boson</strong>, not the light fermion. No propagator numerator (spin) is written for it.</li>
+<li>Its mass is set to $m$, because the denominator is $M^2+s_3+m^2-s-\ell_3^2=D_U$. This is consistent with line 124 and with $\Box_2$, $\triangleleft_2$ in lines 29 and 44, but it is a choice that is never stated (Question 1).</li>
+</ul>
+</li>
+<li><p><strong>Line 239: the polarization sum.</strong></p>
+<ul>
+<li>“$\sum_{i=-0}^{2J+1}$” is a typo. There are $2J+1$ states, for example $i=1,\dots,2J+1$ or $\lambda=-J,\dots,J$.</li>
+<li>The fermion flow $p_1\to\ell_1\to\ell_2\to p_4$ forces $X$ to be a boson, so $J$ is an integer. This is not stated.</li>
+<li>$\epsilon$ is attached at $cd$ and $\epsilon^*$ at $a$. Since $X$ is created at $cd$ and absorbed at $a$, the usual assignment is the reverse. This is harmless for $\Pi$ but should be stated.</li>
+</ul>
+</li>
+<li><p><strong>Line 241 versus line 233: two- versus four-component notation.</strong></p>
+<ul>
+<li>“$\sigma_{\alpha\beta}$, $\bar\sigma_{\alpha\beta}$” is two-component (Weyl) notation with the wrong index types; it should be $\sigma^\mu_{\alpha\dot\alpha}$.</li>
+<li>Line 233 uses four-component objects: $\slashed\ell+m$ and a single index type $\alpha$.</li>
+</ul>
+</li>
+<li><p><strong>Line 241: mass dimensions are incomplete.</strong> Stripping the spinors (dimension $\tfrac12$ each), the dimensions are:</p>
+<ul>
+<li>$V_3(a)$, $V_3(b)$, $V_3(c)$: 0</li>
+<li>$U_3(d)$: 1</li>
+<li>$V_4(cd)$: $-1$</li>
+<li>$c_4$: $-1$</li>
+</ul>
+<p>Term by term, $V_4$ checks out. The total dimension of $\mathrm{Cut}$ is $1+(-1)+1+0+1+0=2$, which agrees with the $M^2$ target. But the contact term $c_4$ needs a normalization scale ($1/M$ or $1/m$), and the note does not specify it. Derivative structures in the dimensionless $V_3$’s need one too.</p>
+</li>
+<li><p><strong>Line 104.</strong> “The first two conditions fix $2\ell\cdot p_1=-M^2$ and $2\ell\cdot p_2=m^2-s$” is inaccurate. $2\ell\cdot p_1$ comes from conditions 1 and 2. $2\ell\cdot p_2$ comes from conditions 2 and 3, via $2\ell_1\cdot p_2=-s_2$. $\ell^2=M^2$ then fixes $r^2$.</p>
+</li>
+<li><p><strong>Line 82</strong> says the triangle points are “given below”, but they are given above, at line 68. <strong>Line 173</strong> has three issues:</p>
+<ul>
+<li>the limits run from $s^+$ to $s^-$, so the orientation and sign need a statement;</li>
+<li>$B_{2,UV\,anom}$ and the overall factor 2 are not defined anywhere (the Introduction is empty);</li>
+<li>you should confirm that the double-discontinuity contour runs in the same direction as in the paper.</li>
+</ul>
+</li>
+<li><p><strong>Lines 134, 137, 144: $\kappa_{\Box_i}$ is overloaded.</strong> It is both a function $\kappa_{\Box_i}(z)$ and a number $\kappa_{\Box_i}$. As functions, $\kappa_{\Box_2}=-\kappa_{\Box_1}$. The numbers in line 137 are not negatives of each other, because they are evaluated at different roots. Line 144 then defines the square roots as $\kappa(z^1)$ after line 136 already wrote $\kappa$ in terms of them.</p>
+</li>
+<li><p><strong>Line 208.</strong> The expansion $1/\kappa_{\Box_1}=\hat s/(s_3-s_2)$ holds only in the forward limit; at fixed $t\neq0$, $D_0$ contains $(\hat s-1)t/\hat s$. It also diverges as $\Gamma\to0$, so “does NOT enhance” holds at fixed $\Gamma$ only.</p>
+</li>
+<li><p><strong>Line 185</strong> lists the $z$-dependence as coming from $D_3$ and $\ell^{\alpha\beta}$ only. $\Pi^{(J)}(\ell(z))$ is introduced later (line 233) and also depends on $z$. It does reduce to the same two quantities (Step 2 below), but the note should say so.</p>
+</li>
+<li><p><strong>Minor items.</strong></p>
+<ul>
+<li>Typos at line 16 (“decomposistion”) and line 18 (“we labels”).</li>
+<li>Archived lines 285–302 write “$[\ell_1|=|\ell_1\rangle$”. This equality holds only for real momenta, and $\ell(z)$ is complex.</li>
+<li>Line 157 assumes simple, distinct roots, which fails where $\kappa_{\Box_i}=0$.</li>
+</ul>
+</li>
+</ol>
+<h3 id="Task-3-—-Plan-for-the-explicit-$O(M^2)$-calculation"><a href="#Task-3-—-Plan-for-the-explicit-$O(M^2)$-calculation" class="headerlink" title="Task 3 — Plan for the explicit $O(M^2)$ calculation"></a>Task 3 — Plan for the explicit $O(M^2)$ calculation</h3><p>Useful reformulation: dimensional analysis already makes $\mathrm{Cut}$ have mass dimension 2. Writing every momentum as $M\times(p/M)$ and every spinor as $\sqrt{M}\,\hat u$, the claim “$O(M^2)$” is equivalent to this: <strong>after all reductions, no inverse powers of small ratios appear.</strong> The small ratios are $m/M$, $\sqrt{|t|}/M$, $p_{3\perp}^2$, $(s_3-s_2)/M^2$, and so on. Every step below is designed to keep track of exactly these.</p>
+<p><strong>Step 1 — Reduce each vertex to a finite on-shell basis.</strong></p>
+<ul>
+<li><em>Goal:</em> separate each coupling into scalar coefficients times fixed covariant structures, with no assumption about the coupling’s form.</li>
+<li><em>Method:</em> use Lorentz covariance, the on-shell conditions, the equations of motion of whatever sits next to the vertex (spinors or cut projectors $P_i\equiv\slashed\ell_i+m$), and transversality and tracelessness of $\Pi$. Details are in Task 4.</li>
+<li><em>Expected result:</em><ul>
+<li>$V_3(b)\to b_S+b_P\gamma_5$, with constant $b_{S,P}$;</li>
+<li>$V_3(a)\to$ a short list built from $p_1^\nu$, $\gamma^\nu$ and $\gamma_5$;</li>
+<li>$V_4(cd)\to$ a short list built from $p_3^\mu$, $p_4^\mu$, $\gamma^\mu$, $\slashed p_3$ and $\gamma_5$, with coefficients that are functions of $s$ and $D_3$ only.</li>
+</ul>
+</li>
+<li><em>What could go wrong:</em> missed structures, such as $\epsilon$-tensor ones. Each list should be checked against little-group counting.</li>
+</ul>
+<p><strong>Step 2 — Contract the heavy indices with $\Pi^{(J)}$.</strong></p>
+<ul>
+<li><p><em>Goal:</em> show the spin-$J$ sum produces no hidden powers of $M$.</p>
+</li>
+<li><p><em>Method:</em> write $\Pi^{(J)}$ as a polynomial in $\mathcal P^{\mu\nu}=-g^{\mu\nu}+\ell^\mu\ell^\nu/M^2$. Contractions then give:</p>
+<ul>
+<li>$p_i\!\cdot\!\mathcal P\!\cdot p_j=-p_i\cdot p_j+(\ell\cdot p_i)(\ell\cdot p_j)/M^2$;</li>
+<li>$\gamma\!\cdot\!\mathcal P\!\cdot p_j=-\slashed p_j+\slashed\ell\,(\ell\cdot p_j)/M^2$;</li>
+<li>$\gamma\!\cdot\!\mathcal P\!\cdot\!\gamma$ terms.</li>
+</ul>
+<p>All the $\ell\cdot p_j$ that appear are fixed or linear in $D_3$: $2\ell\cdot p_1=-M^2$, $2\ell\cdot p_4=D_3-M^2$, $2\ell\cdot p_3=m^2-s-D_3$. For general $J$, contracting $\Pi^{(J)}$ with $J$ copies of vectors $a$ and $b$ gives a Legendre polynomial in $\cos\theta=\frac{a\cdot\mathcal P\cdot b}{\sqrt{(a\mathcal Pa)(b\mathcal Pb)}}$, times norms. This is standard because the transverse space of $\ell$ is three-dimensional, but please verify the normalization factor. Terms with $\gamma^\nu$ give derivatives of $P_J$.</p>
+</li>
+<li><p><em>Expected result:</em> every vector involved, normalized by $M$, has an $O(1)$ $\mathcal P$-norm. For example, $p_1\!\cdot\!\mathcal P\!\cdot p_1=M^2/4-m^2$, and $p_4$ is similar. So the contractions are $O(M^0)$ in normalized units. This is just the statement that, in the $X$ rest frame, all external momenta have components of order $M$.</p>
+</li>
+<li><p><em>What could go wrong:</em></p>
+<ul>
+<li>the longitudinal enhancement may survive when a structure is normalized by $m$ instead of $M$;</li>
+<li>$J$-dependent combinatorial factors are harmless but must be tracked.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Step 3 — Assemble the string and reduce it to linear in $\slashed\ell$.</strong></p>
+<ul>
+<li><em>Goal:</em> recover line 189 with explicit coefficient matrices $R,R',P,P',c_i,g_k$ written in terms of Step 1’s form factors.</li>
+<li><em>Method:</em> $\slashed\ell$ appears in $P_1$, $P_2$ and in up to two places from each $\mathcal P$. Remove pairs with $\slashed\ell\slashed\ell=M^2$ and $\slashed\ell\gamma^\rho=2\ell^\rho-\gamma^\rho\slashed\ell$. Then do partial fractions in $D_3$, so that each pole numerator is $D_3$-independent. This is needed for line 201.</li>
+<li><em>Expected result:</em> line 189, with every explicit $M^2$ and $s$ traceable to $\ell^2$, $\ell\cdot p_1$ or $\ell\cdot p_2$.</li>
+<li><em>What could go wrong:</em> bookkeeping only. I recommend doing it by computer (FeynCalc, or Package-X as you used before), keeping the form factors as symbols.</li>
+</ul>
+<p><strong>Step 4 — Take the residue sum.</strong></p>
+<ul>
+<li><em>Goal:</em> remove all $z$-dependence.</li>
+<li><em>Method:</em> use lines 201–204 for the pole terms and line 211 for the polynomial terms.</li>
+<li><em>Expected result:</em> $\Gamma_{\rm eff}$ built only from $\slashed p_1,\slashed p_2,\slashed p_{3\perp}$ (or $\slashed p_3$) and $\gamma_5$, with coefficients involving $D_0$, $r^2$, $p_{3\perp}^2$, $1/\kappa$ and $2r^2/(D_0+\kappa)$.</li>
+<li><em>What could go wrong:</em> do <strong>not</strong> evaluate anything at $z^1_{\Box_2}$ individually. Only the sum is benign (Task 1, missing item 4).</li>
+</ul>
+<p><strong>Step 5 — Reduce to the four invariant structures between the external spinors.</strong></p>
+<ul>
+<li><em>Goal:</em> express the result in a basis that has a definite size.</li>
+<li><em>Method:</em> use $\slashed p_1u=mu$, $\bar u\slashed p_4=m\bar u$ and $\slashed p_3=\slashed p_1+\slashed p_2-\slashed p_4$. Every string then reduces to$$\bar u(p_4)\,\Gamma_a\,u(p_1)\,,\qquad \Gamma_a\in\{1,\ \tilde{\slashed p}_2,\ \gamma_5,\ \tilde{\slashed p}_2\gamma_5\}\,.$$This matches $2\times2=4$ helicity amplitudes for fermion + scalar → fermion + scalar. It reduces to v8’s $(S,\tilde V)$ if parity holds. Here $\tilde{\slashed p}_2=\slashed p_2-P/m$, as in v8 Eq. (S_Vtilde). This Gordon-subtracted combination avoids a fake $O(M^2)$ that cancels.</li>
+<li><em>Expected result:</em> $\sum_{\rm residues}\mathrm{Cut}/z=\sum_a F_a\,\bar u\Gamma_au$, with explicit form factors $F_a$.</li>
+<li><em>What could go wrong:</em> $\epsilon$-tensor strings ($\epsilon(p_1,p_2,p_4,\gamma)\gamma_5$ and similar). They should reduce to the same basis through the Chisholm identity, but this should be checked.</li>
+</ul>
+<p><strong>Step 6 — Measure size in a Lorentz-invariant way.</strong></p>
+<ul>
+<li><em>Goal:</em> answer archived line 305 (“Is it a Lorentz invariant way?”) and turn “$O(M^2)$” into an invariant statement.</li>
+<li><em>Method:</em> use the spin-summed Gram matrix$$G_{ab}=\sum_{\rm spins}(\bar u\Gamma_au)(\bar u\Gamma_bu)^*=\mathrm{Tr}\big[(\slashed p_4+m)\Gamma_a(\slashed p_1+m)\gamma^0\Gamma_b^\dagger\gamma^0\big]\,.$$Then $\sum|\mathrm{Cut}|^2=F^\dagger GF$. The largest little-group element lies between $\tfrac12\sqrt{F^\dagger GF}$ and $\sqrt{F^\dagger GF}$, so “$O(M^2)$” is equivalent to $F^\dagger GF=O(M^4)$. This uses true complex conjugation, so complex $p_{2,3}$ (unstable states) cause no trouble; $p_1$ and $p_4$ stay real.</li>
+<li><em>Expected result:</em> $G$ needs to be computed once. Then the scaling of each $F_a$ settles the claim. The v8 numerics suggest the outcome is $O(M^2)$, but I have not computed $G$.</li>
+<li><em>What could go wrong:</em> if $G$ is far from diagonal, large $F_a$ could cancel. That signals a bad basis; switch to one that diagonalizes $G$ at leading order.</li>
+</ul>
+<p><strong>Step 7 — Treat the forward limit separately.</strong></p>
+<ul>
+<li><em>Goal:</em> uniformity in $t$ and $\Gamma$.</li>
+<li><em>Method:</em> redo Steps 4–6 directly at $t=0$, because the large-$M$ and $t\to0$ limits do not commute (v8 Eq. p3perp_two_scales).</li>
+<li><em>Expected result:</em> the combination stays $O(M^2)$, as the v8 chiral model showed numerically.</li>
+<li><em>What could go wrong:</em><ul>
+<li>at $t=0$, $p_{3\perp}^2=O(M^{-4})$ in invariant norm, but its components in the complex transverse plane need not all be small, since $p_{3\perp}^2=c\bar c$;</li>
+<li>$1/\kappa_{\Box_1}\propto1/\Gamma$ also needs a separate check.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Step 8 — Cross-checks.</strong></p>
+<ul>
+<li><em>Goal:</em> make sure the general bookkeeping is correct.</li>
+<li><em>Method:</em> run the pipeline on the v8 models (scalar $X$, vector $X$, chiral $\phi$) and reproduce Tables 1–2. Then add a heavy vector with an axial coupling $\gamma^\mu\gamma_5$, whose longitudinal mode gives $\ell_\mu\gamma^\mu\gamma_5\to2m\gamma_5$, and a $J=2$ case.</li>
+<li><em>Expected result:</em> $\mathrm{Cut}/M^2$ tends to a constant.</li>
+<li><em>What could go wrong:</em> a model where it does not would be either a counterexample or a sign of a normalization choice (Task 4).</li>
+</ul>
+<h3 id="Task-4-—-Organizing-the-reduction-with-fully-general-couplings"><a href="#Task-4-—-Organizing-the-reduction-with-fully-general-couplings" class="headerlink" title="Task 4 — Organizing the reduction with fully general couplings"></a>Task 4 — Organizing the reduction with fully general couplings</h3><p><strong>Main point:</strong> you never need Dirac algebra on a general coupling. Once a vertex is placed next to on-shell objects (projectors $P_i$, spinors, a transverse polarization), it lies in a finite-dimensional space. The general coupling then just becomes arbitrary scalar coefficients. The Dirac algebra acts only on the fixed basis elements, and that is a finite, one-time calculation.</p>
+<p><strong>Vertex $b$ (IR) — fully general, no assumption.</strong> Only $\ell_1$ and $\ell_2$ are independent there. So $V_3(b)$ lies in the span of $\{1,\slashed\ell_1,\slashed\ell_2,\slashed\ell_2\slashed\ell_1\}\otimes\{1,\gamma_5\}$; $\sigma^{\mu\nu}\ell_{1\mu}\ell_{2\nu}\propto[\slashed\ell_1,\slashed\ell_2]$ is included. Placed between the projectors, we use$$P_2\slashed\ell_2=mP_2\,,\qquad \slashed\ell_1P_1=mP_1\,,\qquad P_2\slashed\ell_1\gamma_5P_1=-m\,P_2\gamma_5P_1$$and similar identities (derived by hand). Every element collapses to$$P_2\,V_3(b)\,P_1=P_2\,(b_S+b_P\gamma_5)\,P_1\,,$$where $b_{S,P}$ depend only on $m$ and $s_2$, because the invariants are fixed (line 258). So the IR vertex carries <strong>no</strong> $z$-dependence and no $M$ for fermions too. The component growth seen in the archived section comes entirely from the kinematic $P_1,P_2$. Two structures is also the right count: $\langle\ell_1\ell_2\rangle$ and $[\ell_1\ell_2]$ in massive spinor-helicity.</p>
+<p><strong>Vertex $a$ (UV).</strong> To the left sits $P_1$, which turns $\slashed\ell_1$ into $m$. To the right sits $u(p_1)$, which turns $\slashed p_1$ into $m$. And $\slashed\ell=\slashed\ell_1-\slashed p_1$. The Dirac part therefore reduces to $\{1,\gamma_5\}$. Free indices can carry only $p_1^\nu$ or $\gamma^\nu$: $\ell_1^\nu=\ell^\nu+p_1^\nu$, and $\ell^\nu$ drops by transversality; symmetric $\gamma^{\nu_1}\gamma^{\nu_2}$ products drop by tracelessness. The basis is$$\{p_1^{\nu_1}\cdots p_1^{\nu_J},\ \gamma^{\nu_1}p_1^{\nu_2}\cdots p_1^{\nu_J}\}\otimes\{1,\gamma_5\}\,.$$That is 4 structures for $J\ge1$ and 2 for $J=0$. Please confirm this count against massive spinor-helicity, and confirm that $\epsilon$-tensor structures are not independent. The structures do not depend on $z$.</p>
+<p><strong>Vertex $cd$ (UV four-point).</strong> To the left sits $\bar u(p_4)$; to the right, $P_2$. The Dirac basis is $\{1,\slashed p_3\}\otimes\{1,\gamma_5\}$. The index carriers are $p_3^\mu$, $p_4^\mu$ and $\gamma^\mu$, since $\ell_2^\mu\simeq p_3^\mu+p_4^\mu$ by transversality. <strong>The structures do not depend on $z$.</strong> All $z$-dependence sits in the scalar coefficients $f_k(s,D_3)$, which are rational in $D_3$ with poles at $D_3=0$ and $D_U=0$. This rational form is your own tree-level statement in lines 189 and 191.</p>
+<p><strong>Result of the organization.</strong> All $z$-dependence of $\mathrm{Cut}$ is in exactly three places: scalar functions $f_k(D_3(z))$; $P_1$ and $P_2$; and $\Pi^{(J)}(\ell(z))$. Steps 2–5 then close for general couplings. So the reduction itself needs <strong>no</strong> assumption. What does need one is the <em>size</em> of the scalar coefficients, because without some bound on them nothing can be said about $M$-scaling.</p>
+<p><strong>Proposed assumption (A*) — needs your and your professor’s approval.</strong><br><em>At each vertex, expand the spinor-stripped vertex in the on-shell basis of Step 1. Build that basis from the momenta at the vertex divided by the largest mass at the vertex, together with $\gamma^\mu$, $\gamma_5$ and $\epsilon$. Then the coefficient of each basis element is (largest mass)$^{d}$ times an $O(M^0)$ function of normalized invariants, where $d$ is fixed by dimensional analysis.</em></p>
+<ul>
+<li><strong>What it is:</strong> a sharpened form of your line 241, applied only to couplings, which is your professor’s suggestion. It is not new physics.</li>
+<li><strong>What generality it loses:</strong> couplings whose natural coefficients are anomalously large, such as the $m$-normalized derivative coupling in v8, which gives an $M^2/m^2$ enhancement.</li>
+<li><strong>Why it is needed:</strong> the statement depends on the basis. The Gordon identity trades $\gamma^\nu$ for $(p_1+\ell_1)^\nu/(2m)$ plus $\sigma^{\nu\rho}\ell_\rho/(2m)$, a change of basis with $M/m$-size coefficients. “Natural in one basis” can therefore mean “enhanced in another”. The basis has to be fixed (Question 2).</li>
+<li><strong>Would the result hold without it?</strong> No. The v8 derivative-coupling example is a counterexample, so some version of (A*) is necessary, not just convenient. It is the weakest form I can see: it constrains only the scalar coefficients, and leaves their functional form, $J$, parity and chirality fully general.</li>
+</ul>
+<p><strong>Where I am unsure:</strong></p>
+<ul>
+<li>the exact structure counts at vertices $a$ and $cd$;</li>
+<li>the normalization of the Legendre formula in Step 2;</li>
+<li>whether $\epsilon$-strings reduce cleanly;</li>
+<li>the scaling of $G$ in Step 6.</li>
+</ul>
+<p>I have not computed any of these. They should be checked symbolically before being written as results.</p>
+<h3 id="Questions-for-you"><a href="#Questions-for-you" class="headerlink" title="Questions for you"></a>Questions for you</h3><ol>
+<li><strong>The u-channel exchanged particle.</strong> The line $\ell+p_3$ in $\Box_2$ and $\triangleleft_2$ carries a boson, by fermion number. What are its spin and mass? Lines 124 and 237 currently set the mass to $m$ and give it no spin structure.</li>
+<li><strong>Which basis for (A*)?</strong> Should the normalization statement be made in the on-shell basis of Task 4 (with $\gamma^\nu$ and $p_1^\nu/M$ as basis elements, so a magnetic-type term counts as “unnatural”)? Or does your professor mean it at the Lagrangian level, with operators normalized by the largest mass? These differ by Gordon-type $M/m$ factors.</li>
+<li><strong>Notation fixes.</strong> May I correct the items in Task 2? Specifically: the slashes, the index order in the third term of line 237, the range of the $\Pi^{(J)}$ sum, and the $\kappa$ notation. If yes, should the note use four-component Dirac notation throughout, or two-component $\sigma/\bar\sigma$ blocks?</li>
+</ol>
+<hr>
+<h2 id="User-2"><a href="#User-2" class="headerlink" title="User (2)"></a>User (2)</h2><p>I have updated the fixed note based on your suggestion. Now, we can move on the task 3. We have already do step 4 in the note. And I think once, we reach step 5 we can already claim that the triple-cut integrand is O(M^2) in this form bar u(p4) Gamma_a u(p1) since u(p4) slashed p2 u(p1) is the s-channel spinor product and is of order M^2 because s &#x3D; O(M^2) and iff the coefficients of Gamma_a are O(M^0). Then we do not have to do step 6 and 7. Analyze my thoughts step by step carefully and provide your proposal. &#x2F;learn &#x2F;superpowers:writing-plans</p>
+<hr>
+<h2 id="Assistant-2"><a href="#Assistant-2" class="headerlink" title="Assistant (2)"></a>Assistant (2)</h2><p>Your plan can be shortened, but only partly as you propose. Step 7 can go. Step 6 shrinks to a cheap one-time check, but it cannot be dropped. And “iff” becomes “if”, and only with the right basis and the right target for each coefficient.</p>
+<h3 id="Your-reasoning-step-by-step"><a href="#Your-reasoning-step-by-step" class="headerlink" title="Your reasoning, step by step"></a>Your reasoning, step by step</h3><p><strong>Claim A: $\bar u(p_4)\slashed p_2u(p_1)=O(M^2)$.</strong> Correct. At $t=0$, for the helicity-conserving element, $\bar u\gamma^\mu u\simeq2p_1^\mu$. So $\bar u\slashed p_2u\simeq2p_1\cdot p_2=s-m^2-s_2\sim M^2$ (with $\bar uu=2m$).</p>
+<p><strong>Claim B: the “if” direction holds, but the target is not “$O(M^0)$” for every coefficient.</strong> There are four structures, $\{1,\slashed p_2,\gamma_5,\slashed p_2\gamma_5\}$, and they have different sizes and dimensions:</p>
+<ul>
+<li>$\bar uu\simeq2m$ is $O(M^0)$, so the coefficient of $1$ may be as large as $O(M^2)$.</li>
+<li>The coefficient of $\slashed p_2$ must be $O(M^0)$.</li>
+<li>The sizes of $\bar u\gamma_5u$ and $\bar u\slashed p_2\gamma_5u$ at $t=0$ are not known yet. I would rather measure them than guess.</li>
+</ul>
+<p>So the sufficient condition is $F_a=O(M^{2-n_a})$, where $M^{n_a}$ is the size of structure $a$. With that, the triangle inequality gives $|\mathrm{Cut}|\le\sum_a|F_a||\mathcal S_a|=O(M^2)$. Cancellations can only make the result smaller.</p>
+<p><strong>Claim B: the “only if” direction is false in your basis.</strong> The structures $1$ and $\slashed p_2$ are nearly parallel. By the Gordon identity, $\bar u\slashed p_2u=(P/m)\,S+\tilde V$, and v8 found $\tilde V=O(s_2-s_3)=O(M^0)$ at $t=0$. Here is an example:$$\Gamma=M^2\big(\slashed p_2-P/m\big)\ \Rightarrow\ \bar u\Gamma u=M^2\tilde V=O(M^2),$$yet its $\slashed p_2$ coefficient is $M^2$, which fails your test. This is not hypothetical: v8 found that the $\slashed p_1$ coefficient is $O(M^2)$ at $t=0$ and is absorbed exactly this way. Reducing $\Gamma_{\rm eff}$ also produces $2P\sim M^2$ factors, for example from $\slashed p_1\slashed p_2=2P-\slashed p_2\slashed p_1$. So in the naive basis your test can report an enhancement that is not real.</p>
+<p>The fix is to use the Gordon-subtracted basis $\{S,\tilde V,\dots\}$ from the start.</p>
+<p><strong>Claim C: Step 6 can be skipped.</strong> Mostly. The full Gram-matrix analysis is unnecessary if the bound passes. Two cheap things remain:</p>
+<ol>
+<li>measure the four sizes $n_a$, which matters especially for the $\gamma_5$ structures;</li>
+<li>check once, numerically, that the Gordon basis is not near-degenerate.</li>
+</ol>
+<p>The second check is what turns “if” into a real “iff”. Without it, a failed test is inconclusive.</p>
+<p><strong>Claim D: Step 7 can be dropped.</strong> Agreed. Line 176 now fixes $t=0$ and $\Gamma\neq0$ from the start. The residue-sum form (line 206) has no $1/p_{3\perp}^2$, so the non-commuting limits from v8 never appear. Two things to keep:</p>
+<ul>
+<li>Reduce $\slashed p_{3\perp}=\slashed p_3-a_1\slashed p_1-a_2\slashed p_2$ exactly before counting. Its invariant norm is $O(M^{-4})$, but its components need not all be small.</li>
+<li>State that $1/\kappa_{\Box_1}=\hat s/(s_3-s_2)$ needs $\Gamma\neq0$.</li>
+</ul>
+<p><strong>One gap.</strong> “If the coefficients are $O(M^0)$” is the claim itself, not something Step 4 has shown. Step 4 established that the $z$-evaluation brings in only $O(M^0)$ quantities ($D_0$, $r^2$, $p_{3\perp}^2$). The coefficients $R,R',P,P',c_i,g_k$ still contain $\ell^2=M^2$, $\ell\cdot p_{1,2}\sim M^2$, $U_3\sim M$ and $\Pi^{(J)}$, and none of these is counted yet. That counting is Steps 1–3, plus assumption A*.</p>
+<h3 id="Proposal"><a href="#Proposal" class="headerlink" title="Proposal"></a>Proposal</h3><p>The plan is now five tasks:</p>
+<ol>
+<li>Vertex reduction and $\Pi$ contraction, with every power of $M$ labelled by where it comes from (Steps 1–3).</li>
+<li>The residue sum, as you already have it in the note.</li>
+<li>Reduction to the Gordon basis.</li>
+<li>A one-time size table of the four structures, plus a basis-degeneracy check (this replaces Step 6).</li>
+<li>Counting $F_a=O(M^{2-n_a})$ and cross-checking against the v8 models plus a heavy axial vector.</li>
+</ol>
+<p>Each task has its own checks, and the five likeliest ways the argument fails are listed at the top of the plan. I saved it to the project as <code>claude/step5_explicit_M2_plan.md</code>.</p>
+<h3 id="One-question-before-you-start"><a href="#One-question-before-you-start" class="headerlink" title="One question before you start"></a>One question before you start</h3><p>Assumption A* has to be stated in a fixed vertex basis, because the Gordon identity moves factors of $M/m$ between $\gamma^\mu$ and $(p+p')^\mu/2m$. At the heavy vertex $a$, which do you and your professor consider the “natural” coupling: $\gamma^\nu$ (so a magnetic-type $\sigma^{\nu\rho}\ell_\rho/M$ term also counts as natural), or the scalar-current form $(p_1+\ell_1)^\nu/M$? Your answer decides what Task 5 can claim.</p>
+<hr>
+<h2 id="User-3"><a href="#User-3" class="headerlink" title="User (3)"></a>User (3)</h2><p>Before we start analyzsis, I do NOT quite understand your question. Can we view both couplings as natrual? Explain why we can or why we cannot step by step carefully. Moreover, one thing I want to ask about your task is the projector of the heavy state. You write the contraction will be checked for J &#x3D; 0, 1, 2. Is this check just a consistent check of your argument? or you will use the result in the derivation?</p>
+<hr>
+<h2 id="Assistant-3"><a href="#Assistant-3" class="headerlink" title="Assistant (3)"></a>Assistant (3)</h2><p><strong>Short answers:</strong> Yes, $\gamma^\nu$ and $(p_1+\ell_1)^\nu/M$ can both be natural at the same time. What cannot be done is to call “natural in one basis” and “natural in another basis” the same assumption. And the $J=0,1,2$ contractions are only a check: the derivation needs an argument that works for any $J$.</p>
+<h3 id="Part-1-Can-both-couplings-be-natural"><a href="#Part-1-Can-both-couplings-be-natural" class="headerlink" title="Part 1: Can both couplings be natural?"></a>Part 1: Can both couplings be natural?</h3><p><strong>Step 1. What “natural” means.</strong> It is a statement about the coefficients when a vertex is expanded in a set of structures. Take vertex $a$ with a heavy vector, $J=1$. One choice of structures is$$V_3^\nu(a)=g_V\,\gamma^\nu+g_S\,\frac{(p_1+\ell_1)^\nu}{M}+\dots$$“Natural” then means the coefficients ($g_V$, $g_S$, …) are $O(M^0)$. A statement about coefficients only makes sense once the basis is fixed.</p>
+<p><strong>Step 2. On shell, the structures are not independent.</strong> Between the on-shell spinors at vertex $a$ (both fermions have mass $m$), the Gordon identity holds:$$\bar u(\ell_1)\gamma^\nu u(p_1)=\frac{1}{2m}\,\bar u(\ell_1)\Big[(p_1+\ell_1)^\nu+i\sigma^{\nu\rho}\ell_\rho\Big]u(p_1)\,.$$So the three structures $\gamma^\nu$, $(p_1+\ell_1)^\nu/M$ and $i\sigma^{\nu\rho}\ell_\rho/M$ satisfy one linear relation:$$\gamma^\nu=\frac{M}{2m}\left[\frac{(p_1+\ell_1)^\nu}{M}+\frac{i\sigma^{\nu\rho}\ell_\rho}{M}\right].$$Any two of them form a basis. In these two bases the same vertex has different coefficients.</p>
+<p><strong>Step 3. Compare two bases.</strong></p>
+<ul>
+<li>$B_1=\{\gamma^\nu,\ (p_1+\ell_1)^\nu/M\}$</li>
+<li>$B_2=\{(p_1+\ell_1)^\nu/M,\ i\sigma^{\nu\rho}\ell_\rho/M\}$</li>
+</ul>
+<p>The matrix that converts $B_1$ coefficients into $B_2$ coefficients has entries of size $M/2m$. The reverse conversion has entries of size $2m/M$, which is small.</p>
+<p><strong>Step 4. Test two examples.</strong></p>
+<ul>
+<li><strong>Pure gauge-type coupling, $g_V\gamma^\nu$ with $g_V=O(1)$.</strong> In $B_1$ it is natural. In $B_2$ both coefficients are $g_V M/2m$, so it looks enhanced.</li>
+<li><strong>Pure magnetic coupling, $g_T\,i\sigma^{\nu\rho}\ell_\rho/M$ with $g_T=O(1)$.</strong> In $B_2$ it is natural. In $B_1$ its coefficients are $(2m/M)g_T$ and $-g_T$, both $O(1)$ or smaller, so it is natural too.</li>
+</ul>
+<p>So the set of couplings that are natural in $B_2$ sits strictly inside the set that is natural in $B_1$.</p>
+<p><strong>Step 5. Conclusion.</strong> In $B_1$, all three are natural at once: $\gamma^\nu$, $(p_1+\ell_1)^\nu/M$, and the magnetic term. The two definitions are not equivalent, though, so the assumption has to pick one.</p>
+<p>$B_1$ is the better choice, for two reasons. It is the weaker assumption, because it covers more couplings. And it treats the renormalizable gauge coupling $X_\mu\bar\psi\gamma^\mu\psi$ as natural, as it should be. Your v8 vector model is exactly this case, and it came out $O(M^2)$.</p>
+<p>The price of the weaker assumption is that the theorem must hold for every coupling in the $B_1$ set. One more point: the “$m$-normalized” derivative coupling from v8, $(p_1+\ell_1)^\nu/m$, is unnatural in $B_1$, because its coefficient is $M/m$. This matches what you already found there.</p>
+<p><strong>General rule.</strong> Use bases built from $\gamma$-matrices, $\gamma_5$, and momenta divided by the largest mass at the vertex. Never use bases reached through an identity with a $1/m$ in it, such as Gordon. So my earlier question reduces to: do you and your professor accept defining “natural” in this $\gamma$-matrix basis?</p>
+<h3 id="Part-2-The-projector-—-check-or-derivation"><a href="#Part-2-The-projector-—-check-or-derivation" class="headerlink" title="Part 2: The projector — check or derivation?"></a>Part 2: The projector — check or derivation?</h3><p><strong>It is a check.</strong> The derivation must hold for any integer $J$, because $\rho_X$ sums over spins. It needs only two facts that are true for all $J$:</p>
+<ol>
+<li><p><strong>$\Pi^{(J)}$ is built from $\mathcal P^{\mu\nu}$ with pure-number coefficients.</strong> $\Pi^{(J)}$ is a finite sum of symmetrized products of $\mathcal P^{\mu\nu}=-g^{\mu\nu}+\ell^\mu\ell^\nu/M^2$. The coefficients depend on $J$ but not on $M$; this is the Behrends–Fronsdal projector. For example:</p>
+<ul>
+<li>$\Pi^{(0)}=1$</li>
+<li>$\Pi^{(1)}=\mathcal P_{\mu\nu}$</li>
+<li>$\Pi^{(2)}=\tfrac12(\mathcal P_{\mu_1\nu_1}\mathcal P_{\mu_2\nu_2}+\mathcal P_{\mu_1\nu_2}\mathcal P_{\mu_2\nu_1})-\tfrac13\mathcal P_{\mu_1\mu_2}\mathcal P_{\nu_1\nu_2}$</li>
+</ul>
+</li>
+<li><p><strong>Every single contraction is $O(1)$ in normalized units.</strong> Each one has the form $a\cdot\mathcal P\cdot b$ with $a$, $b$ among $p_1/M$, $p_3/M$, $p_4/M$. All the $\ell\cdot p_j$ that appear are $O(M^2)$ (line 185), so each contraction is $O(1)$. For example, $p_1\cdot\mathcal P\cdot p_1=M^2/4-m^2$.</p>
+<p>Physically: every momentum at vertex $a$ and at vertex $cd$ is $O(M)$, so the heavy state is never strongly boosted. Its longitudinal mode therefore gets no $E/M$ enhancement.</p>
+<p>Contractions involving $\gamma$ produce matrices such as $-\slashed b+\slashed\ell\,(\ell\cdot b)/M^2$. These go into $\Gamma$, and Steps 3–5 measure their size.</p>
+</li>
+</ol>
+<p>Together, for each fixed $J$ the projector adds no power of $M$. The $J$-dependent combinatorial factors do not depend on $M$. Whether the sum over $J$ in $\rho_X$ converges is a separate question, not a large-$M$ one.</p>
+<p><strong>The $J=0,1,2$ computations do two things.</strong></p>
+<ul>
+<li>They test facts 1 and 2 explicitly; $J=2$ is the first case with a trace term.</li>
+<li>They give explicit formulas, which you can use directly if the paper only needs low spins.</li>
+</ul>
+<p>The Legendre-polynomial formula I mentioned before is not needed for the bound. I was also not sure of its normalization, so it is better left out of the derivation.</p>
+<p>The plan in the project currently lists “contract for $J=0,1,2$” as if it were the derivation. I’d split it into “general-$J$ argument (facts 1–2)” and “explicit check for $J=0,1,2$”. Shall I make that change, together with writing assumption A* in the $\gamma$-matrix basis $B_1$?</p>
+<hr>
+<h2 id="User-4"><a href="#User-4" class="headerlink" title="User (4)"></a>User (4)</h2><p>I see your point, and I would like to follow your suggestion to pick gamma-matrix basis where our assumption of power counting holds. And yes, you should note that contract for J &#x3D; 0, 1, 2 as a check with more focus on general-J argument.</p>
+<hr>
+<h2 id="Assistant-4"><a href="#Assistant-4" class="headerlink" title="Assistant (4)"></a>Assistant (4)</h2><p>I’ve updated the plan in the project (<code>claude/step5_explicit_M2_plan.md</code>) with three changes.</p>
+<ol>
+<li><p><strong>The power-counting assumption is now written in the γ-matrix basis.</strong> It is listed as adopted under Global Constraints. At each vertex, the vertex is written in a basis made of $\gamma^\mu$, $\gamma_5$, $\sigma^{\mu\nu}$, and the vertex momenta divided by the largest mass at that vertex. The basis must never come from an identity with a $1/m$ in it, such as the Gordon identity. With this choice, $\gamma^\nu$, $(p_1+\ell_1)^\nu/M$ and the magnetic term $i\sigma^{\nu\rho}\ell_\rho/M$ all count as natural. The gauge coupling $X_\mu\bar\psi\gamma^\mu\psi$ is included, and the $m$-normalized $(p_1+\ell_1)^\nu/m$ is excluded.</p>
+</li>
+<li><p><strong>Task 1 now builds the vertex bases in that γ-matrix basis.</strong></p>
+</li>
+<li><p><strong>The projector step is split in two.</strong></p>
+<ul>
+<li>The derivation is a general-$J$ argument resting on two facts. First, $\Pi^{(J)}$ is built from $\mathcal P^{\mu\nu}$ with coefficients that are pure numbers, independent of $M$. Second, every contraction $a\cdot\mathcal P\cdot b$ of momenta divided by $M$ is $O(1)$. Together these show that $\Pi^{(J)}$ adds no power of $M$ at any fixed $J$.</li>
+<li>The explicit $J=0,1,2$ contractions are now marked as a check only. $J=2$ is the first case with a trace term.</li>
+<li>Whether the sum over $J$ in $\rho_X$ converges is listed as out of scope, since it is not a large-$M$ question.</li>
+</ul>
+</li>
+</ol>
+<p>Someone had already edited Review Focus item 5 in the project copy, and that version was more precise than mine. It says naturalness is the same in any basis that contains $\gamma^\nu$, but not in the Gordon-rotated basis $\{(p_1+\ell_1)^\nu/M,\ i\sigma^{\nu\rho}\ell_\rho/M\}$. I kept it as written.</p>
+<p>A good place to start is Task 1’s first item, the vertex-$b$ reduction to $b_S+b_P\gamma_5$. It is short, fully general, and a symbolic check of it validates the method that every other vertex will use.</p>
+
+        
+  </div>
+</article>
+
+            </div>
+            <aside id="sidebar">
+  
+    <section class="widget">
+      <h2 class="widget-title">Categories</h2>
+      <ul class="category-list"><li class="category-list-item"><a class="category-list-link" href="/categories/life/">life</a><span class="category-list-count">1</span></li><li class="category-list-item"><a class="category-list-link" href="/categories/projects/">projects</a><span class="category-list-count">7</span></li><li class="category-list-item"><a class="category-list-link" href="/categories/research/">research</a><span class="category-list-count">6</span></li></ul>
+    </section>
+  
+  
+    <section class="widget">
+      <h2 class="widget-title">Archives</h2>
+      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/11/">November 2026</a><span class="archive-list-count">2</span></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/10/">October 2026</a><span class="archive-list-count">5</span></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2025/12/">December 2025</a><span class="archive-list-count">4</span></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2025/07/">July 2025</a><span class="archive-list-count">3</span></li></ul>
+    </section>
+  
+  
+    <section class="widget">
+      <h2 class="widget-title">Tags</h2>
+      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/tags/EFT/" rel="tag">EFT</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/astrophysics/" rel="tag">astrophysics</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/black-holes/" rel="tag">black holes</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/bootstrap/" rel="tag">bootstrap</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/course/" rel="tag">course</a><span class="tag-list-count">5</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/database/" rel="tag">database</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/integrable-systems/" rel="tag">integrable-systems</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/internship/" rel="tag">internship</a><span class="tag-list-count">2</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/life-recording/" rel="tag">life_recording</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/notes/" rel="tag">notes</a><span class="tag-list-count">2</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/quantum-fundamental/" rel="tag">quantum fundamental</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/quantum-gravity/" rel="tag">quantum gravity</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/quantum-information/" rel="tag">quantum information</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/reading/" rel="tag">reading</a><span class="tag-list-count">2</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/research/" rel="tag">research</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/thermodynamics/" rel="tag">thermodynamics</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/writing/" rel="tag">writing</a><span class="tag-list-count">1</span></li></ul>
+    </section>
+  
+  
+    <section class="widget">
+      <h2 class="widget-title">Subscribe</h2>
+      <ul>
+        <li><a href="/atom.xml"><i class="fa-solid fa-rss"></i> RSS feed</a></li>
+      </ul>
+    </section>
+  
+</aside>
+
+          </div>
+        
+        
+        <footer id="footer">
+  <div class="footer-left">
+    Copyright &copy;
+    
+    
+    2025-2026
+    Ting-Kai Hsu
+    <span class="footer-theme">&middot; Theme: <a href="https://github.com/probberechts/hexo-theme-cactus" target="_blank" rel="noopener">Cactus</a> by Pieter Robberechts</span>
+  </div>
+  <div class="footer-right">
+    <nav>
+      <ul>
+        <!--
+       --><li><a href="/">Home</a></li><!--
+     --><!--
+       --><li><a href="/about/">About</a></li><!--
+     --><!--
+       --><li><a href="/archives/">Writing</a></li><!--
+     --><!--
+       --><li><a href="/categories/projects/">Projects</a></li><!--
+     --><!--
+       --><li><a href="/reading/">Reading</a></li><!--
+     -->
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+    </div>
+    <!-- styles -->
+
+
+
+  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'"/>
+
+
+    <!-- jquery -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" crossorigin="anonymous"></script>
+
+
+
+
+<!-- clipboard -->
+
+
+<script src="/js/main.js"></script>
+
+<!-- search -->
+
+<!-- Baidu Analytics -->
+
+<!-- Cloudflare Analytics -->
+
+<!-- Disqus Comments -->
+
+<!-- utterances Comments -->
+
+</body>
+</html>
