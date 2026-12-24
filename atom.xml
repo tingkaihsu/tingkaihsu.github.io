@@ -5,10 +5,680 @@
   <link href="https://tingkaihsu.github.io/atom.xml" rel="self"/>
   <link href="https://tingkaihsu.github.io/"/>
   <id>https://tingkaihsu.github.io/</id>
-  <updated>2026-11-09T03:56:16.000Z</updated>
+  <updated>2026-12-24T01:30:24.037Z</updated>
   <author>
     <name>Ting-Kai Hsu</name>
   </author>
+  <entry>
+    <title>小遊戲的想法</title>
+    <link href="https://tingkaihsu.github.io/2026/12/23/%E5%B0%8F%E9%81%8A%E6%88%B2%E7%9A%84%E6%83%B3%E6%B3%95/"/>
+    <id>https://tingkaihsu.github.io/2026/12/23/%E5%B0%8F%E9%81%8A%E6%88%B2%E7%9A%84%E6%83%B3%E6%B3%95/</id>
+    <published>2026-12-24T01:30:24.037Z</published>
+    <updated>2026-12-24T01:30:24.037Z</updated>
+    <summary type="html"><![CDATA[<p>這是一些我想要透過vibe coding做出來的遊戲</p>]]></summary>
+    <content type="html"><![CDATA[<p>這是一些我想要透過vibe coding做出來的遊戲</p>
+<ol>
+<li>Deer Simulator, Moose Simulator, 長頸鹿 Simulator</li>
+<li>奈良鹿馬拉松<ol>
+<li>跑累了可以去偷吃補給 但要小心 有些可以吃有些不行</li>
+<li>會有人類來阻止其參加馬拉松</li>
+<li>跟人類比賽 有其他鹿在幫忙加油</li>
+<li>2D俯視圖為主</li>
+</ol>
+</li>
+</ol>
+]]></content>
+    <category term="life"/>
+    <category term="life_recording"/>
+  </entry>
+  <entry>
+    <title>Spin Analyticity in Conformal Theories</title>
+    <link href="https://tingkaihsu.github.io/2026/12/23/Spin%20Analyticity%20in%20Conformal%20Theories/"/>
+    <id>https://tingkaihsu.github.io/2026/12/23/Spin%20Analyticity%20in%20Conformal%20Theories/</id>
+    <published>2026-12-24T01:30:24.031Z</published>
+    <updated>2026-12-24T01:30:24.031Z</updated>
+    <summary type="html"><![CDATA[<p>This is the project note with Professor Simon Caron-Huot.</p>]]></summary>
+    <content type="html"><![CDATA[<p>This is the project note with Professor Simon Caron-Huot.</p>
+<p><a href="source/_drafts/Crossing%20Symmetric%20Dispersion%20Relation%20on%20S-matrix%20Bootstrap.md">Crossing Symmetric Dispersion Relation on S-matrix Bootstrap</a> </p>
+<h1 id="Kinematics-the-Light-cone-OPE-and-Twist"><a href="#Kinematics-the-Light-cone-OPE-and-Twist" class="headerlink" title="Kinematics, the Light-cone OPE and Twist"></a>Kinematics, the Light-cone OPE and Twist</h1><h3 id="Derivation-of-Correlator-from-Conformal-Algebra"><a href="#Derivation-of-Correlator-from-Conformal-Algebra" class="headerlink" title="Derivation of Correlator from Conformal Algebra"></a>Derivation of Correlator from Conformal Algebra</h3><p>How to check if the correlator form satisfies conformal symmetry?<br>By <strong>Ward Identity</strong>!</p>
+<p><strong>Exercise 1.</strong><br>After the coordinate change, we have$$
+x_1 = (0,0,0,0)\,,\quad x_3 = (1,0,0,0)\,,\quad x_4 \to \infty\,,
+$$and most importantly$$
+x_2 = (\frac{z+\bar z}2,\frac{z-\bar z}2,0,0)\,.
+$$In the limit that $x_4 \to \infty$, the crossing ratios are$$
+u \equiv \frac{x_{12}^2x_{34}^2}{x^2_{13}x^2_{24}} \to \frac{x_{12}^2}{x_{13}^2} = x_{12}^2 = z\bar z\,,
+$$$$
+v \equiv \frac{x_{14}^2x_{23}^2}{ x_{13}^2 x_{24}^2 } \to \frac{x_{23}^2}{x_{13}^2} = x_{23}^2 = \bar z z -(z+\bar z) + 1 = (1-z)(1-\bar z)\,, 
+$$in the Lorentz coordinate. </p>
+<p><strong>Exercise 2.</strong><br>I do &#x3D;&#x3D;NOT&#x3D;&#x3D; verify the four-point scalar correlator of dimension $\Delta_O$,$$
+\langle O_1O_2O_3O_4 \rangle = \frac{G(u,v)}{ x_{12}^{2\Delta_O}x_{34}^{2\Delta_O} }\,.
+$$Under the exchange $x_2\to x_{4}$, the correlator is invariant, so we have$$
+\frac{G(v,u)}{ x_{14}^{2\Delta_O}x_{32}^{2\Delta_O} } = \frac{G(u,v)}{ x_{12}^{2\Delta_O}x_{34}^{2\Delta_O} }\,,
+$$and$$
+\frac{G(v,u)}{ x_{12}^{2\Delta_O} x_{34}^{2\Delta_O} }\frac{x_{12}^{2\Delta_O} x_{34}^{2\Delta_O}}{ x_{14}^{2\Delta_O}x_{32}^{2\Delta_O} } = \frac1{ x_{12}^{2\Delta_O} x_{34}^{2\Delta_O} } G(v,u) \left(\frac{u}{v}\right)^{\Delta_O}\,.
+$$Then, we can show the final equation by plugging in the coordinate change.</p>
+<p><strong>Exercise 3.</strong></p>
+<h2 id="先整理你的問題"><a href="#先整理你的問題" class="headerlink" title="先整理你的問題"></a>先整理你的問題</h2><p>你的問題可以拆成三個：</p>
+<ol>
+<li>Yukawa theory 的 coupling 沒有量綱，所以它在 tree level 是 conformal 的嗎？</li>
+<li>如果是，它適合用來算 composite operator 的 correlator 嗎？和教授建議的 φ⁴、YM 相比，好在哪裡、差在哪裡？</li>
+<li>能不能改成 complex scalar 加 fermion？</li>
+</ol>
+<p>我的簡短看法：<strong>方向是對的，但「coupling 沒有量綱」只是必要條件，不是充分條件。</strong> 而且對你的目標來說，Yukawa 在 tree level 有一個你可能沒注意到的陷阱。下面每一段我先丟問題給你，再說我的看法。請先自己想過再往下讀。</p>
+<hr>
+<h2 id="1-Coupling-沒有量綱就夠了嗎？"><a href="#1-Coupling-沒有量綱就夠了嗎？" class="headerlink" title="1. Coupling 沒有量綱就夠了嗎？"></a>1. Coupling 沒有量綱就夠了嗎？</h2><p><strong>問題 1：</strong> 寫下 ℒ &#x3D; ½(∂φ)² + ψ̄ i∂̸ψ − g φψ̄ψ。算出 [ψ] 和 [g]。</p>
+<p><strong>問題 2（關鍵）：</strong> 列出所有被 Lorentz 不變性允許、且量綱 ≤ 4 的項，包括你沒有寫的那些。哪些項帶有量綱參數，會直接破壞 conformal symmetry？</p>
+<p><strong>問題 3：</strong> 你能不能直接把這些有量綱的項設為零？要分兩層回答：</p>
+<ul>
+<li>(a) 在 classical 層次可以嗎？</li>
+<li>(b) 量子修正會不會把它們重新生成出來？</li>
+</ul>
+<p>提示：找一個離散對稱性 φ → −φ，ψ → ? 讓 ℒ 不變，再看它禁止了哪些項。另外想想：它有沒有禁止 φ²？</p>
+<p><strong>問題 4：</strong> 能不能只寫 Yukawa 項、不寫 λφ⁴？</p>
+<p>提示：畫四條外接 φ 腿、中間是 fermion loop 的 box 圖，做 power counting。如果它是 log 發散，代表需要一個 counterterm，那 λ 是被迫出現的嗎？</p>
+<p><strong>我的看法：</strong></p>
+<ul>
+<li>正確的說法是：<strong>massless 的 Yukawa + φ⁴ 理論在 classical 層次是 conformal 的。</strong> 它有兩個沒有量綱的 coupling，g 和 λ。</li>
+<li>量子層次在 d &#x3D; 4 時，β_g ∝ +g³ ≠ 0，running 會破壞 conformal symmetry。這和你的 φ⁴ 完全同一個結構。</li>
+<li>好消息是，在 d &#x3D; 4 − ε 時存在 <strong>Gross–Neveu–Yukawa 不動點</strong>，那是真正的 CFT。所以你為 φ⁴ 規劃的「tree level 在 4d，renormalization 在 4 − ε」這套路線可以直接搬過來。</li>
+</ul>
+<hr>
+<h2 id="2-對你的-correlator-來說，tree-level-會發生什麼？"><a href="#2-對你的-correlator-來說，tree-level-會發生什麼？" class="headerlink" title="2. 對你的 correlator 來說，tree level 會發生什麼？"></a>2. 對你的 correlator 來說，tree level 會發生什麼？</h2><p><strong>問題 5：</strong> 在 Yukawa 理論中，在 O(g⁰) 算 ⟨φ†φ(x₁) ⋯ φ†φ(x₄)⟩。fermion 會出現在任何一張圖裡嗎？</p>
+<p><strong>我的看法：</strong> 不會。g &#x3D; 0 時 fermion 完全脫耦，所以<strong>這個 tree-level 結果和你 Part 1 的 φ⁴ 結果一模一樣。</strong> Yukawa 的效應最早要到 O(g²) 才出現：fermion loop 修正 φ 的 propagator，給 φ 一個 anomalous dimension。</p>
+<p>所以如果你想在 tree level 就學到新東西，必須換 operator，用 fermion 組成的 composite operator：</p>
+<p><strong>問題 6：</strong> 在 free theory 算 ⟨ψ̄ψ(x) ψ̄ψ(0)⟩。</p>
+<ul>
+<li>classical 的 Δ 是多少？</li>
+<li>為什麼結果裡有一個 trace？</li>
+<li>fermion loop 的負號從哪裡來？</li>
+</ul>
+<p>這會逼你學 fermion 的 Wick contraction 和 γ-matrix trace，這是 φ⁴ 學不到的技術。</p>
+<p><strong>問題 7（loop level 的伏筆）：</strong></p>
+<ul>
+<li>ψ̄ψ 的 classical 量綱是 3。在 Yukawa 理論中，還有哪些 operator 的量綱也是 3，而且和 ψ̄ψ 在問題 3 那個離散對稱下的表現相同？</li>
+<li>如果有，renormalization 時會發生什麼事？</li>
+</ul>
+<p>提示：關鍵字是 operator mixing。</p>
+<hr>
+<h2 id="3-可以做-complex-scalar-fermion-嗎？"><a href="#3-可以做-complex-scalar-fermion-嗎？" class="headerlink" title="3. 可以做 complex scalar + fermion 嗎？"></a>3. 可以做 complex scalar + fermion 嗎？</h2><p><strong>問題 8：</strong> 先天真地把 φ 換成 complex，寫成 g φψ̄ψ。</p>
+<ul>
+<li>這一項是 hermitian 嗎？</li>
+<li>加上 h.c. 之後，φ 的實部和虛部分別怎麼耦合？</li>
+<li>你原本想要的 U(1) 對稱 φ → e^{iα}φ 還在嗎？</li>
+</ul>
+<p><strong>我的看法：</strong> 天真的寫法行不通，因為只有 Re φ 會耦合到 fermion。但有三種正確的做法，各自通往一個有名的理論：</p>
+<table>
+<thead>
+<tr>
+<th>寫法</th>
+<th>結構</th>
+<th>你要自己想的問題</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>(a) chiral 耦合</td>
+<td>g(φ ψ̄P_Lψ + φ* ψ̄P_Rψ) &#x3D; g ψ̄(φ₁ + iγ⁵φ₂)ψ（不計歸一化）。這是 chiral XY GNY model</td>
+<td>要怎麼轉動 ψ，才能讓 φ → e^{iα}φ 成為對稱？</td>
+</tr>
+<tr>
+<td>(b) 兩種 fermion</td>
+<td>g φ ψ̄₁ψ₂ + h.c.，類似 Standard Model 的 Higgs–quark 耦合</td>
+<td>ψ₁ 和 ψ₂ 的 U(1) charge 要怎麼取？</td>
+</tr>
+<tr>
+<td>(c) 一個 Weyl fermion</td>
+<td>g φχχ + h.c. 再加上 λ|φ|⁴。當 λ 和 |g|² 滿足特定關係時，就是 Wess–Zumino model（超對稱）</td>
+<td>超對稱會讓哪些 operator 的維度被精確固定？這會是很好的 cross-check</td>
+</tr>
+</tbody></table>
+<p>對你的目標來說，(a) 最自然：<strong>φ†φ 仍然是 U(1) singlet，你在 φ⁴ 學到的一切都可以沿用。</strong> fermion 則提供新的 operator 和新的計算技巧。</p>
+<p><strong>一個要留意的坑：</strong> (a) 裡有 γ⁵。等你到 d &#x3D; 4 − ε 做 dimensional regularization 時，γ⁵ 的定義是有歧義的。先記住這件事，到時候再處理。</p>
+<hr>
+<h2 id="4-三個理論的比較"><a href="#4-三個理論的比較" class="headerlink" title="4. 三個理論的比較"></a>4. 三個理論的比較</h2><p><strong>問題 9：</strong> 純 YM 在 d &#x3D; 4 − ε 時 β(g) &#x3D; −(ε&#x2F;2)g − b g³，其中 b &gt; 0。解出不動點 g*²。它在物理上可以接受嗎？這告訴你 YM 和前兩個理論有什麼根本差異？</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>φ⁴（complex）</th>
+<th>Yukawa（chiral，complex φ）</th>
+<th>Yang–Mills</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>tree level 的新技巧</td>
+<td>Wick contraction（已會）</td>
+<td>fermion 的符號、γ trace</td>
+<td>gauge invariance、tr F²</td>
+</tr>
+<tr>
+<td>φ†φ 的 tree-level 結果</td>
+<td>Part 1</td>
+<td>和 φ⁴ 相同（問題 5）</td>
+<td>不適用，要改用 tr F²</td>
+</tr>
+<tr>
+<td>在 4 − ε 有 CFT 嗎？</td>
+<td>有，Wilson–Fisher（O(2)）</td>
+<td>有，GNY</td>
+<td>留給你（問題 9）</td>
+</tr>
+<tr>
+<td>難度</td>
+<td>低</td>
+<td>中</td>
+<td>高（ghost、gauge fixing）</td>
+</tr>
+</tbody></table>
+<p><strong>我的建議順序：</strong></p>
+<ol>
+<li>先完成 φ⁴ 的 Part 2，也就是 O(λ) 和 renormalization。</li>
+<li>再做 chiral Yukawa。它在 φ⁴ 的基礎上只多加一層 fermion，最自然。</li>
+<li>YM 最後做，或者和教授討論你想用它看到什麼。</li>
+</ol>
+<hr>
+<h2 id="想請你回答"><a href="#想請你回答" class="headerlink" title="想請你回答"></a>想請你回答</h2><ol>
+<li>問題 1 到 9 裡，挑出你覺得最不確定的兩題告訴我，我們從那裡開始討論。</li>
+<li>對 Yukawa，你比較想算的 operator 是 φ†φ（觀察 fermion 在 loop level 的影響），還是 ψ̄ψ（tree level 就學 fermion 技巧）？</li>
+<li>這份分析要不要存進 Correlator project，當作「理論選擇」的筆記？</li>
+</ol>
+]]></content>
+    <category term="research"/>
+    <category term="notes"/>
+  </entry>
+  <entry>
+    <title>Crossing Symmetric Dispersion Relation on S-matrix Bootstrap</title>
+    <link href="https://tingkaihsu.github.io/2026/12/23/Crossing%20Symmetric%20Dispersion%20Relation%20on%20S-matrix%20Bootstrap/"/>
+    <id>https://tingkaihsu.github.io/2026/12/23/Crossing%20Symmetric%20Dispersion%20Relation%20on%20S-matrix%20Bootstrap/</id>
+    <published>2026-12-24T01:30:24.030Z</published>
+    <updated>2026-12-24T01:30:24.030Z</updated>
+    <summary type="html"><![CDATA[<p><strong>Exercise 1.</strong><br>Prove that the crossing is a rotation on $z$.$$
+s_k(a,z) = a-a \frac{(z-z_k)^3}{z^3-1},\quad z_k = \{1, e^{2\pi i/3},e^{4\pi i/3}\}.
+$$Only the numerator in the second term changes during the rotation $z\to e^{2\pi i/3}z$, we have$$
+s_k\to a-a\frac{(z-e^{-2\pi i/3}z_k)^3}{z^3-1}\,,
+$$and thus $s_1\to s_3,s_2\to s_1,s_3\to s_2$.</p>]]></summary>
+    <content type="html"><![CDATA[<h1 id="The-Cubic-Map-Crossing-Becomes-a-Rotation"><a href="#The-Cubic-Map-Crossing-Becomes-a-Rotation" class="headerlink" title="The Cubic Map: Crossing Becomes a Rotation"></a>The Cubic Map: Crossing Becomes a Rotation</h1><p><strong>Exercise 1.</strong><br>Prove that the crossing is a rotation on $z$.$$
+s_k(a,z) = a-a \frac{(z-z_k)^3}{z^3-1},\quad z_k = \{1, e^{2\pi i/3},e^{4\pi i/3}\}.
+$$Only the numerator in the second term changes during the rotation $z\to e^{2\pi i/3}z$, we have$$
+s_k\to a-a\frac{(z-e^{-2\pi i/3}z_k)^3}{z^3-1}\,,
+$$and thus $s_1\to s_3,s_2\to s_1,s_3\to s_2$.</p>
+<p><strong>Exercise 2</strong><br>Prove that $-x/(27a^2) = z^3/(z^3-1)^2$ where $x \equiv -(s_1s_2+s_2s_3+s_1s_3)$.</p>
+<p>Prove by direct computation.</p>
+<p><strong>Exercise 3</strong><br>For $p = 1, a = -p^2 = -1$, the high-energy branch cut does not only lie on the unit circle since $m^2\le 3p^2$.<br>Let us use the polar coordinates $z = re^{i\theta}$<br>$$
+s_1 = \frac{(re^{i\theta}-1)^3}{r^3e^{3i\theta}-1}-1\,,
+$$The branch cut $3\ge m^2 \ge 1$ corresponds to ray$$
+z \in [-2-\sqrt 3, -2+\sqrt 3]\,,
+$$and$$
+-1\ge \cos \theta \ge -\frac12\,,
+$$for the remaining branch cut $\infty \ge m^2\ge 3$.</p>
+<p><strong>Exercise 4.</strong><br>Assume $a\in\mathbb R$ and real analyticity in the form $M(s_1,s_2,s_3)^*=M(s_1^*,s_2^*,s_3^*)$.</p>
+<p>From $(z-z_k)^3=z^3-3z^2z_k+3zz_k^2-1$ we get $s_k=3a\,z\,z_k(z-z_k)/(z^3-1)$, and two maps act simply on it:</p>
+<ul>
+<li>conjugation: $s_k(z)^*=s_{\bar k}(z^*)$, where $z_{\bar k}=z_k^*$;</li>
+<li>inversion: $s_k(1/z)=s_{\bar k}(z)$.</li>
+</ul>
+<p>Composing them gives $s_k(1/z^*)=s_k(z)^*$ for every $k$. Hence$$
+M(z,a)^*=M\big(s_1(z)^*,s_2(z)^*,s_3(z)^*\big)=M\big(s_1(1/z^*),s_2(1/z^*),s_3(1/z^*)\big)=M(1/z^*,a).
+$$This step does not use crossing symmetry.</p>
+<p>On $|z|=1$ we have $1/z^*=z$, so every $s_k$ is real and $M$ is real wherever it is analytic. Across an arc of the cut, with $z_{\rm in}=(1-\epsilon)e^{i\theta}$ and $z_{\rm out}=1/z_{\rm in}^* = (1+\epsilon)e^{i\theta}$, the jump is $M(z_{\rm in})-M(z_{\rm out})=2i\,\mathrm{Im}\,M$: the absorptive part.</p>
+<p>P.S. The scattering angle $\cos \theta = 1+\tfrac{2s_2}{s_1}$ for massless scattering. In terms of s1 and a, we should use the identity $a = \frac{s_1s_2s_3}{s_1s_2+s_2s_3+s_1s_3}$,$$
+\cos \theta = \frac{s_2-s_3}{s_1}\,.
+$$Solving z in terms of s1 and a$$
+z = \frac{3a-s_1\pm\sqrt{9a^2-6as_1-3s_1^2}}{2s_1}\,,
+$$and thus we obtain$$
+s_2-s_3 = \pm i\frac{s_1(3a+s_1)}{\sqrt{(a-s_1)(3a+s_1)}}.
+$$Thus the scattering angle is$$
+\cos \theta = \pm i\frac{(3a+s_1)}{\sqrt{(a-s_1)(3a+s_1)}} = \frac{\sqrt{s_1+3a}}{\sqrt{s_1-a}}?
+$$</p>
+<h2 id="Deriving-the-Crossing-symmetric-Dispersion-Relation"><a href="#Deriving-the-Crossing-symmetric-Dispersion-Relation" class="headerlink" title="Deriving the Crossing-symmetric Dispersion Relation"></a>Deriving the Crossing-symmetric Dispersion Relation</h2><p><strong>Exercise 1.</strong></p>
+<ul>
+<li>Boundedness<br>The Regge limit is $\lim_{s_1\to \infty}M(s_1,s_2)/s_1^2 = 0$ at fixed s2 and therefore we have for<br>$s_1 = a-a\frac{(z-1)^3}{z^3-1} = \frac{3az}{(z-z_2)(z-z_3)}$. The Regge point is $z\to z_3$ and thus the Regge limit becomes$$
+\lim_{z\to z_3} \frac{\left((z-z_2)(z-z_3)\right)^2}{9a^2z^2} M(z,a),\quad M(z,a) = o\left((z-z_3)^{-2}\right).
+$$</li>
+</ul>
+<p>We can also show that the kernel $\frac{z^3-1}{z^3}$ cures this by computing</p>
+<figure class="highlight mathematica"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"><span class="variable">zk</span> <span class="operator">=</span> <span class="built_in">Exp</span><span class="punctuation">[</span><span class="number">4</span> <span class="built_in">Pi</span> <span class="built_in">I</span><span class="operator">/</span><span class="number">3</span><span class="punctuation">]</span><span class="operator">;</span></span><br><span class="line"><span class="variable">s1</span><span class="punctuation">[</span><span class="type">z_</span><span class="punctuation">]</span> <span class="operator">:=</span> <span class="number">3</span> <span class="variable">a</span> <span class="variable">z</span> <span class="punctuation">(</span><span class="variable">z</span> <span class="operator">-</span> <span class="number">1</span><span class="punctuation">)</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">z</span><span class="operator">^</span><span class="number">3</span> <span class="operator">-</span> <span class="number">1</span><span class="punctuation">)</span><span class="operator">;</span>          <span class="comment">(*closed form of s_1*)</span></span><br><span class="line"><span class="variable">circ</span><span class="punctuation">[</span><span class="type">al_</span><span class="operator">,</span> <span class="type">eps_</span><span class="operator">,</span> <span class="type">phi_</span><span class="punctuation">]</span> <span class="operator">:=</span> </span><br><span class="line">  <span class="built_in">Module</span><span class="punctuation">[</span><span class="punctuation">&#123;</span><span class="variable">z</span> <span class="operator">=</span> <span class="variable">zk</span> <span class="operator">+</span> <span class="variable">eps</span> <span class="built_in">Exp</span><span class="punctuation">[</span><span class="built_in">I</span> <span class="variable">phi</span><span class="punctuation">]</span><span class="punctuation">&#125;</span><span class="operator">,</span> </span><br><span class="line">   <span class="variable">eps</span> <span class="built_in">Abs</span><span class="punctuation">[</span><span class="variable">s1</span><span class="punctuation">[</span><span class="variable">z</span><span class="punctuation">]</span><span class="punctuation">]</span><span class="operator">^</span><span class="variable">al</span> <span class="built_in">Abs</span><span class="punctuation">[</span><span class="punctuation">(</span><span class="variable">z</span><span class="operator">^</span><span class="number">3</span> <span class="operator">-</span> <span class="number">1</span><span class="punctuation">)</span><span class="operator">/</span><span class="variable">z</span><span class="operator">^</span><span class="number">3</span><span class="punctuation">]</span><span class="punctuation">]</span><span class="operator">;</span></span><br><span class="line"></span><br><span class="line"><span class="built_in">Table</span><span class="punctuation">[</span><span class="built_in">N</span><span class="punctuation">[</span><span class="built_in">Max</span><span class="punctuation">[</span></span><br><span class="line">   <span class="built_in">Table</span><span class="punctuation">[</span><span class="variable">circ</span><span class="punctuation">[</span><span class="variable">al</span><span class="operator">,</span> <span class="number">10</span><span class="operator">^-</span><span class="variable">k</span><span class="operator">,</span> <span class="variable">phi</span><span class="punctuation">]</span> <span class="operator">/.</span> <span class="variable">a</span> <span class="operator">-&gt;</span> <span class="operator">-</span><span class="number">1</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">phi</span><span class="operator">,</span> <span class="number">0</span><span class="operator">,</span> <span class="number">2</span> <span class="built_in">Pi</span><span class="operator">,</span> <span class="number">3</span><span class="operator">/</span><span class="number">10</span><span class="punctuation">&#125;</span><span class="punctuation">]</span><span class="punctuation">]</span><span class="operator">,</span> </span><br><span class="line">  <span class="number">100</span><span class="punctuation">]</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">al</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="number">1</span><span class="operator">,</span> <span class="number">3</span><span class="operator">/</span><span class="number">2</span><span class="operator">,</span> <span class="number">19</span><span class="operator">/</span><span class="number">10</span><span class="operator">,</span> <span class="number">199</span><span class="operator">/</span><span class="number">100</span><span class="operator">,</span> <span class="number">2</span><span class="punctuation">&#125;</span><span class="punctuation">&#125;</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">k</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="number">6</span><span class="operator">,</span> <span class="number">8</span><span class="operator">,</span> <span class="number">10</span><span class="operator">,</span> <span class="number">100</span><span class="operator">,</span> <span class="number">200</span><span class="punctuation">&#125;</span><span class="punctuation">&#125;</span><span class="punctuation">]</span></span><br></pre></td></tr></table></figure>
+<p>We found that $\alpha = 2$ holds a constant.</p>
+<ul>
+<li>Cauchy inside and outside<br>The Cauchy integral is$$
+\oint_{\mathcal{V}} \frac{dz'}{2\pi i(z'-z)} \frac{z'^3-1}{z'^3}M(z',a)
+$$where the contour covers the interior and the exterior of the cut $\mathcal{V} =\{ |z| = 1+\epsilon\} -\{|z| = 1-\epsilon\}$.<br>If the amplitude has the following Taylor expansion &#x3D;&#x3D;inside the branch cut (i.e., the unit circle)&#x3D;&#x3D;$$
+M(z,a) = \sum_{n=0}^\infty f_n(a) z^n\,,
+$$Then we have$$
+\oint_{|z'| = 1-\epsilon} \frac{dz'}{2\pi i(z'-z)}\frac{z'^3-1}{z'^3}M(z',a) = \frac{f_0}{z^3}+\frac{f_1}{z^2}+\frac{f_2}{z}\,,
+$$$$
+\mathrm{Res}_{z'=z}\frac{z'^3-1}{z'^3}\frac{M(z',a)}{z'-z} = \frac{z^3-1}{z^3}M(z,a)\,,
+$$The outside contour is much harder. We can push the contour to infinity without touching any singularity; however, the Taylor expansion no longer works.<br>Observe that $\lim_{z\to 0} s_1 = 0$ and $\lim_{z\to\infty} s_1 = 0$. More precisely, we can find$$
+s_1(\frac{1}{z}) = a-a\frac{(1/z-1)^3}{1/z^3-1} = a-a\frac{(z-1)^3}{z^3-1}\,,
+$$that is, $s_1(1/z) = s_1(z)$, and$$
+s_2(\frac{1}{z}) = a - a\frac{(1/z-e^{2\pi i/3})^3}{1/z^3-1} = a\left(1-\frac{(1-e^{2\pi i/3}z)^3}{1-z^3} = s_3(z)\right)\,,
+$$$$
+s_3(\frac1z) = a\left(1-\frac{(1/z-e^{4\pi i/3})^3}{1/z^3-1}\right) = a\left(1-\frac{(1-e^{4\pi i/3}z)^3}{1-z^3}\right) = s_2(z)\,.
+$$So, under $z\to 1/z$, we have $s_1\to s_1\,,s_2\to s_3\,,s_3\to s_2$. Since the amplitude is symmetric under $s_2\leftrightarrow s_3$, we have$$
+\lim_{z\to \infty} M(z,a) = \lim_{z\to 0} M(z,a) = f_0.
+$$Subtracting the outside and inside contours, we have$$
+\oint_{\mathcal{V}} \frac{dz'}{2\pi i(z'-z)} \frac{z'^3-1}{z'^3}M(z',a) = f_0-\frac{f_0+f_1 z+f_2 z^2}{z^3}-\frac{z^3-1}{z^3} M(z,a) = \int_{branch \,cut} \frac{dz'}{2\pi i(z'-z)}\frac{z'^3-1}{z'^3}\mathrm{Disc}M(z',a)
+$$where the branch cut is given in the exercise 3 in the last section and the discontinuity is defined as $\mathrm{Disc}M(z,a) = M((1+\epsilon)z,a)-M((1-\epsilon)z,a)$ on the unit circle.<br>Thus, we have$$
+M(z,a) = f_0+\frac{z}{1-z^3}f_1+\frac{z^2}{1-z^3}f_2+\frac{z^3}{z^3-1}\int_{branch \,cut}\frac{dz'}{\pi (z'-z)}\frac{z'^3-1}{z'^3}\mathrm{Disc}M(z',a)\,,
+$$where $\mathrm{Disc}M(z,a) \equiv \left(M((1+\epsilon)z,a)-M((1-\epsilon)z,a)\right)/(2i)$. This is the crossing-symmetric dispersion relation. </li>
+<li>Impose full crossing<br>In the last derivation, we ONLY make use of $s_2\leftrightarrow s_3$ symmetry of the amplitude. Now, we apply full crossing symmetry. Imposing the full-crossing means that the amplitude, as a function of $z$, is invariant under the rotation $z\to e^{2\pi i/3}z$, which indicates that it is a function of $z^3$<br>$$
+M(z,a) = \sum_{n=0}^{\infty} \alpha_n(a) z^{3n}\,.
+$$On the other hand, the expansion $\frac{z^3}{(z^3-1)(z'-z)} = z^3(-\frac1{z'}-\frac z{z'^2}-\frac{z^2}{z'^3}-\frac{(1+z'^3)z^3}{z'^4})$.<br>&#x3D;&#x3D;think about how the other powers get killed?&#x3D;&#x3D;<br>So we obtain by comparing the $z^{3n}$ coefficient on the both side of dispersion relation</li>
+</ul>
+<p>$$\alpha_n(a) = \int_{branch \, cut} \frac{dz'}{\pi} \frac{1-z'^{-3n}}{z'}\mathrm{Disc}M(z',a)\,,$$Therefore we have the fully-crossing-symmetric dispersion relation$$
+M(z,a) = \alpha_0 + \sum_{n=1}^{\infty}z^{3n}\int_{branch \, cut} \frac{dz'}{\pi} \frac{1-z'^{-3n}}{z'}\mathrm{Disc}M(z',a)\,,
+$$$$
+=\alpha_0+\frac{z^3}{z^3-1}\int_{branch\,cut}\frac{dz'}{\pi z'}\frac{z'^3-1}{z^3-z'^3}\mathrm{Disc}M(z',a)\,.
+$$</p>
+<ul>
+<li>Change variable back to $s_1'$.<br>The hint says that one can use the following identity on the unit circle $z' = e^{i\phi}$<br>$$
+\cos \phi = \frac{3a-s'_1}{2s'_1}\,.
+$$There are two roots $z'$ and $z'^*$ for same $s'_1$:$$
+z' = \frac{3a-s'_1}{2s'_1}+i\sqrt{1-\left(\frac{3a-s'_1}{2s'_1}\right)^2}\,,\quad z'^*= \frac{3a-s'_1}{2s'_1}-i\sqrt{1-\left(\frac{3a-s'_1}{2s'_1}\right)^2}\,,
+$$Now, note that the $z$-branch cut is composed of three arcs on the unit circle, corresponding to three-channel branch cut. However, since the equation are fully-crossing symmetric, we can compute one channel branch cut and obtain the other two by rotation. We pick the $s$-channel branch cut, so the discontinuity$$
+\mathrm{Disc}M(z(s_1),a) = \mathrm{Disc}M(z^*(s_1),a) = \mathrm{Disc}_{s_1}M(s_1,s_2)\,,
+$$on the $s$-channel cut where the amplitude is analytic in $s_2$ and the discontinuity is taken at fixed $s_2$. After the change of variable, we obtain$$
+3\int_{\text{s-channel cut}}\frac{9 a^2 z^3 (2 s'_1-3 a)}{s'_1 \left(-27 a^3 z^3+27 a^2 s'_1 z^3+s'^3_1 \left(z^3-1\right)^2\right)}\frac{ds'_1}{\pi} \mathrm{Disc}M(s_1,s_2^+)\,,
+$$which can be expressed in terms of$$
++\int_{\text{s-channel cut}}\frac{ds'_1}{\pi s'_1}H(s'_1;s_i(z))\mathrm{Disc}M(s_1',s_2^+)\,.
+$$My first attempt gave an extra minus sign here. The corrections below show where it came from.<br>&#x3D;&#x3D;Corrections&#x3D;&#x3D;<br>There are two flaws in the derivation.</li>
+</ul>
+<ol>
+<li>The orientation of the branch cut is different.</li>
+<li>The discontinuity identity is wrong.<br>First, the s-channel branch cut in z-plane $z\in[2\pi/3,4\pi/3]$, where $s_1$ goes to infinity at both ends. So when the angle runs from $2\pi/3$ to $\pi$, $s_1$ goes from $\infty$ to $-3a$; when the angle runs from $\pi$ to $4\pi/3$, $s_1$ goes from $-3a$ to $\infty$. Moreover, this also corresponds to the wrong discontinuity identity. The branch cut now separates into $z\in[2\pi/3, \pi]$ and $z^*\in[\pi, 4\pi/3]$. And one can find that there is an additional minus sign in the discontinuity in the lower-half plane$$
+\mathrm{Disc}_z M(z,a) = \mathrm{Disc}_{s_1} M(s_1,s_2),\quad z\in [2\pi/3,\pi] \text{ or equivalently } s_1\in [-3a,\infty)\,,
+$$$$
+\mathrm{Disc}_{z^*} M(z^*,a) = -\mathrm{Disc}_{s_1} M(s_1,s_2),\quad z\in [\pi,4\pi/3] \text{ or equivalently } s_1\in [-3a,\infty)\,,
+$$Therefore, we have$$
+\int_{C_z} dz \, K(z)\,\mathrm{Disc}_zM(z,a) = \int_{C_z^{upp}} dz \, K(z)\,\mathrm{Disc}_zM(z,a)+\int_{C_{z^*}^{low}}dz \, K(z^*)\,\mathrm{Disc}_{z^*}M(z,a)\,, 
+$$$$
+= -\int_{C_{s_1}} ds_1 \frac{\partial z}{\partial s_1} K(z(s_1)) \mathrm{Disc}_{s_1} M(s_1,s_2)+\int_{C_{s_1}} ds_1 \frac{\partial z^*}{\partial s_1} K(z^*(s_1)) (-\mathrm{Disc}_{s_1} M(s_1,s_2))
+$$Each half of the arc carries exactly one minus sign relative to the naive substitution:</li>
+</ol>
+<ul>
+<li>upper half ($\phi:2\pi/3\to\pi$): $s_1$ runs from $\infty$ down to $-3a$, so $\int_\infty^{-3a}ds_1=-\int_{-3a}^\infty ds_1$ (orientation), while $\mathrm{Disc}_z=+\mathrm{Disc}_{s_1}$;</li>
+<li>lower half ($\phi:\pi\to4\pi/3$): $s_1$ runs from $-3a$ up to $\infty$ with no flip, while $\mathrm{Disc}_{z^*}=-\mathrm{Disc}_{s_1}$.</li>
+</ul>
+<p>So the two signs are the same on both halves and factor out as one overall minus:$$
+\int_{C_z}dz\,K\,\mathrm{Disc}_zM=-\int_{-3a}^{\infty}ds_1\Big[\frac{\partial z}{\partial s_1}K(z)+\frac{\partial z^*}{\partial s_1}K(z^*)\Big]\mathrm{Disc}_{s_1}M(s_1,s_2^+).
+$$The bracket is what the Mathematica code computes, and it equals $-\frac{1}{3}\frac{H(s_1;s_i(z))}{s_1}$. The two minus signs multiply to a plus:$$
+\int_{C_z}\frac{dz}{\pi}\,K\,\mathrm{Disc}_zM=+\frac{1}{3\pi}\int_{-3a}^{\infty}\frac{ds_1}{s_1}\,H(s_1;s_i)\,\mathrm{Disc}_{s_1}M(s_1,s_2^+).
+$$By full crossing the three arcs contribute equally, which removes the $1/3$:$$
+M(z,a)=\alpha_0+\frac1\pi\int\frac{ds_1'}{s_1'}\,H(s_1';s_i)\,\mathrm{Disc}_{s_1'}M(s_1',s_2^+).
+$$Check: for $A=\sum_i\log(M^2-s_i)$ at $a=-1$, $M^2=4$, $z=0.2+0.1i$, the counterclockwise $z$-contour and this $s_1'$ formula both give $4.162868+0.023290\,i=A(z)$.</p>
+<p><strong>Exercise 2.</strong><br>For $A(s_i) = \sum_i \frac1{M^2-s_i}$, we need to show that the dispersion relation holds<br>The constant term is$$
+\alpha_0 = A(0) = \frac3{M^2}\,.
+$$The external masses are zero, so the dispersion relation becomes$$
+A(s_1,s_2) = \frac3{M^2} + \frac1\pi \int_0^\infty \frac{d\sigma}{\sigma}\mathrm{Disc}_sA(\sigma, s_2^+(\sigma)) H(\sigma; s_i)\,,
+$$where $s_2^+(\sigma) = -\frac{\sigma}{2}\left(1-\frac{\sqrt{\sigma+3a}}{\sqrt{\sigma-a}}\right)$, and this identity comes from the scattering angle $\cos\theta = 1+2s_2/s$<br>Note the the discontinuity $\mathrm{Disc}_{s_1} A(\sigma,s_2^+(\sigma))$ is taken at fixed $s_2$ not $a$, only after taking the discontinuity we plug in $s_2^+$<br>$$
+\mathrm{Disc}_s A(\sigma, s_2) = \lim_{\epsilon\to 0} \frac1{2i} \left(A(\sigma+i\epsilon,s_2)-A(\sigma-i\epsilon,s_2)\right).
+$$At fixed $s_2$, write $A(\sigma,s_2)=\frac{1}{M^2-\sigma}+\frac{1}{M^2-s_2}+\frac{1}{M^2+\sigma+s_2}$. Only the first term is singular on the $s$-channel cut $\sigma\ge0$:</p>
+<ul>
+<li>$\frac{1}{M^2-s_2}$ does not depend on $\sigma$, so it has no discontinuity in $\sigma$;</li>
+<li>$\frac{1}{M^2+\sigma+s_2}$ is the $u$-channel pole at $\sigma=-M^2-s_2&lt;0$, which is off the cut. Its contribution comes back through $H$.</li>
+</ul>
+<p>For the first term, use $\frac{1}{x\mp i\epsilon}=\mathcal P\frac1x\pm i\pi\delta(x)$ with $x=M^2-\sigma$:$$
+\frac{1}{M^2-\sigma-i\epsilon}-\frac{1}{M^2-\sigma+i\epsilon}=2\pi i\,\delta(\sigma-M^2).
+$$Therefore$$
+\mathrm{Disc}_s A(\sigma,s_2)=\frac{1}{2i}\,2\pi i\,\delta(\sigma-M^2)=+\pi\,\delta(\sigma-M^2).
+$$This is independent of $s_2$ (pure spin 0), so $\mathrm{Disc}_sA(\sigma,s_2^+)=\pi\delta(\sigma-M^2)$ too. The sign is positive, as unitarity requires ($\mathrm{Im}\,A\ge0$ on the cut).<br>Inserting this into the dispersion relation,$$
+\frac1\pi\int_0^\infty\frac{d\sigma}{\sigma}\,\pi\delta(\sigma-M^2)\,H(\sigma;s_i)=\frac{H(M^2;s_i)}{M^2},
+$$so the dispersion relation gives$$
+A(s_1,s_2) = \frac3{M^2} + \frac{H(M^2,s_i)}{M^2} = \sum_i \frac1{M^2-s_i}\,.
+$$</p>
+<p><strong>Exercise 3.</strong><br>We have to show that the kernel $H = x(2\sigma-3a)/(\sigma^3-x(\sigma-a))$. I done this by direct computation and the provided hint.</p>
+<p><strong>Exercise 4.</strong></p>
+<p>For amplitude$$
+-s_1s_2(s_1+s_2)M(s_1,s_2) = \frac{\Gamma(1-s_1)\Gamma(1-s_2)\Gamma(1+s_1+s_2)}{\Gamma(1+s_1)\Gamma(1-s_1-s_2)\Gamma(1+s_2)}\,,
+$$The poless of $\Gamma(z)$ happens at negative integers, so the poles of the amplitude are at$$
+s_1 = n+1\,,\quad s_1 = -n-1-s_2\,,
+$$for $n = 0, 1, 2,\cdots$. The residue of $\Gamma(z)$ at $z = -n$ is$$
+\mathrm{Res}_{z = n+1} \Gamma(1-z) = \frac{(-1)^{n+1}}{(n)!}\,,\quad Res_{s_1=n+1}(s_1s_2s_3)M(s_1,s_2) = \frac{(s_2)_{n+1}(s_2+1)_{n+1}}{(n+1)!n!}\,.
+$$where the Pochhammer symbol $(a)_n \equiv \Gamma(a+n)/\Gamma(a)$. The s2-channel poles do NOT contribute to the discontinuity because they do NOT lie in the physical region. The discontinuity is$$
+\mathrm{Disc} (s_1s_2s_3)M(s_1,s_2) = -\pi\sum_{n = 0}^\infty \frac{(s_2)_{n+1}(s_2+1)_{n+1}}{(n+1)!n!} \delta(s_1-n-1)\,.
+$$In the dispersion relation, we have$$
+\alpha_0 = (s_1s_2s_3) M(s_1,s_2)\Big|_{s_1=s_2=0} = 1\,,
+$$and the integration becomes$$
+-\sum_{n=0}^\infty \left(\frac{1}{n+1-s_1}+\frac{1}{n+1-s_2}+\frac{1}{n+1-s_3}-\frac{3}{n+1}\right)\frac{(s_2^+(n+1,a))_{n+1}(s_2^+(n+1,a)+1)_{n+1}}{(n+1)!n!}\,,
+$$where $s_2^+(\sigma,a)\equiv -\frac\sigma2 \left(1-\sqrt{\frac{\sigma+3a}{\sigma-a}}\right)$. Therefore,$$
+-s_1s_2(s_1+s_2)M(s_1,s_2) = 1-\sum_{n=0}^\infty \left(\frac{1}{n+1-s_1}+\frac{1}{n+1-s_2}+\frac{1}{n+1-s_3}-\frac{3}{n+1}\right)\frac{(s_2^+(n+1,a))_{n+1}(s_2^+(n+1,a)+1)_{n+1}}{(n+1)!n!}\,.
+$$The implementation in <code>Mathematica</code> code</p>
+<figure class="highlight mathematica"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"><span class="variable">M0csdr</span><span class="punctuation">[</span><span class="type">s1_</span><span class="operator">,</span> <span class="type">s2_</span><span class="operator">,</span> <span class="type">kmax_Integer</span><span class="punctuation">]</span> <span class="operator">:=</span> </span><br><span class="line">  <span class="built_in">Module</span><span class="punctuation">[</span><span class="punctuation">&#123;</span><span class="variable">s3</span> <span class="operator">=</span> <span class="operator">-</span><span class="variable">s1</span> <span class="operator">-</span> <span class="variable">s2</span><span class="operator">,</span> <span class="variable">a</span><span class="operator">,</span> <span class="variable">H</span><span class="operator">,</span> <span class="variable">sp</span><span class="punctuation">&#125;</span><span class="operator">,</span> </span><br><span class="line">   <span class="variable">a</span> <span class="operator">=</span> <span class="variable">s1</span> <span class="variable">s2</span> <span class="variable">s3</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">s1</span> <span class="variable">s2</span> <span class="operator">+</span> <span class="variable">s2</span> <span class="variable">s3</span> <span class="operator">+</span> <span class="variable">s3</span> <span class="variable">s1</span><span class="punctuation">)</span><span class="operator">;</span><span class="comment">(*a is fixed by the point*)</span></span><br><span class="line">   <span class="variable">sp</span><span class="punctuation">[</span><span class="type">k_</span><span class="punctuation">]</span> <span class="operator">:=</span> <span class="operator">-</span><span class="variable">k</span><span class="operator">/</span><span class="number">2</span> <span class="punctuation">(</span><span class="number">1</span> <span class="operator">-</span> <span class="built_in">Sqrt</span><span class="punctuation">[</span><span class="punctuation">(</span><span class="variable">k</span> <span class="operator">+</span> <span class="number">3</span> <span class="variable">a</span><span class="punctuation">)</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">k</span> <span class="operator">-</span> <span class="variable">a</span><span class="punctuation">)</span><span class="punctuation">]</span><span class="punctuation">)</span><span class="operator">;</span><span class="comment">(*s2^(+) at sigma=k*)</span></span><br><span class="line">   <span class="variable">H</span><span class="punctuation">[</span><span class="type">k_</span><span class="punctuation">]</span> <span class="operator">:=</span> <span class="variable">s1</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">k</span> <span class="operator">-</span> <span class="variable">s1</span><span class="punctuation">)</span> <span class="operator">+</span> <span class="variable">s2</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">k</span> <span class="operator">-</span> <span class="variable">s2</span><span class="punctuation">)</span> <span class="operator">+</span> <span class="variable">s3</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">k</span> <span class="operator">-</span> <span class="variable">s3</span><span class="punctuation">)</span><span class="operator">;</span></span><br><span class="line">   <span class="number">2</span> <span class="built_in">Zeta</span><span class="punctuation">[</span><span class="number">3</span><span class="punctuation">]</span> <span class="operator">+</span> </span><br><span class="line">    <span class="built_in">Sum</span><span class="punctuation">[</span><span class="punctuation">(</span><span class="number">1</span><span class="operator">/</span><span class="variable">k</span><span class="punctuation">)</span> <span class="punctuation">(</span><span class="built_in">Pochhammer</span><span class="punctuation">[</span><span class="variable">sp</span><span class="punctuation">[</span><span class="variable">k</span><span class="punctuation">]</span> <span class="operator">+</span> <span class="number">1</span><span class="operator">,</span> <span class="variable">k</span> <span class="operator">-</span> <span class="number">1</span><span class="punctuation">]</span><span class="operator">/</span><span class="variable">k</span><span class="operator">!</span><span class="punctuation">)</span><span class="operator">^</span><span class="number">2</span> <span class="variable">H</span><span class="punctuation">[</span><span class="variable">k</span><span class="punctuation">]</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">k</span><span class="operator">,</span> <span class="number">1</span><span class="operator">,</span> <span class="variable">kmax</span><span class="punctuation">&#125;</span><span class="punctuation">]</span><span class="punctuation">]</span><span class="operator">;</span></span><br><span class="line"><span class="built_in">N</span><span class="punctuation">[</span><span class="variable">M0csdr</span><span class="punctuation">[</span><span class="number">1</span><span class="operator">/</span><span class="number">13</span><span class="operator">,</span> <span class="number">1</span><span class="operator">/</span><span class="number">10</span><span class="operator">,</span> <span class="number">10</span><span class="punctuation">]</span><span class="operator">,</span> <span class="number">10</span><span class="punctuation">]</span></span><br></pre></td></tr></table></figure>
+<h2 id="Partial-Waves-sum-rules-positivity-and-null-constraints"><a href="#Partial-Waves-sum-rules-positivity-and-null-constraints" class="headerlink" title="Partial Waves: sum rules, positivity and null constraints"></a>Partial Waves: sum rules, positivity and null constraints</h2><p><strong>Exercise 1.</strong><br>We have shown this identity in Exercise 4 in section 1. </p>
+<p><strong>Exercise 2.</strong><br>From the definition of the Wilson coefficients$$
+\mathcal{W}^{(\delta_0)}_{n-m,m} \equiv \int_{\delta_0+\frac{2\mu}{3}}^\infty \frac{ds_1}{s_1} \Phi(s_1) \sum_{\ell=0}^\infty (2\ell+2\alpha) a_{\ell}(s_1) \mathcal{B}_{n,m}^{(\ell)}(s_1)\,,
+$$for $n\ge 1$. When the shift $\delta_0 = 0$, the amplitude can be expanded in terms of Wilson coefficients$$
+M_{low}(s_1,s_2) = \sum_{p,q=0}^\infty \mathcal{W}^{(0)}_{p,q}x^py^q\,.
+$$Because the amplitude should be local, we obtain the null constraint $\mathcal{W}_{n-m,m}^{(0)} = 0$ for $n-m&lt;0$. &#x3D;&#x3D;We further assume that the theory is gapped, so the sum-rule integral between $2\mu/3$ and $\delta_0+2\mu/3$ vanishes for large $\delta_0$.&#x3D;&#x3D; Therefore we have $\mathcal{W}_{n-m,m}^{(\delta_0)} = 0$ for $n-m&lt;0$. Expanding the sum rule in the large-$\delta_0$ limit, we obtain$$
+D_{\ell,\alpha}^{(n,m)} = \sum_{j=0}^m \frac{(-4)^j (-\tfrac{\ell}{2})_j (\alpha+\tfrac{\ell}{2})_{j}}{(\alpha+\tfrac12)_{j}} \frac{(3j-m-2n)\Gamma(m-n)}{j!(m-j)!(j-n)!}\,,
+$$where $\alpha=(d-3)/2$, and$$
+\int_{\delta_0}^\infty \frac{ds_1}{s_1^{\alpha+1/2}} \sum_{\ell=2}^\infty (2\ell+2\alpha)a_\ell(s_1) \frac{C_{\ell}^{(\alpha)}(1)}\pi \frac{D_{\ell,\alpha}^{(n,m)}}{s_1^{2n+m}} = 0\,.
+$$The exercise asks us to do the expansion on the spin-2 amplitude directly and find the null constraints.</p>
+<figure class="highlight mathematica"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"><span class="variable">Dnm</span><span class="punctuation">[</span><span class="type">n_</span><span class="operator">,</span> <span class="type">m_</span><span class="operator">,</span> <span class="type">l_</span><span class="operator">,</span> <span class="type">a_</span><span class="punctuation">]</span> <span class="operator">:=</span> </span><br><span class="line">  <span class="built_in">Sum</span><span class="punctuation">[</span><span class="punctuation">(</span><span class="punctuation">(</span><span class="operator">-</span><span class="number">4</span><span class="punctuation">)</span><span class="operator">^</span><span class="variable">j</span><span class="operator">*</span><span class="built_in">Pochhammer</span><span class="punctuation">[</span><span class="operator">-</span><span class="variable">l</span><span class="operator">/</span><span class="number">2</span><span class="operator">,</span> <span class="variable">j</span><span class="punctuation">]</span><span class="operator">*</span><span class="built_in">Pochhammer</span><span class="punctuation">[</span><span class="variable">a</span> <span class="operator">+</span> <span class="variable">l</span><span class="operator">/</span><span class="number">2</span><span class="operator">,</span> <span class="variable">j</span><span class="punctuation">]</span><span class="punctuation">)</span><span class="operator">/</span></span><br><span class="line">    <span class="built_in">Pochhammer</span><span class="punctuation">[</span><span class="variable">a</span> <span class="operator">+</span> <span class="number">1</span><span class="operator">/</span><span class="number">2</span><span class="operator">,</span> <span class="variable">j</span><span class="punctuation">]</span><span class="operator">*</span><span class="punctuation">(</span><span class="punctuation">(</span><span class="number">3</span> <span class="variable">j</span> <span class="operator">-</span> <span class="variable">m</span> <span class="operator">-</span> <span class="number">2</span> <span class="variable">n</span><span class="punctuation">)</span> <span class="built_in">Gamma</span><span class="punctuation">[</span><span class="variable">m</span> <span class="operator">-</span> <span class="variable">n</span><span class="punctuation">]</span><span class="punctuation">)</span><span class="operator">/</span><span class="punctuation">(</span></span><br><span class="line">    <span class="variable">j</span><span class="operator">!*</span><span class="punctuation">(</span><span class="variable">m</span> <span class="operator">-</span> <span class="variable">j</span><span class="punctuation">)</span><span class="operator">!</span> <span class="punctuation">(</span><span class="variable">j</span> <span class="operator">-</span> <span class="variable">n</span><span class="punctuation">)</span><span class="operator">!</span><span class="punctuation">)</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">j</span><span class="operator">,</span> <span class="number">0</span><span class="operator">,</span> <span class="variable">m</span><span class="punctuation">&#125;</span><span class="punctuation">]</span><span class="operator">;</span></span><br><span class="line"><span class="variable">Dnm</span><span class="punctuation">[</span><span class="number">1</span><span class="operator">,</span> <span class="number">2</span><span class="operator">,</span> <span class="number">2</span><span class="operator">,</span> <span class="number">1</span><span class="operator">/</span><span class="number">2</span><span class="punctuation">]</span> <span class="operator">//</span> <span class="built_in">FullSimplify</span></span><br><span class="line"></span><br><span class="line"><span class="variable">PJ</span><span class="punctuation">[</span><span class="type">d_</span><span class="operator">,</span> <span class="type">J_</span><span class="operator">,</span> <span class="type">x_</span><span class="punctuation">]</span> <span class="operator">:=</span> </span><br><span class="line">  <span class="built_in">If</span><span class="punctuation">[</span><span class="variable">d</span> <span class="operator">==</span> <span class="number">3</span><span class="operator">,</span> <span class="built_in">ChebyshevT</span><span class="punctuation">[</span><span class="variable">J</span><span class="operator">,</span> <span class="variable">x</span><span class="punctuation">]</span><span class="operator">,</span><span class="comment">(*\[Lambda]\[RightArrow]0 limit*)</span></span><br><span class="line">   <span class="built_in">GegenbauerC</span><span class="punctuation">[</span><span class="variable">J</span><span class="operator">,</span> <span class="punctuation">(</span><span class="variable">d</span> <span class="operator">-</span> <span class="number">3</span><span class="punctuation">)</span><span class="operator">/</span><span class="number">2</span><span class="operator">,</span> <span class="variable">x</span><span class="punctuation">]</span><span class="operator">/</span><span class="built_in">GegenbauerC</span><span class="punctuation">[</span><span class="variable">J</span><span class="operator">,</span> <span class="punctuation">(</span><span class="variable">d</span> <span class="operator">-</span> <span class="number">3</span><span class="punctuation">)</span><span class="operator">/</span><span class="number">2</span><span class="operator">,</span> <span class="number">1</span><span class="punctuation">]</span><span class="punctuation">]</span><span class="operator">;</span></span><br><span class="line"><span class="variable">Hker</span><span class="punctuation">[</span><span class="type">sp_</span><span class="operator">,</span> <span class="type">a_</span><span class="operator">,</span> <span class="type">x_</span><span class="punctuation">]</span> <span class="operator">:=</span> <span class="punctuation">(</span><span class="variable">x</span> <span class="punctuation">(</span><span class="number">2</span> <span class="variable">sp</span> <span class="operator">-</span> <span class="number">3</span> <span class="variable">a</span><span class="punctuation">)</span><span class="punctuation">)</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">sp</span><span class="operator">^</span><span class="number">3</span> <span class="operator">-</span> <span class="variable">x</span> <span class="punctuation">(</span><span class="variable">sp</span> <span class="operator">-</span> <span class="variable">a</span><span class="punctuation">)</span><span class="punctuation">)</span><span class="operator">;</span></span><br><span class="line"><span class="variable">integrand</span><span class="punctuation">[</span><span class="type">sp_</span><span class="operator">,</span> <span class="type">a_</span><span class="operator">,</span> <span class="type">d_</span><span class="operator">,</span> <span class="type">l_</span><span class="operator">,</span> <span class="type">x_</span><span class="punctuation">]</span> <span class="operator">:=</span> </span><br><span class="line">  <span class="variable">PJ</span><span class="punctuation">[</span><span class="variable">d</span><span class="operator">,</span> <span class="variable">l</span><span class="operator">,</span> <span class="built_in">Sqrt</span><span class="punctuation">[</span><span class="punctuation">(</span><span class="variable">sp</span> <span class="operator">+</span> <span class="number">3</span> <span class="variable">a</span><span class="punctuation">)</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">sp</span> <span class="operator">-</span> <span class="variable">a</span><span class="punctuation">)</span><span class="punctuation">]</span><span class="punctuation">]</span><span class="operator">*</span><span class="punctuation">(</span><span class="number">2</span><span class="operator">*</span><span class="variable">l</span> <span class="operator">+</span> <span class="punctuation">(</span><span class="variable">d</span> <span class="operator">-</span> <span class="number">3</span><span class="punctuation">)</span><span class="punctuation">)</span><span class="operator">*</span><span class="variable">Hker</span><span class="punctuation">[</span><span class="variable">sp</span><span class="operator">,</span> <span class="variable">a</span><span class="operator">,</span> <span class="variable">x</span><span class="punctuation">]</span><span class="operator">/</span></span><br><span class="line">   <span class="variable">sp</span><span class="operator">;</span></span><br><span class="line"><span class="built_in">SeriesCoefficient</span><span class="punctuation">[</span></span><br><span class="line"> <span class="built_in">SeriesCoefficient</span><span class="punctuation">[</span><span class="variable">integrand</span><span class="punctuation">[</span><span class="variable">sp</span><span class="operator">,</span> <span class="variable">y</span><span class="operator">/</span><span class="variable">x</span><span class="operator">,</span> <span class="number">4</span><span class="operator">,</span> <span class="number">2</span><span class="operator">,</span> <span class="variable">x</span><span class="punctuation">]</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">y</span><span class="operator">,</span> <span class="number">0</span><span class="operator">,</span> <span class="number">2</span><span class="punctuation">&#125;</span><span class="punctuation">]</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">x</span><span class="operator">,</span> <span class="number">0</span><span class="operator">,</span> <span class="operator">-</span><span class="number">1</span><span class="punctuation">&#125;</span><span class="punctuation">]</span></span><br></pre></td></tr></table></figure>
+<p><strong>Exercise 3.</strong><br>For four dilaton type II superstring tree amplitude is given by$$
+M(s_1,s_2) = -\frac{\Gamma(-s_1)\Gamma(-s_2)\Gamma(s_1+s_2)}{\Gamma(1+s_1)\Gamma(s_2+1)\Gamma(-s_1-s_2+1)}\,,
+$$We can use the inequality$$
+\mathcal{W}_{n,0}^{(\delta_0)} \le \frac1{(\delta_0+\tfrac{2\mu}3)^2}\mathcal{W}_{n-1,0}^{(\delta_0)}\,,
+$$to find the upper bound of $\delta_0$ for the theory, in other words, the first massive pole of the amplitude or <em>the largest mass gap we can have</em>. The question now becomes how to extract powers of $x$ and $y$ from a function of $s_1$ and $s_2$. </p>
+<p>First of all, the amplitude is fully crossing-symmetric, so it must be homogeneous in $s_1$ and $s_2$. That is, $M(es_1,es_2) = e^n M(s_1,s_2)$. Under the scaling, we have$$
+x \equiv -(s_1s_2+s_1s_3+s_1s_2) \to e^2x\,,\quad y\equiv -s_1s_2s_3 \to e^3y.
+$$Therefore, we must have$$
+M_{low}(x,y) \equiv \sum_{p,q\ge0} \mathcal{W}_{p,q}x^p y^q\to e^{2p+3q}M_{low}(x,y)\,,
+$$thus $n = 2p+3q$. Therefore, we can extract the coefficient of $e$ of degree $n$ from $M(es_1,es_2)$, and match on the possible pairs $(p, q)$. </p>
+<p>We therefore have$$
+\mathcal M(s_1,s_2)=-\frac1y+2\zeta(3)+2\zeta(5)\,x+\cdots,\qquad
+\mathcal{W}_{0,0} = +2\zeta(3)\,,\quad \mathcal{W}_{1,0} = +2\zeta(5).
+$$Both signs must be positive: $\mathcal W_{n,0}$ are averages of a positive spectral density, so a negative $\mathcal W_{0,0}$ would already signal a sign slip. (My first attempt had $-2\zeta(3)$ and $-2\zeta(5)$; the slip comes from the convention $y=-s_1s_2s_3$, e.g. $\sum_i s_i^3=3s_1s_2s_3=-3y$.) Numerical check at $(s_1,s_2)=(0.001,0.0015)$: the exact $\mathcal M+1/y=2.4041236$ matches $2\zeta(3)+2\zeta(5)x=2.4041237$.</p>
+<p>The inequality gives$$
+\delta_0 \le 1.07668.
+$$The bound only depends on the ratio $\sqrt{\zeta(3)/\zeta(5)}$, so it is unaffected by the overall sign.</p>
+<p><strong>Exercise 4.</strong><br>The footnote 27 reads</p>
+<blockquote>
+<p>In the large $\ell$ limit, $C_{\ell}^{(\alpha)}(1) D_{\ell,\alpha}^{(n,m)} \sim \ell^{2m+2\alpha-1}$. Convergence of the sum in (11) implies $a_\ell\sim\frac1{\ell^{2m+2\alpha+2}}$, for all $m$. Therefore, $a_\ell$ is superpolynomially suppressed in $\ell$.</p>
+</blockquote>
+<p>At large $\ell$ limit, the integrand in the sum becomes$$
+(2\ell+2\alpha)a_\ell\frac{C_\ell^{(\alpha)}(1)}{\pi}\frac{D_{\ell,\alpha}^{(n,m)}}{s_1^{2n+m}}\to2\ell^{2m+2\alpha}\,a_\ell\,,
+$$so the summation in $\ell$ converges if $a_\ell\sim\ell^{2m+2\alpha-2}$ as the footnote claims.</p>
+<h2 id="Translating-to-Pasiecznik’s-gravity-sum-rules"><a href="#Translating-to-Pasiecznik’s-gravity-sum-rules" class="headerlink" title="Translating to Pasiecznik’s gravity sum rules"></a>Translating to Pasiecznik’s gravity sum rules</h2><p><strong>Exercise 1.</strong><br>The code of low-energy ansatz in terms of $x$ and $y$.</p>
+<figure class="highlight mathematica"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line"><span class="variable">Mfwdlow</span><span class="punctuation">[</span><span class="type">x_</span><span class="operator">,</span> <span class="type">a_</span><span class="operator">,</span> <span class="type">Nmax_Integer</span><span class="punctuation">]</span> <span class="operator">:=</span> <span class="built_in">Module</span><span class="punctuation">[</span><span class="punctuation">&#123;</span><span class="variable">y</span> <span class="operator">=</span> <span class="variable">a</span> <span class="variable">x</span><span class="punctuation">&#125;</span><span class="operator">,</span></span><br><span class="line">   <span class="built_in">Sum</span><span class="punctuation">[</span><span class="built_in">Sum</span><span class="punctuation">[</span></span><br><span class="line">		   <span class="variable">g</span><span class="punctuation">[</span><span class="variable">i</span><span class="operator">,</span> <span class="variable">j</span><span class="punctuation">]</span><span class="operator">*</span> <span class="variable">x</span><span class="operator">^</span><span class="variable">i</span><span class="operator">*</span> <span class="variable">y</span><span class="operator">^</span><span class="variable">j</span></span><br><span class="line">		   <span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">i</span><span class="operator">,</span> <span class="number">0</span><span class="operator">,</span> <span class="variable">Nmax</span> <span class="operator">-</span> <span class="variable">j</span><span class="punctuation">&#125;</span><span class="punctuation">]</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">j</span><span class="operator">,</span> <span class="number">0</span><span class="operator">,</span> <span class="variable">Nmax</span><span class="punctuation">&#125;</span></span><br><span class="line">		   <span class="punctuation">]</span></span><br><span class="line">	<span class="punctuation">]</span><span class="operator">;</span></span><br><span class="line">	</span><br><span class="line"><span class="variable">ker</span><span class="punctuation">[</span><span class="type">k_</span><span class="operator">,</span> <span class="type">a_</span><span class="operator">,</span> <span class="type">Nmax_</span><span class="punctuation">]</span> <span class="operator">:=</span> <span class="built_in">Residue</span><span class="punctuation">[</span></span><br><span class="line">	<span class="variable">Mfwdlow</span><span class="punctuation">[</span><span class="punctuation">(</span><span class="operator">-</span><span class="number">27</span> <span class="variable">a</span><span class="operator">^</span><span class="number">2</span> <span class="variable">z</span><span class="operator">^</span><span class="number">3</span><span class="punctuation">)</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">z</span><span class="operator">^</span><span class="number">3</span> <span class="operator">-</span> <span class="number">1</span><span class="punctuation">)</span><span class="operator">^</span><span class="number">2</span><span class="operator">,</span> <span class="variable">a</span><span class="operator">,</span> <span class="variable">Nmax</span><span class="punctuation">]</span><span class="operator">*</span><span class="punctuation">(</span><span class="number">1</span> <span class="operator">+</span> <span class="variable">z</span><span class="operator">^</span><span class="number">3</span><span class="punctuation">)</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">z</span> <span class="punctuation">(</span><span class="number">1</span> <span class="operator">-</span> <span class="variable">z</span><span class="operator">^</span><span class="number">3</span><span class="punctuation">)</span><span class="punctuation">)</span><span class="operator">*</span><span class="punctuation">(</span><span class="number">1</span><span class="operator">/</span><span class="punctuation">(</span><span class="punctuation">(</span><span class="operator">-</span><span class="number">27</span> <span class="variable">a</span><span class="operator">^</span><span class="number">2</span> <span class="variable">z</span><span class="operator">^</span><span class="number">3</span><span class="punctuation">)</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">z</span><span class="operator">^</span><span class="number">3</span> <span class="operator">-</span> <span class="number">1</span><span class="punctuation">)</span><span class="operator">^</span><span class="number">2</span><span class="punctuation">)</span><span class="punctuation">)</span><span class="operator">^</span><span class="punctuation">(</span><span class="variable">k</span><span class="operator">/</span><span class="number">2</span><span class="punctuation">)</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">z</span><span class="operator">,</span> <span class="number">0</span><span class="punctuation">&#125;</span></span><br><span class="line"><span class="punctuation">]</span><span class="operator">;</span></span><br><span class="line">    </span><br><span class="line"><span class="variable">ker</span><span class="punctuation">[</span><span class="number">6</span><span class="operator">,</span> <span class="variable">a</span><span class="operator">,</span> <span class="number">9</span><span class="punctuation">]</span> <span class="operator">/.</span> <span class="punctuation">&#123;</span><span class="variable">a</span> <span class="operator">-&gt;</span> <span class="operator">-</span><span class="variable">p</span><span class="operator">^</span><span class="number">2</span><span class="punctuation">&#125;</span> <span class="operator">//</span> <span class="built_in">FullSimplify</span></span><br></pre></td></tr></table></figure>
+
+<p>The output is</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">-p^6 g[0, 3] + p^4 g[1, 2] - p^2 g[2, 1] + g[3, 0]</span><br></pre></td></tr></table></figure>
+<p>The alternating signs are a basis effect, not an error. The dictionary is$$
+x=-(s_1s_2+s_2s_3+s_3s_1),\qquad y=-s_1s_2s_3,\qquad a=\frac{y}{x}=-p^2,
+$$so $y=-p^2x$, $stu=-y=+p^2x$ and $s^2+t^2+u^2=2x$. Pasiecznik builds the ansatz from $X=s^2+t^2+u^2=2x$ and $Y=stu=-y$, so matching monomials $g_{(i,j)}X^iY^j=g_{(i,j)}2^i(-1)^jx^iy^j$ gives $g[i,j]=2^i(-1)^j g_{(i,j)}$:</p>
+<table>
+<thead>
+<tr>
+<th>my coefficient</th>
+<th>equals</th>
+<th>term in output</th>
+<th>becomes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>$g[3,0]$</td>
+<td>$8g_6$</td>
+<td>$g[3,0]$</td>
+<td>$8g_6$</td>
+</tr>
+<tr>
+<td>$g[2,1]$</td>
+<td>$-4g_7$</td>
+<td>$-p^2g[2,1]$</td>
+<td>$+4p^2g_7$</td>
+</tr>
+<tr>
+<td>$g[1,2]$</td>
+<td>$2g_8'$</td>
+<td>$+p^4g[1,2]$</td>
+<td>$+2p^4g_8'$</td>
+</tr>
+<tr>
+<td>$g[0,3]$</td>
+<td>$-g_9'$</td>
+<td>$-p^6g[0,3]$</td>
+<td>$+p^6g_9'$</td>
+</tr>
+</tbody></table>
+<p>i.e. $8g_6+4p^2g_7+2p^4g_8'+p^6g_9'$, in agreement with Pasiecznik. To get his couplings directly, use the ansatz</p>
+<figure class="highlight mathematica"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="variable">Mlow</span><span class="punctuation">[</span><span class="type">x_</span><span class="operator">,</span> <span class="type">a_</span><span class="operator">,</span> <span class="type">Nmax_Integer</span><span class="punctuation">]</span> <span class="operator">:=</span> <span class="built_in">Module</span><span class="punctuation">[</span><span class="punctuation">&#123;</span><span class="variable">y</span> <span class="operator">=</span> <span class="variable">a</span> <span class="variable">x</span><span class="punctuation">&#125;</span><span class="operator">,</span></span><br><span class="line">  <span class="built_in">Sum</span><span class="punctuation">[</span><span class="variable">g</span><span class="punctuation">[</span><span class="variable">i</span><span class="operator">,</span> <span class="variable">j</span><span class="punctuation">]</span> <span class="punctuation">(</span><span class="number">2</span> <span class="variable">x</span><span class="punctuation">)</span><span class="operator">^</span><span class="variable">i</span> <span class="punctuation">(</span><span class="operator">-</span><span class="variable">y</span><span class="punctuation">)</span><span class="operator">^</span><span class="variable">j</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">j</span><span class="operator">,</span> <span class="number">0</span><span class="operator">,</span> <span class="variable">Nmax</span><span class="punctuation">&#125;</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">i</span><span class="operator">,</span> <span class="number">0</span><span class="operator">,</span> <span class="variable">Nmax</span> <span class="operator">-</span> <span class="variable">j</span><span class="punctuation">&#125;</span><span class="punctuation">]</span><span class="punctuation">]</span><span class="operator">;</span></span><br></pre></td></tr></table></figure>
+<p>Note: the truncation $i\le N_{\max}-j$ cuts on $i+j$ (the power of $x$), while “up to $g_9'$” means a cut on mass dimension, $2i+3j\le 9$. For a single residue this does not matter since $k$ fixes $i+j$, but it does for the full ansatz.</p>
+<p><strong>Exercise 2. and 3.</strong><br>The code is </p>
+<figure class="highlight mathematica"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="variable">Ker</span><span class="punctuation">[</span><span class="type">k_</span><span class="punctuation">]</span> <span class="operator">:=</span> <span class="punctuation">(</span><span class="punctuation">(</span><span class="number">2</span> <span class="variable">s</span> <span class="operator">+</span> <span class="number">3</span> <span class="variable">p</span><span class="operator">^</span><span class="number">2</span><span class="punctuation">)</span> <span class="punctuation">(</span><span class="variable">s</span> <span class="operator">+</span> <span class="variable">p</span><span class="operator">^</span><span class="number">2</span><span class="punctuation">)</span><span class="operator">^</span><span class="punctuation">(</span><span class="variable">k</span><span class="operator">/</span><span class="number">2</span> <span class="operator">-</span> <span class="number">1</span><span class="punctuation">)</span><span class="punctuation">)</span><span class="operator">/</span><span class="variable">s</span><span class="operator">^</span><span class="punctuation">(</span><span class="number">3</span> <span class="variable">k</span><span class="operator">/</span><span class="number">2</span> <span class="operator">+</span> <span class="number">1</span><span class="punctuation">)</span><span class="operator">;</span></span><br><span class="line"><span class="variable">PJ</span><span class="punctuation">[</span><span class="type">d_</span><span class="operator">,</span> <span class="type">J_</span><span class="operator">,</span> <span class="type">x_</span><span class="punctuation">]</span> <span class="operator">:=</span> </span><br><span class="line">  <span class="built_in">If</span><span class="punctuation">[</span><span class="variable">d</span> <span class="operator">==</span> <span class="number">3</span><span class="operator">,</span> <span class="built_in">ChebyshevT</span><span class="punctuation">[</span><span class="variable">J</span><span class="operator">,</span> <span class="variable">x</span><span class="punctuation">]</span><span class="operator">,</span><span class="comment">(*\[Lambda]\[RightArrow]0 limit*)</span></span><br><span class="line">   <span class="built_in">GegenbauerC</span><span class="punctuation">[</span><span class="variable">J</span><span class="operator">,</span> <span class="punctuation">(</span><span class="variable">d</span> <span class="operator">-</span> <span class="number">3</span><span class="punctuation">)</span><span class="operator">/</span><span class="number">2</span><span class="operator">,</span> <span class="variable">x</span><span class="punctuation">]</span><span class="operator">/</span><span class="built_in">GegenbauerC</span><span class="punctuation">[</span><span class="variable">J</span><span class="operator">,</span> <span class="punctuation">(</span><span class="variable">d</span> <span class="operator">-</span> <span class="number">3</span><span class="punctuation">)</span><span class="operator">/</span><span class="number">2</span><span class="operator">,</span> <span class="number">1</span><span class="punctuation">]</span><span class="punctuation">]</span><span class="operator">;</span></span><br><span class="line">   </span><br><span class="line"><span class="built_in">Series</span><span class="punctuation">[</span><span class="variable">Ker</span><span class="punctuation">[</span><span class="number">2</span><span class="punctuation">]</span><span class="operator">*</span><span class="variable">PJ</span><span class="punctuation">[</span><span class="number">4</span><span class="operator">,</span> <span class="variable">J</span><span class="operator">,</span> <span class="built_in">Sqrt</span><span class="punctuation">[</span><span class="punctuation">(</span><span class="variable">s</span> <span class="operator">-</span> <span class="number">3</span> <span class="variable">p</span><span class="operator">^</span><span class="number">2</span><span class="punctuation">)</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">s</span> <span class="operator">+</span> <span class="variable">p</span><span class="operator">^</span><span class="number">2</span><span class="punctuation">)</span><span class="punctuation">]</span><span class="punctuation">]</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">p</span><span class="operator">,</span> <span class="number">0</span><span class="operator">,</span> <span class="number">4</span><span class="punctuation">&#125;</span><span class="punctuation">]</span></span><br></pre></td></tr></table></figure>
+<p>The output is</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">2/s^3+((<span class="number">3</span>-<span class="number">2</span> J (<span class="number">1</span>+J)) p^2)/s^4+(J (1+J) (-8+J+J^2) p^4)/(2 s^5)+O[p]^5</span><br></pre></td></tr></table></figure>
+<p>In my basis, $y=-p^2x$, so the left side of the $k=2$ sum rule is $\frac{8\pi G}{p^2}+\mathcal W_{1,0}-p^2\,\mathcal W_{0,1}$. Matching powers of $p$:</p>
+<ul>
+<li>$p^0$: $\mathcal{W}_{1,0} = \langle\frac2{m^4}\rangle$;</li>
+<li>$p^2$: $\mathcal{W}_{0,1} = \langle\frac{2J(J+1)-3}{m^6}\rangle$. In Pasiecznik’s&#x2F;CMRS basis ($Y=stu=-y$), the left side is $\frac{8\pi G}{p^2}+2g_2+p^2g_3$, which gives $g_3=\langle\frac{3-2J(J+1)}{m^6}\rangle=-\mathcal W_{0,1}$. Consistency check: the CMRS bound $g_3\le 3g_2/M^2$ follows from $3-2J(J+1)\le3$, so it is a statement about the $stu$ coefficient $g_3$;</li>
+<li>$p^4$: the left side has no $p^4$ term, so the sum rule gives the null constraint$$
+\Big\langle \frac{J(J+1)(J^2+J-8)}{2m^8}\Big\rangle=0 .
+$$</li>
+</ul>
+<p><strong>Exercise 4.</strong><br>The amplitude is$$
+M(x,y) = \sum_i \frac{s_i}{M^2-s_i} = \frac{2x}{M^4}-\frac{3y}{M^6}+\frac{2x^2}{M^8}+\cdots\,,
+$$which follows from $s/(M^2-s)=\sum_{n\ge1}s^n/M^{2n}$ and the power sums at $s_1+s_2+s_3=0$:$$
+\sum_i s_i=0,\qquad \sum_i s_i^2=2x,\qquad \sum_i s_i^3=3s_1s_2s_3=-3y,\qquad \sum_i s_i^4=2x^2 .
+$$(Check with $(1,2,-3)$: $\sum s_i^3=-18$ and $y=6$.) My first attempt had $+3y/M^6$. With $y=ax$, the $k=2$ slice is$$
+\frac{2}{M^4}-\frac{3a}{M^6}=\frac{2M^2+3p^2}{M^6}\,.
+$$The other side: since $\frac{s}{M^2-s}=-1+\frac{M^2}{M^2-s}$, the discontinuity is $\pi M^2\delta(\sigma-M^2)$, and$$
+\frac1\pi\int d\sigma\;\pi M^2\delta(\sigma-M^2)\,\frac{2\sigma+3p^2}{\sigma^4}=\frac{2M^2+3p^2}{M^6},
+$$so both sides agree.</p>
+<p>We use the following code</p>
+<figure class="highlight mathematica"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line"><span class="variable">Amp</span><span class="punctuation">[</span><span class="type">s1_</span><span class="operator">,</span> <span class="type">s2_</span><span class="punctuation">]</span> <span class="operator">:=</span> <span class="built_in">Module</span><span class="punctuation">[</span><span class="punctuation">&#123;</span><span class="variable">s3</span> <span class="operator">=</span> <span class="operator">-</span><span class="variable">s2</span> <span class="operator">-</span> <span class="variable">s1</span><span class="punctuation">&#125;</span><span class="operator">,</span></span><br><span class="line">   <span class="variable">s1</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">M</span><span class="operator">^</span><span class="number">2</span> <span class="operator">-</span> <span class="variable">s1</span><span class="punctuation">)</span> <span class="operator">+</span> <span class="variable">s2</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">M</span><span class="operator">^</span><span class="number">2</span> <span class="operator">-</span> <span class="variable">s2</span><span class="punctuation">)</span> <span class="operator">+</span> <span class="variable">s3</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">M</span><span class="operator">^</span><span class="number">2</span> <span class="operator">-</span> <span class="variable">s3</span><span class="punctuation">)</span></span><br><span class="line">   <span class="punctuation">]</span><span class="operator">;</span></span><br><span class="line"><span class="built_in">Series</span><span class="punctuation">[</span><span class="variable">Amp</span><span class="punctuation">[</span><span class="variable">e</span> <span class="variable">s1</span><span class="operator">,</span> <span class="variable">e</span> <span class="variable">s2</span><span class="punctuation">]</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">e</span><span class="operator">,</span> <span class="number">0</span><span class="operator">,</span> <span class="number">4</span><span class="punctuation">&#125;</span><span class="punctuation">]</span></span><br><span class="line"></span><br><span class="line"><span class="variable">amp</span><span class="punctuation">[</span><span class="type">x_</span><span class="operator">,</span> <span class="type">a_</span><span class="punctuation">]</span> <span class="operator">:=</span> <span class="built_in">Module</span><span class="punctuation">[</span><span class="punctuation">&#123;</span><span class="variable">y</span> <span class="operator">=</span> <span class="variable">a</span> <span class="variable">x</span><span class="punctuation">&#125;</span><span class="operator">,</span></span><br><span class="line">   <span class="punctuation">(</span><span class="number">2</span> <span class="variable">x</span><span class="punctuation">)</span><span class="operator">/</span><span class="variable">M</span><span class="operator">^</span><span class="number">4</span> <span class="operator">-</span> <span class="punctuation">(</span><span class="number">3</span> <span class="variable">y</span><span class="punctuation">)</span><span class="operator">/</span><span class="variable">M</span><span class="operator">^</span><span class="number">6</span> <span class="operator">+</span> <span class="punctuation">(</span><span class="number">2</span> <span class="variable">x</span><span class="operator">^</span><span class="number">2</span><span class="punctuation">)</span><span class="operator">/</span><span class="variable">M</span><span class="operator">^</span><span class="number">8</span><span class="punctuation">]</span><span class="operator">;</span></span><br><span class="line"><span class="variable">ker1</span><span class="punctuation">[</span><span class="type">k_</span><span class="operator">,</span> <span class="type">a_</span><span class="punctuation">]</span> <span class="operator">:=</span> </span><br><span class="line">  <span class="built_in">Residue</span><span class="punctuation">[</span><span class="variable">amp</span><span class="punctuation">[</span><span class="punctuation">(</span><span class="operator">-</span><span class="number">27</span> <span class="variable">a</span><span class="operator">^</span><span class="number">2</span> <span class="variable">z</span><span class="operator">^</span><span class="number">3</span><span class="punctuation">)</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">z</span><span class="operator">^</span><span class="number">3</span> <span class="operator">-</span> <span class="number">1</span><span class="punctuation">)</span><span class="operator">^</span><span class="number">2</span><span class="operator">,</span> <span class="variable">a</span><span class="punctuation">]</span><span class="operator">*</span><span class="punctuation">(</span><span class="number">1</span> <span class="operator">+</span> <span class="variable">z</span><span class="operator">^</span><span class="number">3</span><span class="punctuation">)</span><span class="operator">/</span><span class="punctuation">(</span></span><br><span class="line">    <span class="variable">z</span> <span class="punctuation">(</span><span class="number">1</span> <span class="operator">-</span> <span class="variable">z</span><span class="operator">^</span><span class="number">3</span><span class="punctuation">)</span><span class="punctuation">)</span><span class="operator">*</span><span class="punctuation">(</span><span class="number">1</span><span class="operator">/</span><span class="punctuation">(</span><span class="punctuation">(</span><span class="operator">-</span><span class="number">27</span> <span class="variable">a</span><span class="operator">^</span><span class="number">2</span> <span class="variable">z</span><span class="operator">^</span><span class="number">3</span><span class="punctuation">)</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">z</span><span class="operator">^</span><span class="number">3</span> <span class="operator">-</span> <span class="number">1</span><span class="punctuation">)</span><span class="operator">^</span><span class="number">2</span><span class="punctuation">)</span><span class="punctuation">)</span><span class="operator">^</span><span class="punctuation">(</span><span class="variable">k</span><span class="operator">/</span><span class="number">2</span><span class="punctuation">)</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">z</span><span class="operator">,</span> <span class="number">0</span><span class="punctuation">&#125;</span><span class="punctuation">]</span><span class="operator">;</span></span><br><span class="line"></span><br><span class="line"><span class="variable">ker1</span><span class="punctuation">[</span><span class="number">2</span><span class="operator">,</span> <span class="operator">-</span><span class="variable">p</span><span class="operator">^</span><span class="number">2</span><span class="punctuation">]</span> <span class="operator">//</span> <span class="built_in">Simplify</span>   <span class="comment">(* (2 M^2 + 3 p^2)/M^6 *)</span></span><br></pre></td></tr></table></figure>
+<p>A safer route that avoids converting to $x,y$ by hand: feed the amplitude in $s_i$ through the cubic map.</p>
+<figure class="highlight mathematica"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="variable">w</span> <span class="operator">=</span> <span class="built_in">Exp</span><span class="punctuation">[</span><span class="number">2</span> <span class="built_in">Pi</span> <span class="built_in">I</span><span class="operator">/</span><span class="number">3</span><span class="punctuation">]</span><span class="operator">;</span></span><br><span class="line"><span class="variable">sk</span><span class="punctuation">[</span><span class="type">k_</span><span class="operator">,</span> <span class="type">z_</span><span class="operator">,</span> <span class="type">a_</span><span class="punctuation">]</span> <span class="operator">:=</span> <span class="variable">a</span> <span class="operator">-</span> <span class="variable">a</span> <span class="punctuation">(</span><span class="variable">z</span> <span class="operator">-</span> <span class="variable">w</span><span class="operator">^</span><span class="punctuation">(</span><span class="variable">k</span> <span class="operator">-</span> <span class="number">1</span><span class="punctuation">)</span><span class="punctuation">)</span><span class="operator">^</span><span class="number">3</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">z</span><span class="operator">^</span><span class="number">3</span> <span class="operator">-</span> <span class="number">1</span><span class="punctuation">)</span><span class="operator">;</span></span><br><span class="line"><span class="variable">toy</span><span class="punctuation">[</span><span class="type">s1_</span><span class="operator">,</span> <span class="type">s2_</span><span class="operator">,</span> <span class="type">s3_</span><span class="punctuation">]</span> <span class="operator">:=</span> <span class="variable">s1</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">M</span><span class="operator">^</span><span class="number">2</span> <span class="operator">-</span> <span class="variable">s1</span><span class="punctuation">)</span> <span class="operator">+</span> <span class="variable">s2</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">M</span><span class="operator">^</span><span class="number">2</span> <span class="operator">-</span> <span class="variable">s2</span><span class="punctuation">)</span> <span class="operator">+</span> <span class="variable">s3</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">M</span><span class="operator">^</span><span class="number">2</span> <span class="operator">-</span> <span class="variable">s3</span><span class="punctuation">)</span><span class="operator">;</span></span><br><span class="line"><span class="built_in">K</span><span class="punctuation">[</span><span class="type">k_</span><span class="operator">,</span> <span class="type">z_</span><span class="operator">,</span> <span class="type">p2_</span><span class="punctuation">]</span> <span class="operator">:=</span> <span class="punctuation">(</span><span class="number">1</span> <span class="operator">+</span> <span class="variable">z</span><span class="operator">^</span><span class="number">3</span><span class="punctuation">)</span><span class="operator">/</span><span class="punctuation">(</span><span class="variable">z</span> <span class="punctuation">(</span><span class="number">1</span> <span class="operator">-</span> <span class="variable">z</span><span class="operator">^</span><span class="number">3</span><span class="punctuation">)</span><span class="punctuation">)</span> <span class="punctuation">(</span><span class="operator">-</span><span class="number">27</span> <span class="variable">p2</span><span class="operator">^</span><span class="number">2</span> <span class="variable">z</span><span class="operator">^</span><span class="number">3</span><span class="operator">/</span><span class="punctuation">(</span><span class="number">1</span> <span class="operator">-</span> <span class="variable">z</span><span class="operator">^</span><span class="number">3</span><span class="punctuation">)</span><span class="operator">^</span><span class="number">2</span><span class="punctuation">)</span><span class="operator">^</span><span class="punctuation">(</span><span class="operator">-</span><span class="variable">k</span><span class="operator">/</span><span class="number">2</span><span class="punctuation">)</span><span class="operator">;</span></span><br><span class="line"><span class="built_in">Simplify</span><span class="operator">@</span><span class="built_in">Residue</span><span class="punctuation">[</span><span class="built_in">Simplify</span><span class="punctuation">[</span><span class="built_in">K</span><span class="punctuation">[</span><span class="number">2</span><span class="operator">,</span> <span class="variable">z</span><span class="operator">,</span> <span class="variable">p2</span><span class="punctuation">]</span> <span class="variable">toy</span> <span class="operator">@@</span> <span class="built_in">Table</span><span class="punctuation">[</span><span class="variable">sk</span><span class="punctuation">[</span><span class="variable">j</span><span class="operator">,</span> <span class="variable">z</span><span class="operator">,</span> <span class="operator">-</span><span class="variable">p2</span><span class="punctuation">]</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">j</span><span class="operator">,</span> <span class="number">3</span><span class="punctuation">&#125;</span><span class="punctuation">]</span><span class="punctuation">]</span><span class="operator">,</span> <span class="punctuation">&#123;</span><span class="variable">z</span><span class="operator">,</span> <span class="number">0</span><span class="punctuation">&#125;</span><span class="punctuation">]</span></span><br><span class="line"><span class="comment">(* (2 M^2 + 3 p2)/M^6 *)</span></span><br></pre></td></tr></table></figure>
+<h2 id="Feynman-blocks-definition-worked-examples-closed-form"><a href="#Feynman-blocks-definition-worked-examples-closed-form" class="headerlink" title="Feynman blocks: definition, worked examples, closed form"></a>Feynman blocks: definition, worked examples, closed form</h2><p><strong>Exercise 1.</strong></p>
+]]></content>
+    <category term="research"/>
+    <category term="notes"/>
+    <category term="bootstrap"/>
+  </entry>
+  <entry>
+    <title>2026-12-17</title>
+    <link href="https://tingkaihsu.github.io/2026/12/23/2026-12-17/"/>
+    <id>https://tingkaihsu.github.io/2026/12/23/2026-12-17/</id>
+    <published>2026-12-24T01:30:24.029Z</published>
+    <updated>2026-12-24T01:30:24.029Z</updated>
+    <summary type="html"><![CDATA[<p>好久沒更新了。抵達蒙特婁的第一天外面下著雨 加上我們行李滿多的，所以叫了計程車先到我們民宿休息。下午出去買防風的外套 我們在地下城四處亂逛著，突然發現其實加完稅之後加拿大的物價大概比台灣貴20%左右，不過實際情況還是會根據商品有起伏。</p>]]></summary>
+    <content type="html"><![CDATA[<p>好久沒更新了。抵達蒙特婁的第一天外面下著雨 加上我們行李滿多的，所以叫了計程車先到我們民宿休息。下午出去買防風的外套 我們在地下城四處亂逛著，突然發現其實加完稅之後加拿大的物價大概比台灣貴20%左右，不過實際情況還是會根據商品有起伏。</p>
+]]></content>
+    <category term="life"/>
+    <category term="life_recording"/>
+  </entry>
+  <entry>
+    <title>2026-11-15</title>
+    <link href="https://tingkaihsu.github.io/2026/12/23/2026-11-15/"/>
+    <id>https://tingkaihsu.github.io/2026/12/23/2026-11-15/</id>
+    <published>2026-12-24T01:30:24.028Z</published>
+    <updated>2026-12-24T01:30:24.028Z</updated>
+    <summary type="html"><![CDATA[<p>這禮拜也做了不少事情，體感上挺累的哈哈。首先抓緊時間把租房的事情搞定了。</p>]]></summary>
+    <content type="html"><![CDATA[<p>這禮拜也做了不少事情，體感上挺累的哈哈。首先抓緊時間把租房的事情搞定了。</p>
+<h3 id="學校事務"><a href="#學校事務" class="headerlink" title="學校事務"></a>學校事務</h3><p>我發現了大事不妙的事情。關乎我的獎學金，因為今年的省級申請已經截止了，所以我可能會拿不到系上的補助款，目前我寫信去問祕書了，但是還沒收到回信。</p>
+<h3 id="生活事務"><a href="#生活事務" class="headerlink" title="生活事務"></a>生活事務</h3><p>租約的部分已經順利完成，生活方面剩下銀行開戶、手機門號、SIN申請以及駕照了。校園方面最重要的就是註冊、學生證、以及保險的問題。目前在台灣可以處理的就是一些有限的，但還是要抓緊時間好好做完。<br>再來說一下生活習慣吧</p>
+<ol>
+<li><p>我這周的周記有點拖拖拉拉 果然要養好習慣不簡單呢，在想可能要切換成手寫的筆記會不會比較好呢？</p>
+</li>
+<li><p>開車方面我覺得沒什麼問題 大致上開起來沒大包 算是在慢慢進步</p>
+</li>
+<li><p>廚藝上我感覺已經沒有再進步了QQ，不過宇廷教授是跟我說不用特別練拉哈哈，果然是跟我女友說的一樣時間到了就會透過溺水式的訓練來進步嗎？不過我還是要做好一些簡單的菜色。</p>
+</li>
+<li><p>運動，不知道為什麼在家就是有點懶得出門。</p>
+</li>
+</ol>
+<h3 id="關於研究方面"><a href="#關於研究方面" class="headerlink" title="關於研究方面"></a>關於研究方面</h3><p>這禮拜蠻多時間花在研究上的</p>
+]]></content>
+    <category term="life"/>
+    <category term="life_recording"/>
+  </entry>
+  <entry>
+    <title>Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)</title>
+    <link href="https://tingkaihsu.github.io/2026/12/21/2026-12-22/"/>
+    <id>https://tingkaihsu.github.io/2026/12/21/2026-12-22/</id>
+    <published>2026-12-21T16:00:00.000Z</published>
+    <updated>2026-12-21T16:00:00.000Z</updated>
+    <summary type="html"><![CDATA[<p>剛跟Caron-Huot教授討論完。簡短說明一下計畫。</p>]]></summary>
+    <content type="html"><![CDATA[<p>剛跟Caron-Huot教授討論完。簡短說明一下計畫。</p>
+<p>目前的打算是把one-loop correction做出來，同時用direct computation算出$a_J$。 然後去驗證double discontinuity formula for $a_J$ (bootstrap input is a pole at $\bar z = 1$)。 再來要去考慮one-loop contribution。</p>
+<h1 id="Free-Theory"><a href="#Free-Theory" class="headerlink" title="Free Theory"></a>Free Theory</h1><p>首先，講一下free theory會發生甚麼。取了light-cone limit $z\to0$下，dimension為$\Delta$的operator貢獻到four-pt correlator</p>
+<p>$$  
+G_0(u, v) = \sum_J a_J z^{\tau/2} k_{\beta}(\bar z),  
+$$</p>
+<p>where $\tau = \Delta-J$, $\beta = \Delta+J$, and $k_\beta(\bar z)$ is a hypergeometric function. 首先，the twist-two component in $G_0(z,\bar z)$ has a simple pole at $\bar z = 1$ at the tree-level order, and we know that the hypergeometric function contains logarithm divergence at $\bar z = 1$. For instance, $k_{2}(\bar z) = -\log(1-\bar z)$. The inconsistency of the divergence strength on both sides indicates that there should be an infinite sum of spin $J$ twist-two operators. In fact, if we treat the simple pole at $\bar z = 1$ as the bootstrap input, we can find the $a_J$ for the twist-two operator</p>
+<p>$$  
+a_J = \left(1+(-1)^J\right)\int_0^1 \frac{d\bar z}{\bar z^2}\, \kappa_\beta\, k_\beta(\bar z) \, \mathrm{dDisc} \frac{A\bar z}{\bar z-1}\,,\qquad \kappa_\beta=\frac{\Gamma(\beta/2)^4}{2\pi^2\,\Gamma(\beta-1)\Gamma(\beta)}\,,  
+$$</p>
+<p>where we assume the twist-two part $G_0(z,\bar z) \to \tfrac{Az\bar z}{\bar z-1}$ (up to terms regular at $\bar z=1$, with $A=-2$) at the light-cone limit and $\mathrm{dDisc}$ is defined as double discontinuity. Note that this formula only holds for $J\ge1$ due to the subtraction (similar to the subtraction in the dispersion relation in the S-matric bootstrap).</p>
+<p>The dDisc of a pure pole vanishes pointwise, so the integral is defined by continuing $\left(\tfrac{1-\bar z}{\bar z}\right)^p$ to $p=-1$.</p>
+<p>The next step is to check this formula by direct computation. With $O$ unit-normalized, the target is</p>
+<p>$$  
+a_J = \frac{4\,(J!)^2}{(2J)!}\quad (J\text{ even}),\qquad a_J=0\quad (J\text{ odd})\,.  
+$$</p>
+<h2 id="One-loop-Correction"><a href="#One-loop-Correction" class="headerlink" title="One-loop Correction"></a>One-loop Correction</h2><p>When we allow interactions such at Yang-Mills and $(\phi^\dagger\phi)^2$ theory, the reverse formula has corrections. For example, now the divergence as the bootstrap input can be (think about in terms of $u,v$ or $x_{12}^2,x_{34}^2$ first)</p>
+<p>$$  
+\mathrm{dDisc}\frac1{\bar z-1}\,,\ \mathrm{dDisc}\frac{\log u}{\bar z-1}\,,\ \mathrm{dDisc}\frac{\log v}{\bar z-1}\,,\ \mathrm{dDisc}\frac{\log u\log v}{\bar z-1}\,,  
+$$</p>
+<p>where $\log u\to\log(z\bar z)$ and $\log v\to\log(1-\bar z)$. Each channel gives at most one log at this order. Together with the tree-level pole, there are five kinds of divergences:</p>
+<p>$$  
+G \supset \frac{2u}{v}\Big[\,1 + a + b\log u + c\log v + d\,\log u\log v\,\Big]\,.  
+$$</p>
+<p>The coefficient of $\log z$ gives $\gamma_J$ and the rest gives the correction to $a_J$. With $S_1(J)=\sum_{n=1}^J \tfrac1n$ and $J\ge1$,</p>
+<p>$$  
+\gamma_J = 2b - 4d\,S_1(J)\,,\qquad \frac{\delta a_J}{a_J} = a - 2c\,S_1(J) + (\text{Jacobian term} \propto \gamma_J)\,.  
+$$</p>
+<p>So $d$ controls the $\log J$ growth, $d=-\Gamma_{\rm cusp}/2$. The contact diagram only gives $u\log u\log v$ without a pole, so it only contributes to $J=0$.</p>
+<p>On the other hand, there are four parameters that the inversion formula cannot determine</p>
+<p>$$  
+\lambda_R,\ g_R,\ a_{J=0}\,,\ \gamma_{J=0}\,,  
+$$</p>
+<p>where $\gamma_{J=0}=\gamma_O$, because the formula only holds for $J\ge1$ and the $J=0$ operator is $O$ itself. This indicates that the crossing symmetry is not fully exhausted in the inverse formula, which is the main topic of this research. For example, crossing $u\leftrightarrow v$ requires</p>
+<p>$$  
+b - c = \gamma_O\,.  
+$$</p>
+<p>At $g=0$, the explicit result is $b=d=0$, $c=-\gamma_O$, $a=-2\gamma_O$ with $\gamma_O=\lambda/8\pi^2$. The formula then works for $J\ge1$ (checked up to $J=10$) but fails at $J=0$:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>inversion formula continued to $J=0$</th>
+<th>explicit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>$\gamma_{J=0}$</td>
+<td>$0$</td>
+<td>$\gamma_O$</td>
+</tr>
+<tr>
+<td>$\delta a_{J=0}$</td>
+<td>$-8\gamma_O$</td>
+<td>$-12\gamma_O$</td>
+</tr>
+</tbody></table>
+<p>Both mismatches are fixed by the single coupling $\lambda_R$, so crossing should reduce the four parameters to two, $\lambda_R$ and $g_R$. (Checked at $g=0$ only.)</p>
+<h2 id="Yukawa-Theory"><a href="#Yukawa-Theory" class="headerlink" title="Yukawa Theory"></a>Yukawa Theory</h2><p>I asked Professor about this idea, and one has to think about if this interaction really enter at one-loop level. For example, it should be</p>
+<p>$$  
+\langle O_1O_2O_3O_4\rangle = \langle O_1O_2O_3O_4\rangle_0 + y\langle O_1O_2O_3O_4 \, \phi_0 \bar \psi_0 P_R \psi_0\rangle + O(y^2)\,.  
+$$</p>
+<p>It is obvious that the number of scalar fields is odd so that this term is zero. The first contribution is $O(y^2)$, from the fermion loop in the $\phi$ self-energy, which is still a one-loop effect.</p>
+<h2 id="Odd-Spins"><a href="#Odd-Spins" class="headerlink" title="Odd Spins"></a>Odd Spins</h2><p>As we claim, $a_J$ is zero for odd spins. There is a diagrammic (symmetry) way of explaining why odd spins contribute to zero. At $O(z)$ only two connected diagrams survive, the ring 1-2-3-4 ($2u/v$) and the ring 1-2-4-3 ($2u$). They are exchanged by $1\leftrightarrow2$, under which a spin-$J$ exchange picks up $(-1)^J$, so they add for even $J$ and cancel for odd $J$. Equivalently, $O$ is even under charge conjugation while the odd-$J$ bilinears are odd, so the two loop orientations cancel in $\langle O O J_{\rm odd}\rangle$ (Furry’s theorem). To find out the non-zero contribution from the odd spin operators, we can compute other correlator where the diagrammic explanation does not hold. For example, consider mixed correlator</p>
+<p>$$  
+\langle O'_{1,\mu} O_2 O'^\mu_3 O_4 \rangle\,,  
+$$</p>
+<p>where $O = \phi^\dagger \phi$ and $O'_\mu = \phi^\dagger D_\mu \phi - (D_\mu\phi)^\dagger\phi$ (the antisymmetric combination removes the descendant $\partial_\mu O$). $O'_\mu$ is odd under charge conjugation, so among the bilinears $O'\times O$ exchanges only odd $J$. It is another task I can focus on.</p>
+<h2 id="Summary"><a href="#Summary" class="headerlink" title="Summary"></a>Summary</h2><p>Three directions are awaiting my exploration!</p>
+<ol>
+<li>Verify the inverse formula at tree-level.<ol>
+<li>Go through the derivation</li>
+<li>Check with explicit computation</li>
+</ol>
+</li>
+<li>Compute the one-loop correction from the explicit theory</li>
+<li>Compute the mixed correlator at tree-level to inspect the odd-spin contribution</li>
+</ol>
+]]></content>
+    <category term="life"/>
+    <category term="life_recording"/>
+  </entry>
+  <entry>
+    <title>Sun Nov 29 2026 00:00:00 GMT-0500 (Eastern Standard Time)</title>
+    <link href="https://tingkaihsu.github.io/2026/11/29/2026-11-29/"/>
+    <id>https://tingkaihsu.github.io/2026/11/29/2026-11-29/</id>
+    <published>2026-11-29T15:37:00.000Z</published>
+    <updated>2026-11-29T15:37:00.000Z</updated>
+    <summary type="html"><![CDATA[<p>這禮拜五要開車去台北接我的女朋友，這是我第一次長途自己開車，所以我抓緊時間去練習。 周二的時候有開車載一家人去雲林再回來。 生活瑣事方面，我真的發現自己現在要多運動了，但是天氣很冷，不知道有甚麼地方可以供我運動呢？希望之後到蒙特婁要好好地運動來保持健康啊。</p>]]></summary>
+    <content type="html"><![CDATA[<p>這禮拜五要開車去台北接我的女朋友，這是我第一次長途自己開車，所以我抓緊時間去練習。 周二的時候有開車載一家人去雲林再回來。 生活瑣事方面，我真的發現自己現在要多運動了，但是天氣很冷，不知道有甚麼地方可以供我運動呢？希望之後到蒙特婁要好好地運動來保持健康啊。</p>
+<p>研究方面，我跟Simon聊過一輪，算是確認了碩士的研究主題是共形場論的解析自舉。這聽起來是一個複雜且很吃數學的主題。</p>
+]]></content>
+    <category term="life"/>
+    <category term="life_recording"/>
+  </entry>
+  <entry>
+    <title>Analyticity in Spin in Conformal Theories</title>
+    <link href="https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/"/>
+    <id>https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/</id>
+    <published>2026-11-26T13:25:00.000Z</published>
+    <updated>2026-11-26T13:25:00.000Z</updated>
+    <summary type="html"><![CDATA[<p>We discussed the four-point function of a scalar bilinear and the infinite tower of operators that appears in its light-cone expansion. My working question is whether crossing symmetry and analyticity in spin constrain the first perturbative correction to this correlator to two independent functions, one from a scalar quartic interaction and one from coupling the scalar to a Yang–Mills field. The free theory gives a starting point where both the correlator and its leading-twist data can be calculated explicitly.</p>]]></summary>
+    <content type="html"><![CDATA[<h1 id="Discussion-with-Professor-Caron-Huot"><a href="#Discussion-with-Professor-Caron-Huot" class="headerlink" title="Discussion with Professor Caron-Huot"></a>Discussion with Professor Caron-Huot</h1><p>We discussed the four-point function of a scalar bilinear and the infinite tower of operators that appears in its light-cone expansion. My working question is whether crossing symmetry and analyticity in spin constrain the first perturbative correction to this correlator to two independent functions, one from a scalar quartic interaction and one from coupling the scalar to a Yang–Mills field. The free theory gives a starting point where both the correlator and its leading-twist data can be calculated explicitly.</p>
+<h2 id="1-Set-up-the-light-cone-OPE"><a href="#1-Set-up-the-light-cone-OPE" class="headerlink" title="1. Set up the light-cone OPE"></a>1. Set up the light-cone OPE</h2><p>Take a free complex scalar in four dimensions with $\langle\phi(x)\phi^\dagger(0)\rangle=1/x^2$. The normal-ordered bilinear $\mathcal O=:\!\phi^\dagger\phi\!:$ has dimension two and $\langle\mathcal O(x)\mathcal O(0)\rangle=1/(x^2)^2$. For a charged scalar the representation indices in $\phi_i^\dagger\phi^i$ are contracted.</p>
+<p>In Lorentzian signature we can take $x^-\to0$ at fixed $x^+$ with $x_\perp=0$. Then $x^2=-2x^+x^-\to0$ while the separation along the null direction stays finite. Conformal symmetry here comes from our choice of the free fixed point. Extending the calculation to an interacting theory requires specifying the fixed point or the order to which a conformal treatment applies.</p>
+<p>For a primary $\mathcal X$ of dimension $\Delta$ and spin $J$, define its twist $\tau=\Delta-J$ and conformal spin variable $\beta=\Delta+J$. The primary terms in the operator product have the form</p>
+<p>$$
+\mathcal O(x)\mathcal O(0)
+=\sum_{\mathcal X}\lambda_{\mathcal O\mathcal O\mathcal X}
+\frac{x^{\mu_1}\cdots x^{\mu_J}}{(x^2)^{\Delta_{\mathcal O}-\tau/2}}
+\mathcal X_{\mu_1\ldots\mu_J}(0)+\text{descendants}.
+$$</p>
+<p>The identity contributes $(x^2)^{-2}$. The next singularity, $(x^2)^{-1}$, comes from twist-two bilinears with $\Delta_J=J+2$. Schematically they have the field content $\phi^\dagger\partial_+^J\phi$. The primary combines terms with derivatives distributed over both fields. Only even spins couple to two identical $\mathcal O$ insertions. The $J=0$ member is $\mathcal O$ itself, and the $J=2$ member is the free scalar stress tensor.</p>
+<h2 id="2-Compute-the-free-four-point-function-and-check-crossing"><a href="#2-Compute-the-free-four-point-function-and-check-crossing" class="headerlink" title="2. Compute the free four-point function and check crossing"></a>2. Compute the free four-point function and check crossing</h2><p>Write $x_{ij}=x_i-x_j$ and strip off the two-point factors,</p>
+<p>$$
+\langle\mathcal O_1\mathcal O_2\mathcal O_3\mathcal O_4\rangle
+=\frac{\mathcal G(u,v)}{(x_{12}^2x_{34}^2)^{\Delta_{\mathcal O}}},
+\qquad
+u=\frac{x_{12}^2x_{34}^2}{x_{13}^2x_{24}^2}=z\bar z,\quad
+v=\frac{x_{14}^2x_{23}^2}{x_{13}^2x_{24}^2}=(1-z)(1-\bar z).
+$$</p>
+<p>Each Wick contraction pairs a $\phi$ at one insertion with a $\phi^\dagger$ at another. Three pairings split into two disjoint two-cycles and give $1,u^2,u^2/v^2$. The remaining contractions run through all four insertions. For example, the loop $1\to2\to3\to4\to1$ contributes $u/v$ after stripping the prefactor. Reversing its orientation gives the same term. The three unoriented loops therefore give</p>
+<p>$$
+\mathcal G^{(0)}(u,v)=1+u^2+\frac{u^2}{v^2}
++2\left(u+\frac uv+\frac{u^2}{v}\right).
+$$</p>
+<p>Under $1\leftrightarrow2$, $(u,v)\mapsto(u/v,1/v)$ exchanges $u^2$ with $u^2/v^2$ and $u$ with $u/v$. Under $1\leftrightarrow3$, multiplication of $\mathcal G^{(0)}(v,u)$ by $(u/v)^2$ exchanges $1$ with $u^2/v^2$ and $u$ with $u^2/v$. The remaining terms in each check are fixed. These generate the crossing relations on the cross-ratios. For $N$ free complex components with $\mathcal O=N^{-1/2}:\!\phi_i^\dagger\phi^i\!:$, a connected loop carries one index sum and a disconnected pairing carries two. Only the connected terms acquire a factor $1/N$.</p>
+<h2 id="3-Read-off-the-free-twist-two-trajectory"><a href="#3-Read-off-the-free-twist-two-trajectory" class="headerlink" title="3. Read off the free twist-two trajectory"></a>3. Read off the free twist-two trajectory</h2><p>Take $z\to0$ at fixed $x=\bar z$. In the normalization $g_{\Delta,J}(z,x)\sim z^{\tau/2}k_{\beta}(x)$, where $k_\beta(x)=x^{\beta/2}{}_2F_1(\beta/2,\beta/2;\beta;x)$, the coefficient of $z$ isolates twist two. For one complex scalar it gives</p>
+<p>$$
+\sum_{J=0,2,\ldots}a^{(0)}_{2,J}k_{2J+2}(x)
+=2\left(x+\frac{x}{1-x}\right),\qquad
+a^{(0)}_{2,J}=\frac{4(J!)^2}{(2J)!}.
+$$</p>
+<p>Here $a_{2,J}$ denotes the squared OPE coefficient in this block convention. To see how the matching works, the right side starts as $4x+2x^2+2x^3+\cdots$. The scalar block $k_2(x)=-\log(1-x)$ fixes $a^{(0)}_{2,0}=4$ and accounts for $4/3$ of the $x^3$ coefficient. The remainder fixes $a^{(0)}_{2,2}=2/3$ since $k_6(x)$ starts at $x^3$. Continuing gives $a^{(0)}_{2,4}=2/35$. At large even $J$, the factorial ratio gives $a^{(0)}_{2,J}\sim4\sqrt{\pi J}\,4^{-J}$.</p>
+<h2 id="4-Apply-crossing-at-large-spin-in-both-channels"><a href="#4-Apply-crossing-at-large-spin-in-both-channels" class="headerlink" title="4. Apply crossing at large spin in both channels"></a>4. Apply crossing at large spin in both channels</h2><p>In the double-light-cone limit $z\to0$, $\bar z\to1$, the direct and crossed channels both probe low twist. Summing over large spins in each channel reproduces the singularity in the other. For a trajectory of twist $2+\delta\tau_J$, the factor $z^{1+\delta\tau_J/2}$ contributes $\tfrac12 z\,\delta\tau_J\log z$ at first order. This lets us read a twist shift from a logarithm in the correlator.</p>
+<p>The quadruple-cut calculation performs a collinear inversion in each channel. For identical external operators and the same isolated lowest-twist trajectory in both channels, the leading large-$\beta,\beta'$ relation is</p>
+<p>$$
+A(\beta)(\beta'/2)^{-\gamma_0(\beta)}
+\simeq A(\beta')(\beta/2)^{-\gamma_0(\beta')},\qquad
+A(\beta)=\frac{\widetilde C_0(\beta)}{\Gamma(-\gamma_0(\beta)/2)^2}.
+$$</p>
+<p>Here $\widetilde C_0$ is the normalized trajectory coefficient used in the inversion formula. Its inverse Gamma factor comes from inverting a crossed-channel power with exponent $\gamma_0/2$. The exponent uses the shifted twist $\gamma_0=\tau-2\Delta_{\mathcal O}$. At our free point it equals $2-2(2)=-2$, even though the anomalous dimension vanishes. <a href="https://arxiv.org/pdf/1703.00278">Caron-Huot, §§4.2 and 4.3.3, especially eqs. (4.24)–(4.25)</a></p>
+<p>To linearize, write $\Delta_{\mathcal O}=2+g d_1$, $\tau=2+g t_1(\beta)$ and $\gamma_0=-2+gq(\beta)$ through first order, so $q=t_1-2d_1$. At leading power the free equation gives $A^{(0)}(\beta)\propto(\beta/2)^2$. Set $A=A^{(0)}(1+gf)$ and use $x=\log(\beta/2)$, $y=\log(\beta'/2)$ as independent variables. With $f$ and $q$ now written as functions of the logarithm, the order-$g$ equation becomes</p>
+<p>$$
+f(x)-yq(x)=f(y)-xq(y).
+$$</p>
+<p>Taking a derivative in each variable gives $q'(x)=q'(y)$. Thus $q(x)=ax+b$, and substitution gives $f(x)=c-bx$. Crossing allows a logarithmic slope and a constant in the leading large-spin twist shift. The coefficient $c$ also enters the OPE data. Counting the constants in this asymptotic equation alone cannot establish the dimension of the space of full correlators.</p>
+<h2 id="5-Extend-to-finite-spin-and-test-the-two-candidate-interactions"><a href="#5-Extend-to-finite-spin-and-test-the-two-candidate-interactions" class="headerlink" title="5. Extend to finite spin and test the two candidate interactions"></a>5. Extend to finite spin and test the two candidate interactions</h2><p>The next calculation is to insert the twist-two data into full crossing. For example, the harmonic sum $H_J=\sum_{k=1}^J1/k$ reproduces a $\log J$ at large spin, but adding a term proportional to $1/[J(J+1)]$ for $J\ge2$ preserves that leading behavior. There can also be a contribution supported at $J=0$. A finite-spin reconstruction must determine which of these terms survive crossing and the assumed Regge bound.</p>
+<p>For the scalar benchmark, one complex scalar corresponds to two real components. The singlet bilinear correlator in the $O(2)$ Wilson–Fisher model gives a concrete calculation to reproduce in $4-\varepsilon$ dimensions. Section 3.3 shows how crossed-channel input and inversion yield higher-twist data. In expanding a block, the OPE shift multiplies $g_{\Delta,J}$ and the dimension shift multiplies $a^{(0)}_{\tau,J}\partial_\Delta g_{\Delta,J}$. Degenerate operators can enter through weighted sums. <a href="https://arxiv.org/pdf/2205.09132">Bertucci, Henriksson and McPeak, §3.3</a></p>
+<p>For the gauge benchmark, scalar bilinears can mix with gluonic primaries of the same twist and spin. At first order the coefficient of the light-cone logarithm then measures an OPE-weighted sum of twist shifts. Stress-tensor conservation fixes $\Delta_T=d$ for the total stress tensor. Using that condition on a scalar trajectory requires identifying its overlap with the conserved eigenoperator.</p>
+<p>The proposed test is whether every admissible first-order correction can be written as</p>
+<p>$$
+\mathcal G^{(1)}(u,v)\overset{?}{=}
+c_{\rm s}\,\mathcal F_{|\phi|^4}(u,v)
++c_{\rm g}\,\mathcal F_{\rm YM+\phi}(u,v),
+$$</p>
+<p>where the two functions are the corrections per unit quartic coupling and per unit squared gauge coupling, respectively. This requires matching both perturbative examples, establishing their independence, and excluding additional crossing solutions, including low-spin terms. A related one-loop bootstrap analysis illustrates how extra low-spin data select particular correlators. <a href="https://arxiv.org/abs/1710.06242">Henriksson and Łukowski</a></p>
+<p>For the next discussion I want to clarify three assumptions. Does the proposed classification concern the full correlator or its twist-two data? Which fixed point or perturbative order justifies conformal crossing for the gauge example? Can the first calculation assume an isolated scalar trajectory, or should it include the scalar–gluon mixing matrix from the start?</p>
+]]></content>
+    <category term="research"/>
+    <category term="reading"/>
+  </entry>
+  <entry>
+    <title>Sun Nov 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)</title>
+    <link href="https://tingkaihsu.github.io/2026/11/22/2026-11-22/"/>
+    <id>https://tingkaihsu.github.io/2026/11/22/2026-11-22/</id>
+    <published>2026-11-22T13:25:00.000Z</published>
+    <updated>2026-11-22T13:25:00.000Z</updated>
+    <summary type="html"><![CDATA[<p>天氣開始變冷了。</p>]]></summary>
+    <content type="html"><![CDATA[<p>天氣開始變冷了。</p>
+<h1 id="生活方面"><a href="#生活方面" class="headerlink" title="生活方面"></a>生活方面</h1><p>我有繼續維持打掃的習慣。這禮拜看完牙齒之後覺得自己的刷牙習慣要改進，要多用牙線跟定期看牙齒才行。其他關於煮菜跟開車我就是慢慢進步。 也要開始準備行李了。</p>
+<h1 id="研究方面"><a href="#研究方面" class="headerlink" title="研究方面"></a>研究方面</h1><p>我開始推導crossing-symmetric dispersion relation那篇論文中一些重要的equations，突然發現用claude去做成lecture note的風格也是可行的。未來想要多多利用。</p>
+<h2 id="Anomalous-Thresholds"><a href="#Anomalous-Thresholds" class="headerlink" title="Anomalous Thresholds"></a>Anomalous Thresholds</h2><p>這禮拜正在修改論文 目前進度還可以 推論都還算明朗。</p>
+<h2 id="Mixed-State-Bootstrap"><a href="#Mixed-State-Bootstrap" class="headerlink" title="Mixed State Bootstrap"></a>Mixed State Bootstrap</h2><p>無特別進度…</p>
+<h2 id="Crossing-Symmetric-Dispersion-Relation"><a href="#Crossing-Symmetric-Dispersion-Relation" class="headerlink" title="Crossing Symmetric Dispersion Relation"></a>Crossing Symmetric Dispersion Relation</h2><p>我大概把Claude生成的講義做到一半，目前差不多正在Feynman Blocks的計算上努力。會疑惑的地方在於Feynman blocks跟Dyson blocks的差異，後者具有negative $x$-powers，在low-energy ansatz中不會有$$
+M_{\mathrm{low}}(x,y) = \sum_{p,q} \mathcal{W}_{p,q} x^p y^q\,.
+$$論文作者聲稱negative $x$-powers的coefficients其實就是null constraints的sum rules. 除此之外contact term的計算也是可以去研究。</p>
+]]></content>
+    <category term="life"/>
+    <category term="life_recording"/>
+  </entry>
   <entry>
     <title>退伍後的第一個禮拜紀錄</title>
     <link href="https://tingkaihsu.github.io/2026/11/08/Nov_8/"/>
@@ -492,6 +1162,20 @@ $$</p>
     <category term="reading"/>
   </entry>
   <entry>
+    <title>Provisional Research Note for Deep Learning Approach to B-meson Decay Chain</title>
+    <link href="https://tingkaihsu.github.io/2025/12/11/deep_learning_approach_B_meson_decay/"/>
+    <id>https://tingkaihsu.github.io/2025/12/11/deep_learning_approach_B_meson_decay/</id>
+    <published>2025-12-11T16:00:00.000Z</published>
+    <updated>2025-12-11T16:00:00.000Z</updated>
+    <summary type="html"><![CDATA[<p><em>under construction</em></p>]]></summary>
+    <content type="html"><![CDATA[<p><em>under construction</em></p>
+<p><a href="https://tingkaihsu.github.io/files/deep_learning_approach_B_meson.pdf">Download PDF</a></p>
+<iframe src="https://tingkaihsu.github.io/files/deep_learning_approach_B_meson.pdf" width="100%" height="600px"></iframe>
+]]></content>
+    <category term="projects"/>
+    <category term="research-note"/>
+  </entry>
+  <entry>
     <title>Brief Introduction to Integrability and Thermodynamic Bethe Ansatz</title>
     <link href="https://tingkaihsu.github.io/2025/12/11/integrable_systems/"/>
     <id>https://tingkaihsu.github.io/2025/12/11/integrable_systems/</id>
@@ -537,65 +1221,5 @@ $$</p>
     <category term="black holes"/>
     <category term="thermodynamics"/>
     <category term="course"/>
-  </entry>
-  <entry>
-    <title>Anisotropic Transmission of quantum information through quantum fields</title>
-    <link href="https://tingkaihsu.github.io/2025/12/09/Transmission_of_quantum_information_through_quantum_fields/"/>
-    <id>https://tingkaihsu.github.io/2025/12/09/Transmission_of_quantum_information_through_quantum_fields/</id>
-    <published>2025-12-09T16:00:00.000Z</published>
-    <updated>2025-12-09T16:00:00.000Z</updated>
-    <summary type="html"><![CDATA[<p>My <em>Quantum Information and Computation (QIC)</em> course report is a brief introduction to anisotropic transmission of quantum information through quantum fields. My classmates and I studied quantum information transmission, combining the non-perturbative quantum field theory with the Unruh-De Witt model. We tried some approaches to the anisotropic transmission and showed the results with some numerical plots.</p>]]></summary>
-    <content type="html"><![CDATA[<p>My <em>Quantum Information and Computation (QIC)</em> course report is a brief introduction to anisotropic transmission of quantum information through quantum fields. My classmates and I studied quantum information transmission, combining the non-perturbative quantum field theory with the Unruh-De Witt model. We tried some approaches to the anisotropic transmission and showed the results with some numerical plots.</p>
-<p><a href="https://tingkaihsu.github.io/files/QIC_Final_Project:Anisotropic_Transmission_of_quantum_information_through_quantum_fields.pdf">Download PDF</a></p>
-<iframe src="https://tingkaihsu.github.io/files/QIC_Final_Project:Anisotropic_Transmission_of_quantum_information_through_quantum_fields.pdf" width="100%" height="600px"></iframe>]]></content>
-    <category term="projects"/>
-    <category term="course"/>
-    <category term="quantum fundamental"/>
-    <category term="quantum information"/>
-  </entry>
-  <entry>
-    <title>RPC Detector and Analysis of Cosmic Ray</title>
-    <link href="https://tingkaihsu.github.io/2025/07/11/academia_sinica_cosmic_ray/"/>
-    <id>https://tingkaihsu.github.io/2025/07/11/academia_sinica_cosmic_ray/</id>
-    <published>2025-07-11T16:00:00.000Z</published>
-    <updated>2025-07-11T16:00:00.000Z</updated>
-    <summary type="html"><![CDATA[<p>My summer internship at the Institute of Physics, Academia Sinica, in my 2023-2024 academic year. Mentored by Professor Wen-Chen Chang, I learned the design of detectors for different collision experiments and participated in the construction of a fixed-target cosmic-ray detector. Additionally, I developed a Python automation program for data acquisition and monitoring of cosmic rays, linking the computer to the RPC detector. We showed that the distribution of cosmic rays matches the Poisson distribution, and compared the efficiency of the RPC detector across different voltages.</p>]]></summary>
-    <content type="html"><![CDATA[<p>My summer internship at the Institute of Physics, Academia Sinica, in my 2023-2024 academic year. Mentored by Professor Wen-Chen Chang, I learned the design of detectors for different collision experiments and participated in the construction of a fixed-target cosmic-ray detector. Additionally, I developed a Python automation program for data acquisition and monitoring of cosmic rays, linking the computer to the RPC detector. We showed that the distribution of cosmic rays matches the Poisson distribution, and compared the efficiency of the RPC detector across different voltages.</p>
-<p><a href="https://tingkaihsu.github.io/files/rpc_detector_cosmic_ray_analysis.pdf">Download PDF</a></p>
-<iframe src="https://tingkaihsu.github.io/files/rpc_detector_cosmic_ray_analysis.pdf" width="100%" height="600px"></iframe>
-]]></content>
-    <category term="projects"/>
-    <category term="internship"/>
-  </entry>
-  <entry>
-    <title>Brief Introduction to Effective Theory of Binary Inspirals</title>
-    <link href="https://tingkaihsu.github.io/2025/07/11/eft_binary_inspirals/"/>
-    <id>https://tingkaihsu.github.io/2025/07/11/eft_binary_inspirals/</id>
-    <published>2025-07-11T16:00:00.000Z</published>
-    <updated>2025-07-11T16:00:00.000Z</updated>
-    <summary type="html"><![CDATA[<p>My EFT course report is a brief introduction to the effective theory of binary inspirals. The attached file is the manuscript of my <strong>blackboard</strong> presentation. First, I introduced the setup, including the hierarchy, the power counting parameter, and the action. I categorized the modes of the gravitational field by their momenta, which is crucial for accurately calculating the effective action, including both the potential and the radiation. Next, I calculate the effective potential term for binary inspirals, emphasizing the use of Feynman diagrams and power counting. This approach allows us to reproduce the post-Newtonian potential terms, term by term, within this EFT formalism.</p>]]></summary>
-    <content type="html"><![CDATA[<p>My EFT course report is a brief introduction to the effective theory of binary inspirals. The attached file is the manuscript of my <strong>blackboard</strong> presentation. First, I introduced the setup, including the hierarchy, the power counting parameter, and the action. I categorized the modes of the gravitational field by their momenta, which is crucial for accurately calculating the effective action, including both the potential and the radiation. Next, I calculate the effective potential term for binary inspirals, emphasizing the use of Feynman diagrams and power counting. This approach allows us to reproduce the post-Newtonian potential terms, term by term, within this EFT formalism.</p>
-<p><a href="https://tingkaihsu.github.io/files/effective_theory_binary_inspirals.pdf">Download PDF</a></p>
-<iframe src="https://tingkaihsu.github.io/files/effective_theory_binary_inspirals.pdf" width="100%" height="600px"></iframe>
-]]></content>
-    <category term="projects"/>
-    <category term="course"/>
-    <category term="EFT"/>
-  </entry>
-  <entry>
-    <title>Brief Introduction to Conformal Bootstrap</title>
-    <link href="https://tingkaihsu.github.io/2025/07/11/qft2_conformal_bootstrap/"/>
-    <id>https://tingkaihsu.github.io/2025/07/11/qft2_conformal_bootstrap/</id>
-    <published>2025-07-11T16:00:00.000Z</published>
-    <updated>2025-07-11T16:00:00.000Z</updated>
-    <summary type="html"><![CDATA[<p>My QFT II course report is a brief introduction to the conformal bootstrap. The initial chapters introduce the fundamental concepts of conformal field theory. We introduce the conformal group using embedding formalism, which provides a clear perspective on quantization. Next, we derive the OPE associativity in Euclidean signature, which serves as a consistent condition in the conformal bootstrap for higher-point correlation functions. Finally, we present some helpful coordinates for the four-point correlator and outline the numerical conformal bootstrap algorithm used to determine the spectrum of consistent theories.</p>]]></summary>
-    <content type="html"><![CDATA[<p>My QFT II course report is a brief introduction to the conformal bootstrap. The initial chapters introduce the fundamental concepts of conformal field theory. We introduce the conformal group using embedding formalism, which provides a clear perspective on quantization. Next, we derive the OPE associativity in Euclidean signature, which serves as a consistent condition in the conformal bootstrap for higher-point correlation functions. Finally, we present some helpful coordinates for the four-point correlator and outline the numerical conformal bootstrap algorithm used to determine the spectrum of consistent theories.</p>
-<p><a href="https://tingkaihsu.github.io/files/conformal_bootstrap_review.pdf">Download PDF</a></p>
-<iframe src="https://tingkaihsu.github.io/files/conformal_bootstrap_review.pdf" width="100%" height="600px"></iframe>
-
-]]></content>
-    <category term="projects"/>
-    <category term="course"/>
-    <category term="bootstrap"/>
   </entry>
 </feed>

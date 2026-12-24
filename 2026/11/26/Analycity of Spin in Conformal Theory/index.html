@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang=en>
+<head>
+    <!-- so meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+    <meta name="description" content="Discussion with Professor Caron-HuotWe discussed the four-point function of a scalar bilinear and the infinite tower of operators that appears in its light-cone expansion. My working question is wheth">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Analyticity in Spin in Conformal Theories">
+<meta property="og:url" content="https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/index.html">
+<meta property="og:site_name" content="Ting-Kai Hsu">
+<meta property="og:description" content="Discussion with Professor Caron-HuotWe discussed the four-point function of a scalar bilinear and the infinite tower of operators that appears in its light-cone expansion. My working question is wheth">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-11-26T13:25:00.000Z">
+<meta property="article:modified_time" content="2026-11-28T02:55:42.110Z">
+<meta property="article:author" content="Ting-Kai Hsu">
+<meta property="article:tag" content="reading">
+<meta name="twitter:card" content="summary">
+    
+    
+    <!-- title -->
+    <title>Analyticity in Spin in Conformal Theories</title>
+    <!-- async scripts -->
+    <!-- Google Analytics -->
+
+
+    <!-- Umami Analytics -->
+
+
+    <!-- styles -->
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    <!-- persian styles -->
+    
+    <!-- rss -->
+    
+    
+      <link rel="alternate" href="/atom.xml" title="Ting-Kai Hsu" type="application/atom+xml" />
+    
+    <!-- mathjax -->
+    
+      <script>
+        window.MathJax = {
+          tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']],
+            processEscapes: true,
+            tags: 'ams',
+            macros: {
+              slashed: ['{\\rlap{\\,/}#1}', 1]
+            }
+          },
+          options: {
+            skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+            ignoreHtmlClass: 'tex2jax_ignore'
+          }
+        };
+      </script>
+      <script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+
+
+<body class="max-width mx-auto px3 ltr">
+    
+      <div id="header-post">
+  <a id="menu-icon" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
+  <a id="menu-icon-tablet" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
+  <a id="top-icon-tablet" href="#" aria-label="Top" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');" style="display:none;"><i class="fa-solid fa-chevron-up fa-lg"></i></a>
+  <span id="menu">
+    <span id="nav">
+      <ul>
+        <!--
+       --><li><a href="/">Home</a></li><!--
+     --><!--
+       --><li><a href="/about/">About</a></li><!--
+     --><!--
+       --><li><a href="/archives/">Writing</a></li><!--
+     --><!--
+       --><li><a href="/categories/projects/">Projects</a></li><!--
+     --><!--
+       --><li><a href="/reading/">Reading</a></li><!--
+     -->
+      </ul>
+    </span>
+    <br/>
+    <span id="actions">
+      <ul>
+        
+        <li><a class="icon" aria-label="Previous post" href="/2026/11/29/2026-11-29/"><i class="fa-solid fa-chevron-left" aria-hidden="true" onmouseover="$('#i-prev').toggle();" onmouseout="$('#i-prev').toggle();"></i></a></li>
+        
+        
+        <li><a class="icon" aria-label="Next post" href="/2026/11/22/2026-11-22/"><i class="fa-solid fa-chevron-right" aria-hidden="true" onmouseover="$('#i-next').toggle();" onmouseout="$('#i-next').toggle();"></i></a></li>
+        
+        <li><a class="icon" aria-label="Back to top" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up" aria-hidden="true" onmouseover="$('#i-top').toggle();" onmouseout="$('#i-top').toggle();"></i></a></li>
+        <li><a class="icon" aria-label="Share post" href="#"><i class="fa-solid fa-share-alt" aria-hidden="true" onmouseover="$('#i-share').toggle();" onmouseout="$('#i-share').toggle();" onclick="$('#share').toggle();return false;"></i></a></li>
+      </ul>
+      <span id="i-prev" class="info" style="display:none;">Previous post</span>
+      <span id="i-next" class="info" style="display:none;">Next post</span>
+      <span id="i-top" class="info" style="display:none;">Back to top</span>
+      <span id="i-share" class="info" style="display:none;">Share post</span>
+    </span>
+    <br/>
+    <div id="share" style="display: none">
+      <ul>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/"><i class="fab fa-facebook " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&text=Analyticity in Spin in Conformal Theories"><i class="fab fa-twitter " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&title=Analyticity in Spin in Conformal Theories"><i class="fab fa-linkedin " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&is_video=false&description=Analyticity in Spin in Conformal Theories"><i class="fab fa-pinterest " aria-hidden="true"></i></a></li>
+  <li><a class="icon" href="mailto:?subject=Analyticity in Spin in Conformal Theories&body=Check out this article: https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/"><i class="fa-solid fa-envelope " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&title=Analyticity in Spin in Conformal Theories"><i class="fab fa-get-pocket " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&title=Analyticity in Spin in Conformal Theories"><i class="fab fa-reddit " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&title=Analyticity in Spin in Conformal Theories"><i class="fab fa-stumbleupon " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&title=Analyticity in Spin in Conformal Theories"><i class="fab fa-digg " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&name=Analyticity in Spin in Conformal Theories&description="><i class="fab fa-tumblr " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&t=Analyticity in Spin in Conformal Theories"><i class="fab fa-hacker-news " aria-hidden="true"></i></a></li>
+</ul>
+
+    </div>
+    
+    
+      <div id="toc">
+        <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#Discussion-with-Professor-Caron-Huot"><span class="toc-number">1.</span> <span class="toc-text">Discussion with Professor Caron-Huot</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#1-Set-up-the-light-cone-OPE"><span class="toc-number">1.1.</span> <span class="toc-text">1. Set up the light-cone OPE</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2-Compute-the-free-four-point-function-and-check-crossing"><span class="toc-number">1.2.</span> <span class="toc-text">2. Compute the free four-point function and check crossing</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#3-Read-off-the-free-twist-two-trajectory"><span class="toc-number">1.3.</span> <span class="toc-text">3. Read off the free twist-two trajectory</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#4-Apply-crossing-at-large-spin-in-both-channels"><span class="toc-number">1.4.</span> <span class="toc-text">4. Apply crossing at large spin in both channels</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#5-Extend-to-finite-spin-and-test-the-two-candidate-interactions"><span class="toc-number">1.5.</span> <span class="toc-text">5. Extend to finite spin and test the two candidate interactions</span></a></li></ol></li></ol>
+      </div>
+    
+  </span>
+</div>
+
+    
+    <div class="content index py4 ">
+        
+        
+          <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header>
+    
+    <h1 class="posttitle p-name" itemprop="name headline">
+        Analyticity in Spin in Conformal Theories
+    </h1>
+
+
+
+    <div class="meta">
+      <span class="author p-author h-card" itemprop="author" itemscope itemtype="http://schema.org/Person">
+        <span class="p-name" itemprop="name">Ting-Kai Hsu</span>
+      </span>
+      
+    <div class="postdate">
+      
+        <time datetime="2026-11-26T13:25:00.000Z" class="dt-published" itemprop="datePublished">2026-11-26</time>
+        
+      
+    </div>
+
+
+      
+    <div class="article-category">
+        <i class="fa-solid fa-archive"></i>
+        <a class="category-link" href="/categories/research/">research</a>
+    </div>
+
+
+      
+    <div class="article-tag">
+        <i class="fa-solid fa-tag"></i>
+        <a class="p-category" href="/tags/reading/" rel="tag">reading</a>
+    </div>
+
+
+    </div>
+  </header>
+  
+
+  <div class="content e-content" itemprop="articleBody">
+    <h1 id="Discussion-with-Professor-Caron-Huot"><a href="#Discussion-with-Professor-Caron-Huot" class="headerlink" title="Discussion with Professor Caron-Huot"></a>Discussion with Professor Caron-Huot</h1><p>We discussed the four-point function of a scalar bilinear and the infinite tower of operators that appears in its light-cone expansion. My working question is whether crossing symmetry and analyticity in spin constrain the first perturbative correction to this correlator to two independent functions, one from a scalar quartic interaction and one from coupling the scalar to a Yang–Mills field. The free theory gives a starting point where both the correlator and its leading-twist data can be calculated explicitly.</p>
+<h2 id="1-Set-up-the-light-cone-OPE"><a href="#1-Set-up-the-light-cone-OPE" class="headerlink" title="1. Set up the light-cone OPE"></a>1. Set up the light-cone OPE</h2><p>Take a free complex scalar in four dimensions with $\langle\phi(x)\phi^\dagger(0)\rangle=1/x^2$. The normal-ordered bilinear $\mathcal O=:\!\phi^\dagger\phi\!:$ has dimension two and $\langle\mathcal O(x)\mathcal O(0)\rangle=1/(x^2)^2$. For a charged scalar the representation indices in $\phi_i^\dagger\phi^i$ are contracted.</p>
+<p>In Lorentzian signature we can take $x^-\to0$ at fixed $x^+$ with $x_\perp=0$. Then $x^2=-2x^+x^-\to0$ while the separation along the null direction stays finite. Conformal symmetry here comes from our choice of the free fixed point. Extending the calculation to an interacting theory requires specifying the fixed point or the order to which a conformal treatment applies.</p>
+<p>For a primary $\mathcal X$ of dimension $\Delta$ and spin $J$, define its twist $\tau=\Delta-J$ and conformal spin variable $\beta=\Delta+J$. The primary terms in the operator product have the form</p>
+<p>$$
+\mathcal O(x)\mathcal O(0)
+=\sum_{\mathcal X}\lambda_{\mathcal O\mathcal O\mathcal X}
+\frac{x^{\mu_1}\cdots x^{\mu_J}}{(x^2)^{\Delta_{\mathcal O}-\tau/2}}
+\mathcal X_{\mu_1\ldots\mu_J}(0)+\text{descendants}.
+$$</p>
+<p>The identity contributes $(x^2)^{-2}$. The next singularity, $(x^2)^{-1}$, comes from twist-two bilinears with $\Delta_J=J+2$. Schematically they have the field content $\phi^\dagger\partial_+^J\phi$. The primary combines terms with derivatives distributed over both fields. Only even spins couple to two identical $\mathcal O$ insertions. The $J=0$ member is $\mathcal O$ itself, and the $J=2$ member is the free scalar stress tensor.</p>
+<h2 id="2-Compute-the-free-four-point-function-and-check-crossing"><a href="#2-Compute-the-free-four-point-function-and-check-crossing" class="headerlink" title="2. Compute the free four-point function and check crossing"></a>2. Compute the free four-point function and check crossing</h2><p>Write $x_{ij}=x_i-x_j$ and strip off the two-point factors,</p>
+<p>$$
+\langle\mathcal O_1\mathcal O_2\mathcal O_3\mathcal O_4\rangle
+=\frac{\mathcal G(u,v)}{(x_{12}^2x_{34}^2)^{\Delta_{\mathcal O}}},
+\qquad
+u=\frac{x_{12}^2x_{34}^2}{x_{13}^2x_{24}^2}=z\bar z,\quad
+v=\frac{x_{14}^2x_{23}^2}{x_{13}^2x_{24}^2}=(1-z)(1-\bar z).
+$$</p>
+<p>Each Wick contraction pairs a $\phi$ at one insertion with a $\phi^\dagger$ at another. Three pairings split into two disjoint two-cycles and give $1,u^2,u^2/v^2$. The remaining contractions run through all four insertions. For example, the loop $1\to2\to3\to4\to1$ contributes $u/v$ after stripping the prefactor. Reversing its orientation gives the same term. The three unoriented loops therefore give</p>
+<p>$$
+\mathcal G^{(0)}(u,v)=1+u^2+\frac{u^2}{v^2}
++2\left(u+\frac uv+\frac{u^2}{v}\right).
+$$</p>
+<p>Under $1\leftrightarrow2$, $(u,v)\mapsto(u/v,1/v)$ exchanges $u^2$ with $u^2/v^2$ and $u$ with $u/v$. Under $1\leftrightarrow3$, multiplication of $\mathcal G^{(0)}(v,u)$ by $(u/v)^2$ exchanges $1$ with $u^2/v^2$ and $u$ with $u^2/v$. The remaining terms in each check are fixed. These generate the crossing relations on the cross-ratios. For $N$ free complex components with $\mathcal O=N^{-1/2}:\!\phi_i^\dagger\phi^i\!:$, a connected loop carries one index sum and a disconnected pairing carries two. Only the connected terms acquire a factor $1/N$.</p>
+<h2 id="3-Read-off-the-free-twist-two-trajectory"><a href="#3-Read-off-the-free-twist-two-trajectory" class="headerlink" title="3. Read off the free twist-two trajectory"></a>3. Read off the free twist-two trajectory</h2><p>Take $z\to0$ at fixed $x=\bar z$. In the normalization $g_{\Delta,J}(z,x)\sim z^{\tau/2}k_{\beta}(x)$, where $k_\beta(x)=x^{\beta/2}{}_2F_1(\beta/2,\beta/2;\beta;x)$, the coefficient of $z$ isolates twist two. For one complex scalar it gives</p>
+<p>$$
+\sum_{J=0,2,\ldots}a^{(0)}_{2,J}k_{2J+2}(x)
+=2\left(x+\frac{x}{1-x}\right),\qquad
+a^{(0)}_{2,J}=\frac{4(J!)^2}{(2J)!}.
+$$</p>
+<p>Here $a_{2,J}$ denotes the squared OPE coefficient in this block convention. To see how the matching works, the right side starts as $4x+2x^2+2x^3+\cdots$. The scalar block $k_2(x)=-\log(1-x)$ fixes $a^{(0)}_{2,0}=4$ and accounts for $4/3$ of the $x^3$ coefficient. The remainder fixes $a^{(0)}_{2,2}=2/3$ since $k_6(x)$ starts at $x^3$. Continuing gives $a^{(0)}_{2,4}=2/35$. At large even $J$, the factorial ratio gives $a^{(0)}_{2,J}\sim4\sqrt{\pi J}\,4^{-J}$.</p>
+<h2 id="4-Apply-crossing-at-large-spin-in-both-channels"><a href="#4-Apply-crossing-at-large-spin-in-both-channels" class="headerlink" title="4. Apply crossing at large spin in both channels"></a>4. Apply crossing at large spin in both channels</h2><p>In the double-light-cone limit $z\to0$, $\bar z\to1$, the direct and crossed channels both probe low twist. Summing over large spins in each channel reproduces the singularity in the other. For a trajectory of twist $2+\delta\tau_J$, the factor $z^{1+\delta\tau_J/2}$ contributes $\tfrac12 z\,\delta\tau_J\log z$ at first order. This lets us read a twist shift from a logarithm in the correlator.</p>
+<p>The quadruple-cut calculation performs a collinear inversion in each channel. For identical external operators and the same isolated lowest-twist trajectory in both channels, the leading large-$\beta,\beta'$ relation is</p>
+<p>$$
+A(\beta)(\beta'/2)^{-\gamma_0(\beta)}
+\simeq A(\beta')(\beta/2)^{-\gamma_0(\beta')},\qquad
+A(\beta)=\frac{\widetilde C_0(\beta)}{\Gamma(-\gamma_0(\beta)/2)^2}.
+$$</p>
+<p>Here $\widetilde C_0$ is the normalized trajectory coefficient used in the inversion formula. Its inverse Gamma factor comes from inverting a crossed-channel power with exponent $\gamma_0/2$. The exponent uses the shifted twist $\gamma_0=\tau-2\Delta_{\mathcal O}$. At our free point it equals $2-2(2)=-2$, even though the anomalous dimension vanishes. <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/1703.00278">Caron-Huot, §§4.2 and 4.3.3, especially eqs. (4.24)–(4.25)</a></p>
+<p>To linearize, write $\Delta_{\mathcal O}=2+g d_1$, $\tau=2+g t_1(\beta)$ and $\gamma_0=-2+gq(\beta)$ through first order, so $q=t_1-2d_1$. At leading power the free equation gives $A^{(0)}(\beta)\propto(\beta/2)^2$. Set $A=A^{(0)}(1+gf)$ and use $x=\log(\beta/2)$, $y=\log(\beta'/2)$ as independent variables. With $f$ and $q$ now written as functions of the logarithm, the order-$g$ equation becomes</p>
+<p>$$
+f(x)-yq(x)=f(y)-xq(y).
+$$</p>
+<p>Taking a derivative in each variable gives $q'(x)=q'(y)$. Thus $q(x)=ax+b$, and substitution gives $f(x)=c-bx$. Crossing allows a logarithmic slope and a constant in the leading large-spin twist shift. The coefficient $c$ also enters the OPE data. Counting the constants in this asymptotic equation alone cannot establish the dimension of the space of full correlators.</p>
+<h2 id="5-Extend-to-finite-spin-and-test-the-two-candidate-interactions"><a href="#5-Extend-to-finite-spin-and-test-the-two-candidate-interactions" class="headerlink" title="5. Extend to finite spin and test the two candidate interactions"></a>5. Extend to finite spin and test the two candidate interactions</h2><p>The next calculation is to insert the twist-two data into full crossing. For example, the harmonic sum $H_J=\sum_{k=1}^J1/k$ reproduces a $\log J$ at large spin, but adding a term proportional to $1/[J(J+1)]$ for $J\ge2$ preserves that leading behavior. There can also be a contribution supported at $J=0$. A finite-spin reconstruction must determine which of these terms survive crossing and the assumed Regge bound.</p>
+<p>For the scalar benchmark, one complex scalar corresponds to two real components. The singlet bilinear correlator in the $O(2)$ Wilson–Fisher model gives a concrete calculation to reproduce in $4-\varepsilon$ dimensions. Section 3.3 shows how crossed-channel input and inversion yield higher-twist data. In expanding a block, the OPE shift multiplies $g_{\Delta,J}$ and the dimension shift multiplies $a^{(0)}_{\tau,J}\partial_\Delta g_{\Delta,J}$. Degenerate operators can enter through weighted sums. <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2205.09132">Bertucci, Henriksson and McPeak, §3.3</a></p>
+<p>For the gauge benchmark, scalar bilinears can mix with gluonic primaries of the same twist and spin. At first order the coefficient of the light-cone logarithm then measures an OPE-weighted sum of twist shifts. Stress-tensor conservation fixes $\Delta_T=d$ for the total stress tensor. Using that condition on a scalar trajectory requires identifying its overlap with the conserved eigenoperator.</p>
+<p>The proposed test is whether every admissible first-order correction can be written as</p>
+<p>$$
+\mathcal G^{(1)}(u,v)\overset{?}{=}
+c_{\rm s}\,\mathcal F_{|\phi|^4}(u,v)
++c_{\rm g}\,\mathcal F_{\rm YM+\phi}(u,v),
+$$</p>
+<p>where the two functions are the corrections per unit quartic coupling and per unit squared gauge coupling, respectively. This requires matching both perturbative examples, establishing their independence, and excluding additional crossing solutions, including low-spin terms. A related one-loop bootstrap analysis illustrates how extra low-spin data select particular correlators. <a target="_blank" rel="noopener" href="https://arxiv.org/abs/1710.06242">Henriksson and Łukowski</a></p>
+<p>For the next discussion I want to clarify three assumptions. Does the proposed classification concern the full correlator or its twist-two data? Which fixed point or perturbative order justifies conformal crossing for the gauge example? Can the first calculation assume an isolated scalar trajectory, or should it include the scalar–gluon mixing matrix from the start?</p>
+
+  </div>
+</article>
+
+
+
+        
+        
+          <div id="footer-post-container">
+  <div id="footer-post">
+
+    <div id="nav-footer" style="display: none">
+      <ul>
+        
+          <li><a href="/">Home</a></li>
+        
+          <li><a href="/about/">About</a></li>
+        
+          <li><a href="/archives/">Writing</a></li>
+        
+          <li><a href="/categories/projects/">Projects</a></li>
+        
+          <li><a href="/reading/">Reading</a></li>
+        
+      </ul>
+    </div>
+
+    
+    
+      <div id="toc-footer" style="display: none">
+        <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#Discussion-with-Professor-Caron-Huot"><span class="toc-number">1.</span> <span class="toc-text">Discussion with Professor Caron-Huot</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#1-Set-up-the-light-cone-OPE"><span class="toc-number">1.1.</span> <span class="toc-text">1. Set up the light-cone OPE</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2-Compute-the-free-four-point-function-and-check-crossing"><span class="toc-number">1.2.</span> <span class="toc-text">2. Compute the free four-point function and check crossing</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#3-Read-off-the-free-twist-two-trajectory"><span class="toc-number">1.3.</span> <span class="toc-text">3. Read off the free twist-two trajectory</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#4-Apply-crossing-at-large-spin-in-both-channels"><span class="toc-number">1.4.</span> <span class="toc-text">4. Apply crossing at large spin in both channels</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#5-Extend-to-finite-spin-and-test-the-two-candidate-interactions"><span class="toc-number">1.5.</span> <span class="toc-text">5. Extend to finite spin and test the two candidate interactions</span></a></li></ol></li></ol>
+      </div>
+    
+
+    <div id="share-footer" style="display: none">
+      <ul>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/"><i class="fab fa-facebook fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&text=Analyticity in Spin in Conformal Theories"><i class="fab fa-twitter fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&title=Analyticity in Spin in Conformal Theories"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&is_video=false&description=Analyticity in Spin in Conformal Theories"><i class="fab fa-pinterest fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" href="mailto:?subject=Analyticity in Spin in Conformal Theories&body=Check out this article: https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/"><i class="fa-solid fa-envelope fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&title=Analyticity in Spin in Conformal Theories"><i class="fab fa-get-pocket fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&title=Analyticity in Spin in Conformal Theories"><i class="fab fa-reddit fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&title=Analyticity in Spin in Conformal Theories"><i class="fab fa-stumbleupon fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&title=Analyticity in Spin in Conformal Theories"><i class="fab fa-digg fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&name=Analyticity in Spin in Conformal Theories&description="><i class="fab fa-tumblr fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://tingkaihsu.github.io/2026/11/26/Analycity%20of%20Spin%20in%20Conformal%20Theory/&t=Analyticity in Spin in Conformal Theories"><i class="fab fa-hacker-news fa-lg" aria-hidden="true"></i></a></li>
+</ul>
+
+    </div>
+
+    <div id="actions-footer">
+        <a id="menu" class="icon" href="#" onclick="$('#nav-footer').toggle();return false;"><i class="fa-solid fa-bars fa-lg" aria-hidden="true"></i> Menu</a>
+        
+          <a id="toc" class="icon" href="#" onclick="$('#toc-footer').toggle();return false;"><i class="fa-solid fa-list fa-lg" aria-hidden="true"></i> TOC</a>
+        
+        <a id="share" class="icon" href="#" onclick="$('#share-footer').toggle();return false;"><i class="fa-solid fa-share-alt fa-lg" aria-hidden="true"></i> Share</a>
+        <a id="top" style="display:none" class="icon" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up fa-lg" aria-hidden="true"></i> Top</a>
+    </div>
+
+  </div>
+</div>
+
+        
+        <footer id="footer">
+  <div class="footer-left">
+    Copyright &copy;
+    
+    
+    2025-2026
+    Ting-Kai Hsu
+    <span class="footer-theme">&middot; Theme: <a href="https://github.com/probberechts/hexo-theme-cactus" target="_blank" rel="noopener">Cactus</a> by Pieter Robberechts</span>
+  </div>
+  <div class="footer-right">
+    <nav>
+      <ul>
+        <!--
+       --><li><a href="/">Home</a></li><!--
+     --><!--
+       --><li><a href="/about/">About</a></li><!--
+     --><!--
+       --><li><a href="/archives/">Writing</a></li><!--
+     --><!--
+       --><li><a href="/categories/projects/">Projects</a></li><!--
+     --><!--
+       --><li><a href="/reading/">Reading</a></li><!--
+     -->
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+    </div>
+    <!-- styles -->
+
+
+
+  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'"/>
+
+
+    <!-- jquery -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" crossorigin="anonymous"></script>
+
+
+
+
+<!-- clipboard -->
+
+  
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.7/clipboard.min.js" crossorigin="anonymous"></script>
+  
+  <script type="text/javascript">
+  $(function() {
+    // copy-btn HTML
+    var btn = "<span class=\"btn-copy tooltipped tooltipped-sw\" aria-label=\"Copy to clipboard!\">";
+    btn += '<i class="fa-regular fa-clone"></i>';
+    btn += '</span>';
+    // mount it!
+    $(".highlight table").before(btn);
+    var clip = new ClipboardJS('.btn-copy', {
+      text: function(trigger) {
+        return Array.from(trigger.nextElementSibling.querySelectorAll('.code')).reduce((str,it)=>str+it.innerText+'\n','')
+      }
+    });
+    clip.on('success', function(e) {
+      e.trigger.setAttribute('aria-label', "Copied!");
+      e.clearSelection();
+    })
+  })
+  </script>
+
+
+<script src="/js/main.js"></script>
+
+<!-- search -->
+
+<!-- Baidu Analytics -->
+
+<!-- Cloudflare Analytics -->
+
+<!-- Disqus Comments -->
+
+<!-- utterances Comments -->
+
+</body>
+</html>

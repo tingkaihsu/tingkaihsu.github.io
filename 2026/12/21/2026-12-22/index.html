@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang=en>
+<head>
+    <!-- so meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+    <meta name="description" content="剛跟Caron-Huot教授討論完。簡短說明一下計畫。 目前的打算是把one-loop correction做出來，同時用direct computation算出$a_J$。 然後去驗證double discontinuity formula for $a_J$ (bootstrap input is a pole at $\bar z &#x3D; 1$)。 再來要去考慮one-loop contribu">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)">
+<meta property="og:url" content="https://tingkaihsu.github.io/2026/12/21/2026-12-22/index.html">
+<meta property="og:site_name" content="Ting-Kai Hsu">
+<meta property="og:description" content="剛跟Caron-Huot教授討論完。簡短說明一下計畫。 目前的打算是把one-loop correction做出來，同時用direct computation算出$a_J$。 然後去驗證double discontinuity formula for $a_J$ (bootstrap input is a pole at $\bar z &#x3D; 1$)。 再來要去考慮one-loop contribu">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-21T16:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-24T01:27:07.151Z">
+<meta property="article:author" content="Ting-Kai Hsu">
+<meta property="article:tag" content="life_recording">
+<meta name="twitter:card" content="summary">
+    
+    
+    <!-- title -->
+    <title>Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)</title>
+    <!-- async scripts -->
+    <!-- Google Analytics -->
+
+
+    <!-- Umami Analytics -->
+
+
+    <!-- styles -->
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    <!-- persian styles -->
+    
+    <!-- rss -->
+    
+    
+      <link rel="alternate" href="/atom.xml" title="Ting-Kai Hsu" type="application/atom+xml" />
+    
+    <!-- mathjax -->
+    
+      <script>
+        window.MathJax = {
+          tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']],
+            processEscapes: true,
+            tags: 'ams',
+            macros: {
+              slashed: ['{\\rlap{\\,/}#1}', 1]
+            }
+          },
+          options: {
+            skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+            ignoreHtmlClass: 'tex2jax_ignore'
+          }
+        };
+      </script>
+      <script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+
+
+<body class="max-width mx-auto px3 ltr">
+    
+      <div id="header-post">
+  <a id="menu-icon" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
+  <a id="menu-icon-tablet" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
+  <a id="top-icon-tablet" href="#" aria-label="Top" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');" style="display:none;"><i class="fa-solid fa-chevron-up fa-lg"></i></a>
+  <span id="menu">
+    <span id="nav">
+      <ul>
+        <!--
+       --><li><a href="/">Home</a></li><!--
+     --><!--
+       --><li><a href="/about/">About</a></li><!--
+     --><!--
+       --><li><a href="/archives/">Writing</a></li><!--
+     --><!--
+       --><li><a href="/categories/projects/">Projects</a></li><!--
+     --><!--
+       --><li><a href="/reading/">Reading</a></li><!--
+     -->
+      </ul>
+    </span>
+    <br/>
+    <span id="actions">
+      <ul>
+        
+        <li><a class="icon" aria-label="Previous post" href="/2026/12/23/2026-11-15/"><i class="fa-solid fa-chevron-left" aria-hidden="true" onmouseover="$('#i-prev').toggle();" onmouseout="$('#i-prev').toggle();"></i></a></li>
+        
+        
+        <li><a class="icon" aria-label="Next post" href="/2026/11/29/2026-11-29/"><i class="fa-solid fa-chevron-right" aria-hidden="true" onmouseover="$('#i-next').toggle();" onmouseout="$('#i-next').toggle();"></i></a></li>
+        
+        <li><a class="icon" aria-label="Back to top" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up" aria-hidden="true" onmouseover="$('#i-top').toggle();" onmouseout="$('#i-top').toggle();"></i></a></li>
+        <li><a class="icon" aria-label="Share post" href="#"><i class="fa-solid fa-share-alt" aria-hidden="true" onmouseover="$('#i-share').toggle();" onmouseout="$('#i-share').toggle();" onclick="$('#share').toggle();return false;"></i></a></li>
+      </ul>
+      <span id="i-prev" class="info" style="display:none;">Previous post</span>
+      <span id="i-next" class="info" style="display:none;">Next post</span>
+      <span id="i-top" class="info" style="display:none;">Back to top</span>
+      <span id="i-share" class="info" style="display:none;">Share post</span>
+    </span>
+    <br/>
+    <div id="share" style="display: none">
+      <ul>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://tingkaihsu.github.io/2026/12/21/2026-12-22/"><i class="fab fa-facebook " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&text=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-twitter " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&title=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-linkedin " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&is_video=false&description=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-pinterest " aria-hidden="true"></i></a></li>
+  <li><a class="icon" href="mailto:?subject=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)&body=Check out this article: https://tingkaihsu.github.io/2026/12/21/2026-12-22/"><i class="fa-solid fa-envelope " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&title=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-get-pocket " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&title=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-reddit " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&title=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-stumbleupon " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&title=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-digg " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&name=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)&description="><i class="fab fa-tumblr " aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&t=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-hacker-news " aria-hidden="true"></i></a></li>
+</ul>
+
+    </div>
+    
+    
+      <div id="toc">
+        <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#Free-Theory"><span class="toc-number">1.</span> <span class="toc-text">Free Theory</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#One-loop-Correction"><span class="toc-number">1.1.</span> <span class="toc-text">One-loop Correction</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Yukawa-Theory"><span class="toc-number">1.2.</span> <span class="toc-text">Yukawa Theory</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Odd-Spins"><span class="toc-number">1.3.</span> <span class="toc-text">Odd Spins</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Summary"><span class="toc-number">1.4.</span> <span class="toc-text">Summary</span></a></li></ol></li></ol>
+      </div>
+    
+  </span>
+</div>
+
+    
+    <div class="content index py4 ">
+        
+        
+          <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header>
+    
+    <h1 class="posttitle p-name" itemprop="name headline">
+        Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)
+    </h1>
+
+
+
+    <div class="meta">
+      <span class="author p-author h-card" itemprop="author" itemscope itemtype="http://schema.org/Person">
+        <span class="p-name" itemprop="name">Ting-Kai Hsu</span>
+      </span>
+      
+    <div class="postdate">
+      
+        <time datetime="2026-12-21T16:00:00.000Z" class="dt-published" itemprop="datePublished">2026-12-22</time>
+        
+      
+    </div>
+
+
+      
+    <div class="article-category">
+        <i class="fa-solid fa-archive"></i>
+        <a class="category-link" href="/categories/life/">life</a>
+    </div>
+
+
+      
+    <div class="article-tag">
+        <i class="fa-solid fa-tag"></i>
+        <a class="p-category" href="/tags/life-recording/" rel="tag">life_recording</a>
+    </div>
+
+
+    </div>
+  </header>
+  
+
+  <div class="content e-content" itemprop="articleBody">
+    <p>剛跟Caron-Huot教授討論完。簡短說明一下計畫。</p>
+<p>目前的打算是把one-loop correction做出來，同時用direct computation算出$a_J$。 然後去驗證double discontinuity formula for $a_J$ (bootstrap input is a pole at $\bar z = 1$)。 再來要去考慮one-loop contribution。</p>
+<h1 id="Free-Theory"><a href="#Free-Theory" class="headerlink" title="Free Theory"></a>Free Theory</h1><p>首先，講一下free theory會發生甚麼。取了light-cone limit $z\to0$下，dimension為$\Delta$的operator貢獻到four-pt correlator</p>
+<p>$$  
+G_0(u, v) = \sum_J a_J z^{\tau/2} k_{\beta}(\bar z),  
+$$</p>
+<p>where $\tau = \Delta-J$, $\beta = \Delta+J$, and $k_\beta(\bar z)$ is a hypergeometric function. 首先，the twist-two component in $G_0(z,\bar z)$ has a simple pole at $\bar z = 1$ at the tree-level order, and we know that the hypergeometric function contains logarithm divergence at $\bar z = 1$. For instance, $k_{2}(\bar z) = -\log(1-\bar z)$. The inconsistency of the divergence strength on both sides indicates that there should be an infinite sum of spin $J$ twist-two operators. In fact, if we treat the simple pole at $\bar z = 1$ as the bootstrap input, we can find the $a_J$ for the twist-two operator</p>
+<p>$$  
+a_J = \left(1+(-1)^J\right)\int_0^1 \frac{d\bar z}{\bar z^2}\, \kappa_\beta\, k_\beta(\bar z) \, \mathrm{dDisc} \frac{A\bar z}{\bar z-1}\,,\qquad \kappa_\beta=\frac{\Gamma(\beta/2)^4}{2\pi^2\,\Gamma(\beta-1)\Gamma(\beta)}\,,  
+$$</p>
+<p>where we assume the twist-two part $G_0(z,\bar z) \to \tfrac{Az\bar z}{\bar z-1}$ (up to terms regular at $\bar z=1$, with $A=-2$) at the light-cone limit and $\mathrm{dDisc}$ is defined as double discontinuity. Note that this formula only holds for $J\ge1$ due to the subtraction (similar to the subtraction in the dispersion relation in the S-matric bootstrap).</p>
+<p>The dDisc of a pure pole vanishes pointwise, so the integral is defined by continuing $\left(\tfrac{1-\bar z}{\bar z}\right)^p$ to $p=-1$.</p>
+<p>The next step is to check this formula by direct computation. With $O$ unit-normalized, the target is</p>
+<p>$$  
+a_J = \frac{4\,(J!)^2}{(2J)!}\quad (J\text{ even}),\qquad a_J=0\quad (J\text{ odd})\,.  
+$$</p>
+<h2 id="One-loop-Correction"><a href="#One-loop-Correction" class="headerlink" title="One-loop Correction"></a>One-loop Correction</h2><p>When we allow interactions such at Yang-Mills and $(\phi^\dagger\phi)^2$ theory, the reverse formula has corrections. For example, now the divergence as the bootstrap input can be (think about in terms of $u,v$ or $x_{12}^2,x_{34}^2$ first)</p>
+<p>$$  
+\mathrm{dDisc}\frac1{\bar z-1}\,,\ \mathrm{dDisc}\frac{\log u}{\bar z-1}\,,\ \mathrm{dDisc}\frac{\log v}{\bar z-1}\,,\ \mathrm{dDisc}\frac{\log u\log v}{\bar z-1}\,,  
+$$</p>
+<p>where $\log u\to\log(z\bar z)$ and $\log v\to\log(1-\bar z)$. Each channel gives at most one log at this order. Together with the tree-level pole, there are five kinds of divergences:</p>
+<p>$$  
+G \supset \frac{2u}{v}\Big[\,1 + a + b\log u + c\log v + d\,\log u\log v\,\Big]\,.  
+$$</p>
+<p>The coefficient of $\log z$ gives $\gamma_J$ and the rest gives the correction to $a_J$. With $S_1(J)=\sum_{n=1}^J \tfrac1n$ and $J\ge1$,</p>
+<p>$$  
+\gamma_J = 2b - 4d\,S_1(J)\,,\qquad \frac{\delta a_J}{a_J} = a - 2c\,S_1(J) + (\text{Jacobian term} \propto \gamma_J)\,.  
+$$</p>
+<p>So $d$ controls the $\log J$ growth, $d=-\Gamma_{\rm cusp}/2$. The contact diagram only gives $u\log u\log v$ without a pole, so it only contributes to $J=0$.</p>
+<p>On the other hand, there are four parameters that the inversion formula cannot determine</p>
+<p>$$  
+\lambda_R,\ g_R,\ a_{J=0}\,,\ \gamma_{J=0}\,,  
+$$</p>
+<p>where $\gamma_{J=0}=\gamma_O$, because the formula only holds for $J\ge1$ and the $J=0$ operator is $O$ itself. This indicates that the crossing symmetry is not fully exhausted in the inverse formula, which is the main topic of this research. For example, crossing $u\leftrightarrow v$ requires</p>
+<p>$$  
+b - c = \gamma_O\,.  
+$$</p>
+<p>At $g=0$, the explicit result is $b=d=0$, $c=-\gamma_O$, $a=-2\gamma_O$ with $\gamma_O=\lambda/8\pi^2$. The formula then works for $J\ge1$ (checked up to $J=10$) but fails at $J=0$:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>inversion formula continued to $J=0$</th>
+<th>explicit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>$\gamma_{J=0}$</td>
+<td>$0$</td>
+<td>$\gamma_O$</td>
+</tr>
+<tr>
+<td>$\delta a_{J=0}$</td>
+<td>$-8\gamma_O$</td>
+<td>$-12\gamma_O$</td>
+</tr>
+</tbody></table>
+<p>Both mismatches are fixed by the single coupling $\lambda_R$, so crossing should reduce the four parameters to two, $\lambda_R$ and $g_R$. (Checked at $g=0$ only.)</p>
+<h2 id="Yukawa-Theory"><a href="#Yukawa-Theory" class="headerlink" title="Yukawa Theory"></a>Yukawa Theory</h2><p>I asked Professor about this idea, and one has to think about if this interaction really enter at one-loop level. For example, it should be</p>
+<p>$$  
+\langle O_1O_2O_3O_4\rangle = \langle O_1O_2O_3O_4\rangle_0 + y\langle O_1O_2O_3O_4 \, \phi_0 \bar \psi_0 P_R \psi_0\rangle + O(y^2)\,.  
+$$</p>
+<p>It is obvious that the number of scalar fields is odd so that this term is zero. The first contribution is $O(y^2)$, from the fermion loop in the $\phi$ self-energy, which is still a one-loop effect.</p>
+<h2 id="Odd-Spins"><a href="#Odd-Spins" class="headerlink" title="Odd Spins"></a>Odd Spins</h2><p>As we claim, $a_J$ is zero for odd spins. There is a diagrammic (symmetry) way of explaining why odd spins contribute to zero. At $O(z)$ only two connected diagrams survive, the ring 1-2-3-4 ($2u/v$) and the ring 1-2-4-3 ($2u$). They are exchanged by $1\leftrightarrow2$, under which a spin-$J$ exchange picks up $(-1)^J$, so they add for even $J$ and cancel for odd $J$. Equivalently, $O$ is even under charge conjugation while the odd-$J$ bilinears are odd, so the two loop orientations cancel in $\langle O O J_{\rm odd}\rangle$ (Furry’s theorem). To find out the non-zero contribution from the odd spin operators, we can compute other correlator where the diagrammic explanation does not hold. For example, consider mixed correlator</p>
+<p>$$  
+\langle O'_{1,\mu} O_2 O'^\mu_3 O_4 \rangle\,,  
+$$</p>
+<p>where $O = \phi^\dagger \phi$ and $O'_\mu = \phi^\dagger D_\mu \phi - (D_\mu\phi)^\dagger\phi$ (the antisymmetric combination removes the descendant $\partial_\mu O$). $O'_\mu$ is odd under charge conjugation, so among the bilinears $O'\times O$ exchanges only odd $J$. It is another task I can focus on.</p>
+<h2 id="Summary"><a href="#Summary" class="headerlink" title="Summary"></a>Summary</h2><p>Three directions are awaiting my exploration!</p>
+<ol>
+<li>Verify the inverse formula at tree-level.<ol>
+<li>Go through the derivation</li>
+<li>Check with explicit computation</li>
+</ol>
+</li>
+<li>Compute the one-loop correction from the explicit theory</li>
+<li>Compute the mixed correlator at tree-level to inspect the odd-spin contribution</li>
+</ol>
+
+  </div>
+</article>
+
+
+
+        
+        
+          <div id="footer-post-container">
+  <div id="footer-post">
+
+    <div id="nav-footer" style="display: none">
+      <ul>
+        
+          <li><a href="/">Home</a></li>
+        
+          <li><a href="/about/">About</a></li>
+        
+          <li><a href="/archives/">Writing</a></li>
+        
+          <li><a href="/categories/projects/">Projects</a></li>
+        
+          <li><a href="/reading/">Reading</a></li>
+        
+      </ul>
+    </div>
+
+    
+    
+      <div id="toc-footer" style="display: none">
+        <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#Free-Theory"><span class="toc-number">1.</span> <span class="toc-text">Free Theory</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#One-loop-Correction"><span class="toc-number">1.1.</span> <span class="toc-text">One-loop Correction</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Yukawa-Theory"><span class="toc-number">1.2.</span> <span class="toc-text">Yukawa Theory</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Odd-Spins"><span class="toc-number">1.3.</span> <span class="toc-text">Odd Spins</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Summary"><span class="toc-number">1.4.</span> <span class="toc-text">Summary</span></a></li></ol></li></ol>
+      </div>
+    
+
+    <div id="share-footer" style="display: none">
+      <ul>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://tingkaihsu.github.io/2026/12/21/2026-12-22/"><i class="fab fa-facebook fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&text=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-twitter fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&title=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&is_video=false&description=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-pinterest fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" href="mailto:?subject=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)&body=Check out this article: https://tingkaihsu.github.io/2026/12/21/2026-12-22/"><i class="fa-solid fa-envelope fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&title=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-get-pocket fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&title=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-reddit fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&title=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-stumbleupon fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&title=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-digg fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&name=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)&description="><i class="fab fa-tumblr fa-lg" aria-hidden="true"></i></a></li>
+  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://tingkaihsu.github.io/2026/12/21/2026-12-22/&t=Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)"><i class="fab fa-hacker-news fa-lg" aria-hidden="true"></i></a></li>
+</ul>
+
+    </div>
+
+    <div id="actions-footer">
+        <a id="menu" class="icon" href="#" onclick="$('#nav-footer').toggle();return false;"><i class="fa-solid fa-bars fa-lg" aria-hidden="true"></i> Menu</a>
+        
+          <a id="toc" class="icon" href="#" onclick="$('#toc-footer').toggle();return false;"><i class="fa-solid fa-list fa-lg" aria-hidden="true"></i> TOC</a>
+        
+        <a id="share" class="icon" href="#" onclick="$('#share-footer').toggle();return false;"><i class="fa-solid fa-share-alt fa-lg" aria-hidden="true"></i> Share</a>
+        <a id="top" style="display:none" class="icon" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up fa-lg" aria-hidden="true"></i> Top</a>
+    </div>
+
+  </div>
+</div>
+
+        
+        <footer id="footer">
+  <div class="footer-left">
+    Copyright &copy;
+    
+    
+    2025-2026
+    Ting-Kai Hsu
+    <span class="footer-theme">&middot; Theme: <a href="https://github.com/probberechts/hexo-theme-cactus" target="_blank" rel="noopener">Cactus</a> by Pieter Robberechts</span>
+  </div>
+  <div class="footer-right">
+    <nav>
+      <ul>
+        <!--
+       --><li><a href="/">Home</a></li><!--
+     --><!--
+       --><li><a href="/about/">About</a></li><!--
+     --><!--
+       --><li><a href="/archives/">Writing</a></li><!--
+     --><!--
+       --><li><a href="/categories/projects/">Projects</a></li><!--
+     --><!--
+       --><li><a href="/reading/">Reading</a></li><!--
+     -->
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+    </div>
+    <!-- styles -->
+
+
+
+  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'"/>
+
+
+    <!-- jquery -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" crossorigin="anonymous"></script>
+
+
+
+
+<!-- clipboard -->
+
+  
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.7/clipboard.min.js" crossorigin="anonymous"></script>
+  
+  <script type="text/javascript">
+  $(function() {
+    // copy-btn HTML
+    var btn = "<span class=\"btn-copy tooltipped tooltipped-sw\" aria-label=\"Copy to clipboard!\">";
+    btn += '<i class="fa-regular fa-clone"></i>';
+    btn += '</span>';
+    // mount it!
+    $(".highlight table").before(btn);
+    var clip = new ClipboardJS('.btn-copy', {
+      text: function(trigger) {
+        return Array.from(trigger.nextElementSibling.querySelectorAll('.code')).reduce((str,it)=>str+it.innerText+'\n','')
+      }
+    });
+    clip.on('success', function(e) {
+      e.trigger.setAttribute('aria-label', "Copied!");
+      e.clearSelection();
+    })
+  })
+  </script>
+
+
+<script src="/js/main.js"></script>
+
+<!-- search -->
+
+<!-- Baidu Analytics -->
+
+<!-- Cloudflare Analytics -->
+
+<!-- Disqus Comments -->
+
+<!-- utterances Comments -->
+
+</body>
+</html>
