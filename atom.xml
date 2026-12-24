@@ -5,38 +5,16 @@
   <link href="https://tingkaihsu.github.io/atom.xml" rel="self"/>
   <link href="https://tingkaihsu.github.io/"/>
   <id>https://tingkaihsu.github.io/</id>
-  <updated>2026-12-24T01:30:24.037Z</updated>
+  <updated>2026-12-24T01:33:55.373Z</updated>
   <author>
     <name>Ting-Kai Hsu</name>
   </author>
   <entry>
-    <title>小遊戲的想法</title>
-    <link href="https://tingkaihsu.github.io/2026/12/23/%E5%B0%8F%E9%81%8A%E6%88%B2%E7%9A%84%E6%83%B3%E6%B3%95/"/>
-    <id>https://tingkaihsu.github.io/2026/12/23/%E5%B0%8F%E9%81%8A%E6%88%B2%E7%9A%84%E6%83%B3%E6%B3%95/</id>
-    <published>2026-12-24T01:30:24.037Z</published>
-    <updated>2026-12-24T01:30:24.037Z</updated>
-    <summary type="html"><![CDATA[<p>這是一些我想要透過vibe coding做出來的遊戲</p>]]></summary>
-    <content type="html"><![CDATA[<p>這是一些我想要透過vibe coding做出來的遊戲</p>
-<ol>
-<li>Deer Simulator, Moose Simulator, 長頸鹿 Simulator</li>
-<li>奈良鹿馬拉松<ol>
-<li>跑累了可以去偷吃補給 但要小心 有些可以吃有些不行</li>
-<li>會有人類來阻止其參加馬拉松</li>
-<li>跟人類比賽 有其他鹿在幫忙加油</li>
-<li>2D俯視圖為主</li>
-</ol>
-</li>
-</ol>
-]]></content>
-    <category term="life"/>
-    <category term="life_recording"/>
-  </entry>
-  <entry>
     <title>Spin Analyticity in Conformal Theories</title>
     <link href="https://tingkaihsu.github.io/2026/12/23/Spin%20Analyticity%20in%20Conformal%20Theories/"/>
     <id>https://tingkaihsu.github.io/2026/12/23/Spin%20Analyticity%20in%20Conformal%20Theories/</id>
-    <published>2026-12-24T01:30:24.031Z</published>
-    <updated>2026-12-24T01:30:24.031Z</updated>
+    <published>2026-12-24T01:33:55.373Z</published>
+    <updated>2026-12-24T01:33:55.373Z</updated>
     <summary type="html"><![CDATA[<p>This is the project note with Professor Simon Caron-Huot.</p>]]></summary>
     <content type="html"><![CDATA[<p>This is the project note with Professor Simon Caron-Huot.</p>
 <p><a href="source/_drafts/Crossing%20Symmetric%20Dispersion%20Relation%20on%20S-matrix%20Bootstrap.md">Crossing Symmetric Dispersion Relation on S-matrix Bootstrap</a> </p>
@@ -189,8 +167,8 @@ $$Then, we can show the final equation by plugging in the coordinate change.</p>
     <title>Crossing Symmetric Dispersion Relation on S-matrix Bootstrap</title>
     <link href="https://tingkaihsu.github.io/2026/12/23/Crossing%20Symmetric%20Dispersion%20Relation%20on%20S-matrix%20Bootstrap/"/>
     <id>https://tingkaihsu.github.io/2026/12/23/Crossing%20Symmetric%20Dispersion%20Relation%20on%20S-matrix%20Bootstrap/</id>
-    <published>2026-12-24T01:30:24.030Z</published>
-    <updated>2026-12-24T01:30:24.030Z</updated>
+    <published>2026-12-24T01:33:55.370Z</published>
+    <updated>2026-12-24T01:33:55.370Z</updated>
     <summary type="html"><![CDATA[<p><strong>Exercise 1.</strong><br>Prove that the crossing is a rotation on $z$.$$
 s_k(a,z) = a-a \frac{(z-z_k)^3}{z^3-1},\quad z_k = \{1, e^{2\pi i/3},e^{4\pi i/3}\}.
 $$Only the numerator in the second term changes during the rotation $z\to e^{2\pi i/3}z$, we have$$
@@ -455,43 +433,6 @@ $$so both sides agree.</p>
     <category term="bootstrap"/>
   </entry>
   <entry>
-    <title>2026-12-17</title>
-    <link href="https://tingkaihsu.github.io/2026/12/23/2026-12-17/"/>
-    <id>https://tingkaihsu.github.io/2026/12/23/2026-12-17/</id>
-    <published>2026-12-24T01:30:24.029Z</published>
-    <updated>2026-12-24T01:30:24.029Z</updated>
-    <summary type="html"><![CDATA[<p>好久沒更新了。抵達蒙特婁的第一天外面下著雨 加上我們行李滿多的，所以叫了計程車先到我們民宿休息。下午出去買防風的外套 我們在地下城四處亂逛著，突然發現其實加完稅之後加拿大的物價大概比台灣貴20%左右，不過實際情況還是會根據商品有起伏。</p>]]></summary>
-    <content type="html"><![CDATA[<p>好久沒更新了。抵達蒙特婁的第一天外面下著雨 加上我們行李滿多的，所以叫了計程車先到我們民宿休息。下午出去買防風的外套 我們在地下城四處亂逛著，突然發現其實加完稅之後加拿大的物價大概比台灣貴20%左右，不過實際情況還是會根據商品有起伏。</p>
-]]></content>
-    <category term="life"/>
-    <category term="life_recording"/>
-  </entry>
-  <entry>
-    <title>2026-11-15</title>
-    <link href="https://tingkaihsu.github.io/2026/12/23/2026-11-15/"/>
-    <id>https://tingkaihsu.github.io/2026/12/23/2026-11-15/</id>
-    <published>2026-12-24T01:30:24.028Z</published>
-    <updated>2026-12-24T01:30:24.028Z</updated>
-    <summary type="html"><![CDATA[<p>這禮拜也做了不少事情，體感上挺累的哈哈。首先抓緊時間把租房的事情搞定了。</p>]]></summary>
-    <content type="html"><![CDATA[<p>這禮拜也做了不少事情，體感上挺累的哈哈。首先抓緊時間把租房的事情搞定了。</p>
-<h3 id="學校事務"><a href="#學校事務" class="headerlink" title="學校事務"></a>學校事務</h3><p>我發現了大事不妙的事情。關乎我的獎學金，因為今年的省級申請已經截止了，所以我可能會拿不到系上的補助款，目前我寫信去問祕書了，但是還沒收到回信。</p>
-<h3 id="生活事務"><a href="#生活事務" class="headerlink" title="生活事務"></a>生活事務</h3><p>租約的部分已經順利完成，生活方面剩下銀行開戶、手機門號、SIN申請以及駕照了。校園方面最重要的就是註冊、學生證、以及保險的問題。目前在台灣可以處理的就是一些有限的，但還是要抓緊時間好好做完。<br>再來說一下生活習慣吧</p>
-<ol>
-<li><p>我這周的周記有點拖拖拉拉 果然要養好習慣不簡單呢，在想可能要切換成手寫的筆記會不會比較好呢？</p>
-</li>
-<li><p>開車方面我覺得沒什麼問題 大致上開起來沒大包 算是在慢慢進步</p>
-</li>
-<li><p>廚藝上我感覺已經沒有再進步了QQ，不過宇廷教授是跟我說不用特別練拉哈哈，果然是跟我女友說的一樣時間到了就會透過溺水式的訓練來進步嗎？不過我還是要做好一些簡單的菜色。</p>
-</li>
-<li><p>運動，不知道為什麼在家就是有點懶得出門。</p>
-</li>
-</ol>
-<h3 id="關於研究方面"><a href="#關於研究方面" class="headerlink" title="關於研究方面"></a>關於研究方面</h3><p>這禮拜蠻多時間花在研究上的</p>
-]]></content>
-    <category term="life"/>
-    <category term="life_recording"/>
-  </entry>
-  <entry>
     <title>Tue Dec 22 2026 00:00:00 GMT-0500 (Eastern Standard Time)</title>
     <link href="https://tingkaihsu.github.io/2026/12/21/2026-12-22/"/>
     <id>https://tingkaihsu.github.io/2026/12/21/2026-12-22/</id>
@@ -575,6 +516,40 @@ $$</p>
 </li>
 <li>Compute the one-loop correction from the explicit theory</li>
 <li>Compute the mixed correlator at tree-level to inspect the odd-spin contribution</li>
+</ol>
+]]></content>
+    <category term="life"/>
+    <category term="life_recording"/>
+  </entry>
+  <entry>
+    <title>Thu Dec 17 2026 00:00:00 GMT-0500 (Eastern Standard Time)</title>
+    <link href="https://tingkaihsu.github.io/2026/12/16/2026-12-17/"/>
+    <id>https://tingkaihsu.github.io/2026/12/16/2026-12-17/</id>
+    <published>2026-12-16T16:00:00.000Z</published>
+    <updated>2026-12-16T16:00:00.000Z</updated>
+    <summary type="html"><![CDATA[<p>好久沒更新了。抵達蒙特婁的第一天外面下著雨 加上我們行李滿多的，所以叫了計程車先到我們民宿休息。下午出去買防風的外套 我們在地下城四處亂逛著，突然發現其實加完稅之後加拿大的物價大概比台灣貴20%左右，不過實際情況還是會根據商品有起伏。</p>]]></summary>
+    <content type="html"><![CDATA[<p>好久沒更新了。抵達蒙特婁的第一天外面下著雨 加上我們行李滿多的，所以叫了計程車先到我們民宿休息。下午出去買防風的外套 我們在地下城四處亂逛著，突然發現其實加完稅之後加拿大的物價大概比台灣貴20%左右，不過實際情況還是會根據商品有起伏。</p>
+]]></content>
+    <category term="life"/>
+    <category term="life_recording"/>
+  </entry>
+  <entry>
+    <title>小遊戲的想法</title>
+    <link href="https://tingkaihsu.github.io/2026/12/07/%E5%B0%8F%E9%81%8A%E6%88%B2%E7%9A%84%E6%83%B3%E6%B3%95/"/>
+    <id>https://tingkaihsu.github.io/2026/12/07/%E5%B0%8F%E9%81%8A%E6%88%B2%E7%9A%84%E6%83%B3%E6%B3%95/</id>
+    <published>2026-12-07T16:00:00.000Z</published>
+    <updated>2026-12-07T16:00:00.000Z</updated>
+    <summary type="html"><![CDATA[<p>這是一些我想要透過vibe coding做出來的遊戲</p>]]></summary>
+    <content type="html"><![CDATA[<p>這是一些我想要透過vibe coding做出來的遊戲</p>
+<ol>
+<li>Deer Simulator, Moose Simulator, 長頸鹿 Simulator</li>
+<li>奈良鹿馬拉松<ol>
+<li>跑累了可以去偷吃補給 但要小心 有些可以吃有些不行</li>
+<li>會有人類來阻止其參加馬拉松</li>
+<li>跟人類比賽 有其他鹿在幫忙加油</li>
+<li>2D俯視圖為主</li>
+</ol>
+</li>
 </ol>
 ]]></content>
     <category term="life"/>
@@ -675,6 +650,31 @@ $$</p>
 <h2 id="Crossing-Symmetric-Dispersion-Relation"><a href="#Crossing-Symmetric-Dispersion-Relation" class="headerlink" title="Crossing Symmetric Dispersion Relation"></a>Crossing Symmetric Dispersion Relation</h2><p>我大概把Claude生成的講義做到一半，目前差不多正在Feynman Blocks的計算上努力。會疑惑的地方在於Feynman blocks跟Dyson blocks的差異，後者具有negative $x$-powers，在low-energy ansatz中不會有$$
 M_{\mathrm{low}}(x,y) = \sum_{p,q} \mathcal{W}_{p,q} x^p y^q\,.
 $$論文作者聲稱negative $x$-powers的coefficients其實就是null constraints的sum rules. 除此之外contact term的計算也是可以去研究。</p>
+]]></content>
+    <category term="life"/>
+    <category term="life_recording"/>
+  </entry>
+  <entry>
+    <title>Sun Nov 15 2026 00:00:00 GMT-0500 (Eastern Standard Time)</title>
+    <link href="https://tingkaihsu.github.io/2026/11/14/2026-11-15/"/>
+    <id>https://tingkaihsu.github.io/2026/11/14/2026-11-15/</id>
+    <published>2026-11-14T16:00:00.000Z</published>
+    <updated>2026-11-14T16:00:00.000Z</updated>
+    <summary type="html"><![CDATA[<p>這禮拜也做了不少事情，體感上挺累的哈哈。首先抓緊時間把租房的事情搞定了。</p>]]></summary>
+    <content type="html"><![CDATA[<p>這禮拜也做了不少事情，體感上挺累的哈哈。首先抓緊時間把租房的事情搞定了。</p>
+<h3 id="學校事務"><a href="#學校事務" class="headerlink" title="學校事務"></a>學校事務</h3><p>我發現了大事不妙的事情。關乎我的獎學金，因為今年的省級申請已經截止了，所以我可能會拿不到系上的補助款，目前我寫信去問祕書了，但是還沒收到回信。</p>
+<h3 id="生活事務"><a href="#生活事務" class="headerlink" title="生活事務"></a>生活事務</h3><p>租約的部分已經順利完成，生活方面剩下銀行開戶、手機門號、SIN申請以及駕照了。校園方面最重要的就是註冊、學生證、以及保險的問題。目前在台灣可以處理的就是一些有限的，但還是要抓緊時間好好做完。<br>再來說一下生活習慣吧</p>
+<ol>
+<li><p>我這周的周記有點拖拖拉拉 果然要養好習慣不簡單呢，在想可能要切換成手寫的筆記會不會比較好呢？</p>
+</li>
+<li><p>開車方面我覺得沒什麼問題 大致上開起來沒大包 算是在慢慢進步</p>
+</li>
+<li><p>廚藝上我感覺已經沒有再進步了QQ，不過宇廷教授是跟我說不用特別練拉哈哈，果然是跟我女友說的一樣時間到了就會透過溺水式的訓練來進步嗎？不過我還是要做好一些簡單的菜色。</p>
+</li>
+<li><p>運動，不知道為什麼在家就是有點懶得出門。</p>
+</li>
+</ol>
+<h3 id="關於研究方面"><a href="#關於研究方面" class="headerlink" title="關於研究方面"></a>關於研究方面</h3><p>這禮拜蠻多時間花在研究上的</p>
 ]]></content>
     <category term="life"/>
     <category term="life_recording"/>
@@ -1192,6 +1192,21 @@ $$</p>
     <category term="integrable-systems"/>
   </entry>
   <entry>
+    <title>Anisotropic Transmission of quantum information through quantum fields</title>
+    <link href="https://tingkaihsu.github.io/2025/12/09/Transmission_of_quantum_information_through_quantum_fields/"/>
+    <id>https://tingkaihsu.github.io/2025/12/09/Transmission_of_quantum_information_through_quantum_fields/</id>
+    <published>2025-12-09T16:00:00.000Z</published>
+    <updated>2025-12-09T16:00:00.000Z</updated>
+    <summary type="html"><![CDATA[<p>My <em>Quantum Information and Computation (QIC)</em> course report is a brief introduction to anisotropic transmission of quantum information through quantum fields. My classmates and I studied quantum information transmission, combining the non-perturbative quantum field theory with the Unruh-De Witt model. We tried some approaches to the anisotropic transmission and showed the results with some numerical plots.</p>]]></summary>
+    <content type="html"><![CDATA[<p>My <em>Quantum Information and Computation (QIC)</em> course report is a brief introduction to anisotropic transmission of quantum information through quantum fields. My classmates and I studied quantum information transmission, combining the non-perturbative quantum field theory with the Unruh-De Witt model. We tried some approaches to the anisotropic transmission and showed the results with some numerical plots.</p>
+<p><a href="https://tingkaihsu.github.io/files/QIC_Final_Project:Anisotropic_Transmission_of_quantum_information_through_quantum_fields.pdf">Download PDF</a></p>
+<iframe src="https://tingkaihsu.github.io/files/QIC_Final_Project:Anisotropic_Transmission_of_quantum_information_through_quantum_fields.pdf" width="100%" height="600px"></iframe>]]></content>
+    <category term="projects"/>
+    <category term="quantum fundamental"/>
+    <category term="quantum information"/>
+    <category term="course"/>
+  </entry>
+  <entry>
     <title>The Database of Maxwellian Averaged Neutron Capture Cross Section (MACS) of the CERN Neutron Time-of-flight Facility (n_TOF) for Nuclear Astrophysics</title>
     <link href="https://tingkaihsu.github.io/2025/12/09/CERN_nTOF_astrophysics_database/"/>
     <id>https://tingkaihsu.github.io/2025/12/09/CERN_nTOF_astrophysics_database/</id>
@@ -1203,23 +1218,8 @@ $$</p>
 <iframe src="https://tingkaihsu.github.io/files/CERN_summer_student_report.pdf" width="100%" height="600px"></iframe>
 ]]></content>
     <category term="projects"/>
+    <category term="internship"/>
     <category term="astrophysics"/>
     <category term="database"/>
-    <category term="internship"/>
-  </entry>
-  <entry>
-    <title>An Introduction to Black Hole Thermodynamics</title>
-    <link href="https://tingkaihsu.github.io/2025/12/09/black_hole_thermodynamics/"/>
-    <id>https://tingkaihsu.github.io/2025/12/09/black_hole_thermodynamics/</id>
-    <published>2025-12-09T16:00:00.000Z</published>
-    <updated>2025-12-09T16:00:00.000Z</updated>
-    <summary type="html"><![CDATA[<p>My course report in <em>Advanced Topics in Gravity</em> is a brief introduction to black hole thermodynamics. The attached file is the manuscript of my <strong>blackboard</strong> presentation. First, I introduced the spacetime temperature as an imaginary time period, which is identified by analytic continuation from Lorentzian spacetime to Euclidean spacetime. Then I demonstrated two methods for Schwarzschild black hole’ entropy: the Gibbons–Hawking–York (GHY) boundary term and the geometric approach (conical singularity).</p>]]></summary>
-    <content type="html"><![CDATA[<p>My course report in <em>Advanced Topics in Gravity</em> is a brief introduction to black hole thermodynamics. The attached file is the manuscript of my <strong>blackboard</strong> presentation. First, I introduced the spacetime temperature as an imaginary time period, which is identified by analytic continuation from Lorentzian spacetime to Euclidean spacetime. Then I demonstrated two methods for Schwarzschild black hole’ entropy: the Gibbons–Hawking–York (GHY) boundary term and the geometric approach (conical singularity).</p>
-<p><a href="https://tingkaihsu.github.io/files/black_hole_thermodynamics.pdf">Download PDF</a></p>
-<iframe src="https://tingkaihsu.github.io/files/black_hole_thermodynamics.pdf" width="100%" height="600px"></iframe>]]></content>
-    <category term="projects"/>
-    <category term="black holes"/>
-    <category term="thermodynamics"/>
-    <category term="course"/>
   </entry>
 </feed>
